@@ -693,7 +693,7 @@ footer.site .legal nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   </nav>
   <div class="hd-actions">
     <button class="iconbtn" type="button" id="searchBtn" aria-label="Ara (Ctrl+K)"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
-    <a class="btn btn-primary btn-sm hd-login" href="#hesap" id="loginBtn"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span class="hd-cta-text" id="loginText">Giriş yap</span></a>
+    <a class="btn btn-primary btn-sm hd-login" href="#hesap" id="loginBtn"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span class="hd-cta-text" id="loginText">Ücretsiz giriş</span></a>
     <button class="iconbtn burger" type="button" id="burger" aria-label="Menüyü aç"><svg class="ico" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </div></header>
@@ -1015,8 +1015,8 @@ const ILLER = "Adana,Adıyaman,Afyonkarahisar,Ağrı,Aksaray,Amasya,Ankara,Antal
 function viewGiris(){
   return `<section class="wrap giris">
   <div class="gincard">
-    <span class="eyebrow">Ücretsiz üyelik</span><h1>Konu notları ve sorular için giriş yap</h1>
-    <p class="muted">Videolar herkese açık. Konu notları, basamaklı öğrenme ve yazılı alıştırmaları için birkaç bilgiyle hemen kaydol; bir dakika sürmez.</p>
+    <span class="eyebrow">Tamamen ücretsiz</span><h1>Ücretsiz kaydol ya da giriş yap</h1>${S.girisNot?`<p class="lockbar" style="margin:6px 0 10px">🔒 <span>${esc(S.girisNot)}</span></p>`:""}
+    <p class="muted">Videolar herkese açık. Konu notları, kitapçıklar, PDF’ler, basamaklı öğrenme ve yazılı alıştırmaları için birkaç bilgiyle hemen kaydol; bir dakika sürer. <b>Üyelik tamamen ücretsizdir, hiçbir ödeme bilgisi istenmez.</b></p>
     ${S.dogrula?`<form id="vform" novalidate>
       <div class="vinfo"><b>E-postanı kontrol et</b><span><b>${esc(S.dogrula.eposta||"e-posta adresine")}</b> adresine 6 haneli bir doğrulama kodu gönderdik. Gelen kutunda yoksa "Spam/İstenmeyen" klasörüne de bak.</span></div>
       ${S.dogrula.uyari?`<p class="gerr">${esc(S.dogrula.uyari)}</p>`:""}
@@ -1024,7 +1024,7 @@ function viewGiris(){
       <p class="gerr" id="verr" role="alert"></p>
       <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">Doğrula ve devam et ${ICON.arrow}</button>
       <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px"><a href="#" data-act="kodtekrar">Kodu tekrar gönder</a><a href="#" data-act="dogrulaiptal">Başka hesapla giriş yap</a></div>
-    </form>`:`<div class="gtabs"><button type="button" data-act="gtab" data-v="kayit" class="${S.gtab!=="giris"?"on":""}">Kaydol</button><button type="button" data-act="gtab" data-v="giris" class="${S.gtab==="giris"?"on":""}">Giriş yap</button></div>
+    </form>`:`<div class="gtabs"><button type="button" data-act="gtab" data-v="kayit" class="${S.gtab!=="giris"?"on":""}">Ücretsiz kaydol</button><button type="button" data-act="gtab" data-v="giris" class="${S.gtab==="giris"?"on":""}">Giriş yap</button></div>
     ${S.gtab==="giris"?`<form id="lform" novalidate>
       <label class="gf">Telefon<input name="tel" type="tel" inputmode="tel" autocomplete="tel" required placeholder="05xx xxx xx xx"></label>
       <label class="gf">Şifre<input name="pw" type="password" autocomplete="current-password" required></label>
@@ -1045,7 +1045,7 @@ function viewGiris(){
       <label class="gk"><input type="checkbox" name="kvkk" required> <span><a href="#" data-act="kvkk">Aydınlatma metnini</a> okudum; bilgilerimin yazılı hazırlık hizmeti ve duyurular için kullanılmasını kabul ediyorum. 18 yaşından küçüksem kaydı velimin bilgisiyle yapıyorum.</span></label>
       <label class="gk"><input type="checkbox" name="duyuru"> <span>Yazılı dönemlerinde WhatsApp/SMS ile duyuru almak istiyorum <b>(isteğe bağlı)</b>.</span></label>
       <p class="gerr" id="gerr" role="alert"></p>
-      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">Kaydol ve devam et ${ICON.arrow}</button>
+      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">Ücretsiz kaydol ve devam et ${ICON.arrow}</button>
     </form>`}`}
   </div></section>`;
 }
@@ -1067,9 +1067,18 @@ function sha256hex_(bytes){ const K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5
     let [a,b,c,d,e,f,g,hh]=H; for(let t=0;t<64;t++){ const S1=r(e,6)^r(e,11)^r(e,25), ch=(e&f)^(~e&g), t1=(hh+S1+ch+K[t]+w[t])|0, S0=r(a,2)^r(a,13)^r(a,22), mj=(a&b)^(a&c)^(b&c), t2=(S0+mj)|0; hh=g; g=f; f=e; e=(d+t1)|0; d=c; c=b; b=a; a=(t1+t2)|0; }
     H=[(H[0]+a)|0,(H[1]+b)|0,(H[2]+c)|0,(H[3]+d)|0,(H[4]+e)|0,(H[5]+f)|0,(H[6]+g)|0,(H[7]+hh)|0]; }
   return H.map(x=>(x>>>0).toString(16).padStart(8,"0")).join(""); }
+document.addEventListener("click",e=>{
+  if(S.uye) return;
+  const el=e.target.closest("a[href],[data-act]"); if(!el) return;
+  const href=el.getAttribute("href")||""; const act=el.dataset?el.dataset.act:"";
+  const isPdf=/\.pdf(\?|#|$)/i.test(href) || /drive\.google\.com|docs\.google\.com|drive\.usercontent/i.test(href) || act==="dprev" || act==="pdf";
+  if(!isPdf) return;
+  e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
+  S.girisDon=route(); S.girisNot="PDF’leri ve kitapçıkları açmak ya da indirmek için ücretsiz kaydol veya giriş yap."; location.hash="giris";
+},true);
 async function ozet_(tel,pw){ const data=new TextEncoder().encode("oyss-kocum:"+tel+":"+pw); try{ if(window.crypto&&crypto.subtle){ const b=await crypto.subtle.digest("SHA-256",data); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join(""); } }catch(x){} return sha256hex_(data); }
 async function kayitPost_(o){ const r=await fetch(KAYIT_URL,{method:"POST",body:JSON.stringify(o)}); return r.json(); }
-function uyeKaydet_(u){ S.uye=u; try{ localStorage.setItem("oyk:uye",JSON.stringify(u)); }catch(x){} if(route()==="giris") location.hash=(S.girisDon||("p-"+u.sinif+"-matematik-1-1")); else render(true); }
+function uyeKaydet_(u){ S.uye=u; S.girisNot=""; try{ localStorage.setItem("oyk:uye",JSON.stringify(u)); }catch(x){} if(route()==="giris") location.hash=(S.girisDon||("p-"+u.sinif+"-matematik-1-1")); else render(true); }
 document.addEventListener("submit",async e=>{
   const id=e.target.id; if(id!=="gform" && id!=="lform" && id!=="vform") return; e.preventDefault();
   if(id==="vform"){ const f=e.target, err=$("#verr"), kod=String(f.kod.value||"").replace(/\D/g,""); if(kod.length!==6) return err.textContent="6 haneli kodu yaz."; const btn=f.querySelector("button[type=submit]"); btn.disabled=true;
@@ -1888,7 +1897,7 @@ function refreshChrome(){
   const at=$("#announceText");
   if(S.settings.announce){ at.textContent=S.settings.announce; }
   else { const nx=[...calFor(9),...calFor(5)].filter(x=>daysTo(x.d)>=0).sort((a,b)=>a.d.localeCompare(b.d))[0]; at.textContent = nx ? (daysTo(nx.d)===0 ? "Ortak yazılılar bugün başlıyor" : "Ortak yazılılara "+daysTo(nx.d)+" gün kaldı · 2026–2027") : "2026–2027 ortak yazılıya hazırlık"; }
-  const nm=(S.uye&&S.uye.ad.split(" ")[0])||S.me.name||S.nick; $("#loginText").textContent = nm ? nm : "Giriş yap"; const lb=$("#loginBtn"); if(lb) lb.setAttribute("href", S.uye ? "#hesap" : "#giris");
+  const nm=(S.uye&&S.uye.ad.split(" ")[0])||S.me.name||S.nick; $("#loginText").textContent = nm ? nm : "Ücretsiz giriş"; const lb=$("#loginBtn"); if(lb) lb.setAttribute("href", S.uye ? "#hesap" : "#giris");
   $("#announceCta").textContent = nm ? "Hesabım" : "Ücretsiz başla";
   $("#footAdmin").hidden = !S.canEdit;
 }
@@ -2247,7 +2256,7 @@ ${S.settings.whatsapp?`<div class="wrap"><a class="wabtn" href="${esc(S.settings
 <nav class="wrap ypath" aria-label="Çalışma yolu"><a href="#y-video" data-act="scrollto" data-v="y-video"><span>1</span>Video izle</a><i></i><a href="#y-not" data-act="scrollto" data-v="y-not"><span>2</span>Konu notları</a>${p?`<i></i><a href="#y-bas" data-act="scrollto" data-v="y-bas"><span>3</span>Basamaklı öğrenme</a>`:""}</nav>
 <section class="wrap ysec" id="y-video"><h2><span class="stepno">1</span> Genel tekrar videoları</h2><p class="muted">Yazılıdan önce bu videolarla konuların tamamını hızlıca gözden geçir. Videoya dokununca tam ekran açılır.</p>
   ${vids.length?`<div class="vgrid3">${vids.map(v=>vcardFull(v,g,s)).join("")}</div>`:`<p class="muted">Videolar yakında eklenecek.</p>`}</section>
-<section class="wrap ysec" id="y-not"><h2><span class="stepno">2</span> Konu notları</h2>${S.uye?"":`<a class="lockbar" href="#giris">🔒 <span>Konu notlarını açmak için <b>ücretsiz kaydol</b> ya da giriş yap.</span></a>`}<p class="muted">${k?"Konu anlatım kitapçığından istediğin konuyu aç; konu, çözümlü örneklerle anlatılıyor.":"Konu notlarına buradan ulaş."}</p>${notes}${(window.OYK_MEBORNEK||{})[pk]?`<a class="mebcard" href="${esc(window.OYK_MEBORNEK[pk])}" target="_blank" rel="noopener"><span class="mi">MEB</span><span style="flex:1"><b>MEB örnek soruları (2026)</b><small>Millî Eğitim Bakanlığı'nın bu ders için yayımladığı 1. dönem 1. yazılı örnek soruları. Resmî sitede açılır.</small></span>${ICON.ext}</a>`:""}</section>
+<section class="wrap ysec" id="y-not"><h2><span class="stepno">2</span> Konu notları</h2>${S.uye?"":`<a class="lockbar" href="#giris">🔒 <span>Konu notlarını ve kitapçıkları açmak için <b>ücretsiz kaydol</b> ya da giriş yap.</span></a>`}<p class="muted">${k?"Konu anlatım kitapçığından istediğin konuyu aç; konu, çözümlü örneklerle anlatılıyor.":"Konu notlarına buradan ulaş."}</p>${notes}${(window.OYK_MEBORNEK||{})[pk]?`<a class="mebcard" href="${esc(window.OYK_MEBORNEK[pk])}" target="_blank" rel="noopener"><span class="mi">MEB</span><span style="flex:1"><b>MEB örnek soruları (2026)</b><small>Millî Eğitim Bakanlığı'nın bu ders için yayımladığı 1. dönem 1. yazılı örnek soruları. Resmî sitede açılır.</small></span>${ICON.ext}</a>`:""}</section>
 ${p?`<section class="wrap ysec" id="y-bas"><h2><span class="stepno">3</span> Basamaklı öğrenme</h2>${S.uye?"":`<a class="lockbar" href="#giris">🔒 <span>Basamaklı öğrenmeye başlamak için <b>ücretsiz kaydol</b> ya da giriş yap.</span></a>`}<p class="muted">Her konuda dört basamak var: Sıfırdan Başlayan → Azıcık Bilen → Orta Düzey → Üstad Seviyesi. İstediğin basamaktan başla; yeşil olan senin için önerilen basamak.</p>${steps}</section>`:""}
 <section class="wrap" style="padding-bottom:46px"><a class="muted xold" href="#pe-${g}-${sl}-1-1">Ek kaynaklar: eski çalışma programı ve yayın PDF'leri →</a></section>`;
 }
