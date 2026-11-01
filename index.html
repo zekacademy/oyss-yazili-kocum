@@ -1107,7 +1107,7 @@ document.addEventListener("submit",async e=>{
   const btn=f.querySelector("button[type=submit]");
   const hat=!!d.hatirla;
   if(id==="lform"){
-    if(String(d.tel||"").trim().toLowerCase()==="admin"){ const oz=await ozet_("admin",String(d.pw||"")); if(oz==="da7e7e60ce2b99b4e1e414b57b46edc9f50dd9be78affb846b25bf2e65d0bdc8") return uyeKaydet_({ad:"Yönetici",sinif:"9",tel:"admin",rol:"Yönetici",t:Date.now()},hat); return err.textContent="Kullanıcı adı veya şifre hatalı."; }
+    if(tel==="05555555555"||String(d.tel||"").trim().toLowerCase()==="admin"){ const oz=await ozet_("05555555555",String(d.pw||"")); if(oz==="76db4854287e50c9761c841e44bc38cb9fe55c56a60c9b7242e5e2c16c33cf9c") return uyeKaydet_({ad:"Yönetici",sinif:"9",tel:"05555555555",rol:"Yönetici",t:Date.now()},hat); return err.textContent="Kullanıcı adı veya şifre hatalı."; }
     if(!/^05\d{9}$/.test(tel)) return err.textContent="Telefonu 05xx xxx xx xx şeklinde yaz.";
     if(!d.pw) return err.textContent="Şifreni yaz.";
     if(!KAYIT_URL) return err.textContent="Giriş şu an kullanılamıyor.";
@@ -1117,6 +1117,7 @@ document.addEventListener("submit",async e=>{
   if(String(d.ad||"").trim().split(/\s+/).length<2) return err.textContent="Adını ve soyadını yaz.";
   if(!d.sinif) return err.textContent="Sınıfını seç.";
   if(!/^05\d{9}$/.test(tel)) return err.textContent="Telefonu 05xx xxx xx xx şeklinde yaz.";
+  if(tel==="05555555555") return err.textContent="Bu numara kullanılamaz.";
   const ep=String(d.eposta||"").trim().toLowerCase(); if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(ep)) return err.textContent="Geçerli bir e-posta adresi yaz.";
   const pw=String(d.pw||"");
   if(pw.length<8 || !/[A-ZÇĞİÖŞÜ]/.test(pw) || !/\d/.test(pw)) return err.textContent="Şifre en az 8 karakter olmalı ve en az bir büyük harf ile bir rakam içermeli.";
