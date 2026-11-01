@@ -374,6 +374,17 @@ nav.main a.navcta::after{content:"";position:absolute;top:-4px;right:-4px;width:
 .stile small{font-size:13px;color:var(--muted)}
 .stile .pl{height:5px;border-radius:99px;background:#eef2f8;margin-top:10px;overflow:hidden}
 .stile .pl i{display:block;height:100%;border-radius:99px;background:var(--sf)}
+.stiles:has(.ctile){grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:14px;border-radius:26px;background:linear-gradient(135deg,#eef6ff,#fdf1f7 55%,#f1f9ee)}
+@media(min-width:720px){.stiles:has(.ctile){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1040px){.stiles:has(.ctile){grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ctile{flex-direction:row;align-items:center;justify-content:space-between;gap:8px;min-height:84px;padding:16px 16px 16px 18px;border:0;border-radius:22px;color:#fff;background:linear-gradient(135deg,var(--t1),var(--t2));box-shadow:0 10px 22px -12px var(--t2),inset 0 0 0 2px rgba(255,255,255,.22)}
+.ctile:hover{border-color:transparent;box-shadow:0 16px 28px -14px var(--t2),inset 0 0 0 2px rgba(255,255,255,.35)}
+.ctile .ct{min-width:0;flex:1}.ctile b{font:800 16px/1.2 var(--f-display);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.18);display:block}
+.ctile small{color:rgba(255,255,255,.92);font-size:12px;font-weight:700;display:block;margin-top:4px;white-space:nowrap}
+.ctile .ce{font-size:30px;line-height:1;flex:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.2))}
+.ctile .pl{position:absolute;left:18px;right:18px;bottom:9px;height:4px;margin:0;background:rgba(255,255,255,.3)}.ctile .pl i{background:#fff}
+@media(max-width:380px){.ctile{padding:14px 12px 14px 14px;min-height:76px}.ctile b{font-size:15px}.ctile .ce{font-size:28px}}
+
 .duo2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px}
 @media (max-width:900px){.duo2{grid-template-columns:minmax(0,1fr)}}
 .tasks{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden}
@@ -748,20 +759,20 @@ const EXAMS = [
 const EX = Object.fromEntries(EXAMS.map(e=>[e.k,e]));
 const examLong = k => { const [d,y] = k.split("-"); return d+". Dönem "+y+". Yazılı"; };
 const SUBJ = [
-  {s:"turkce",n:"Türkçe",m:"Tr",h:"var(--brand)",g:[5,6,7,8]},
   {s:"matematik",n:"Matematik",m:"∑",h:"var(--brand)",g:[5,6,7,8,9,10,11,12]},
   {s:"fen-bilimleri",n:"Fen Bilimleri",m:"Fn",h:"var(--brand)",g:[5,6,7,8]},
-  {s:"sosyal-bilgiler",n:"Sosyal Bilgiler",m:"Sb",h:"var(--brand)",g:[5,6,7]},
-  {s:"inkilap-tarihi",n:"İnkılap Tarihi",m:"İt",h:"var(--brand)",g:[8,12]},
-  {s:"ingilizce",n:"İngilizce",m:"En",h:"var(--brand)",g:[5,6,7,8,9,10,11,12]},
-  {s:"din-kulturu",n:"Din Kültürü ve Ahlak Bilgisi",m:"Dk",h:"var(--brand)",g:[5,6,7,8,9,10,11,12]},
-  {s:"turk-dili-ve-edebiyati",n:"Türk Dili ve Edebiyatı",m:"Ed",h:"var(--brand)",g:[9,10,11,12]},
   {s:"fizik",n:"Fizik",m:"Fz",h:"var(--brand)",g:[9,10,11,12]},
   {s:"kimya",n:"Kimya",m:"Km",h:"var(--brand)",g:[9,10,11,12]},
   {s:"biyoloji",n:"Biyoloji",m:"By",h:"var(--brand)",g:[9,10,11,12]},
+  {s:"turkce",n:"Türkçe",m:"Tr",h:"var(--brand)",g:[5,6,7,8]},
+  {s:"turk-dili-ve-edebiyati",n:"Türk Dili ve Edebiyatı",m:"Ed",h:"var(--brand)",g:[9,10,11,12]},
+  {s:"ingilizce",n:"İngilizce",m:"En",h:"var(--brand)",g:[5,6,7,8,9,10,11,12]},
   {s:"tarih",n:"Tarih",m:"Th",h:"var(--brand)",g:[9,10,11]},
+  {s:"inkilap-tarihi",n:"İnkılap Tarihi",m:"İt",h:"var(--brand)",g:[8,12]},
   {s:"cografya",n:"Coğrafya",m:"Cğ",h:"var(--brand)",g:[9,10,11,12]},
-  {s:"felsefe",n:"Felsefe",m:"Fl",h:"var(--brand)",g:[10,11,12]}];
+  {s:"sosyal-bilgiler",n:"Sosyal Bilgiler",m:"Sb",h:"var(--brand)",g:[5,6,7]},
+  {s:"felsefe",n:"Felsefe",m:"Fl",h:"var(--brand)",g:[10,11,12]},
+  {s:"din-kulturu",n:"Din Kültürü ve Ahlak Bilgisi",m:"Dk",h:"var(--brand)",g:[5,6,7,8,9,10,11,12]}];
 const SUB = Object.fromEntries(SUBJ.map(x=>[x.s,x]));
 const SCOL = {"turkce":["#d0661d","#fff0e3"],"matematik":["#3b6fd1","#e6efff"],"fen-bilimleri":["#17804f","#e3f5ea"],"sosyal-bilgiler":["#7a4fd0","#f1eafe"],"inkilap-tarihi":["#c0392b","#fdeaea"],"ingilizce":["#1f7f99","#e4f4f8"],"din-kulturu":["#2f7d6b","#e4f3ef"],"turk-dili-ve-edebiyati":["#b8477a","#fbe9f1"],"fizik":["#2f63c9","#e7eefc"],"kimya":["#0f8a86","#e0f5f3"],"biyoloji":["#3f8a2f","#eaf5e3"],"tarih":["#9a5a1f","#f7ecdf"],"cografya":["#2b8a5a","#e3f3ea"],"felsefe":["#6b4fb8","#efeafc"]};
 const SICO = {
@@ -1182,13 +1193,15 @@ function afterRender(){
 
 /* ---------- views ---------- */
 function crumbs(list){ return '<nav class="crumbs wrap" aria-label="Konum">'+list.map((c,i)=> i<list.length-1 ? '<a href="#'+c[0]+'">'+esc(c[1])+'</a><span aria-hidden="true">/</span>' : '<span aria-current="page">'+esc(c[1])+'</span>').join("")+'</nav>'; }
+const TILE={matematik:["#8bc34a","#558b2f","🧮"],"fen-bilimleri":["#26c6da","#00838f","🔬"],fizik:["#5c8fe0","#3949ab","🧲"],kimya:["#f2836b","#d84343","⚗️"],biyoloji:["#ff9f43","#e8590c","🧬"],turkce:["#f06292","#c2185b","📖"],"turk-dili-ve-edebiyati":["#ffa04d","#ea6a12","🪶"],ingilizce:["#1fb5c9","#0b7f93","🔤"],tarih:["#a77bea","#6f3fc6","🏛️"],"inkilap-tarihi":["#9575cd","#5e35b1","📜"],cografya:["#26b5a6","#00796b","🧭"],"sosyal-bilgiler":["#4db6ac","#00897b","🌍"],felsefe:["#e0b030","#b8860b","💭"],"din-kulturu":["#ec5f9c","#ad1457","🌙"]};
 function subjCard(g,s){
   const c=countFor(g,s.s); const lc = S.exam==="1-1" ? libCountGS(g,s.s) : 0; const col=scol(s);
   const st=stepsFor(g,s.s,S.exam); const dn=st.filter(x=>S.done[x.id]).length; const pct=st.length?Math.round(dn/st.length*100):0;
   const cd = S.exam==="1-1" ? calFor(g).find(x=>x.s===s.s) : null;
   const meta=[cd?(parseD(cd.d).getDate()+" "+TR_MON[parseD(cd.d).getMonth()]):"", c.videos?c.videos+" video":"", (c.pdfs+lc)?(c.pdfs+lc)+" PDF":""].filter(Boolean).join(" · ") || "Program hazırlanıyor";
   const full = S.exam==="1-1" && packOf(g,s.s);
-  return `<a class="stile" style="--sf:${col[0]}" href="#${"p-"+g+"-"+s.s+"-"+S.exam}">${full?'<span class="fullb">Tam paket</span>':""}${mono(s)}<b>${esc(s.n)}</b><small>${meta}</small><span class="pl"><i style="width:${pct}%"></i></span></a>`;
+  const T=TILE[s.s]||[col[0],col[0],"📘"];
+  return `<a class="stile ctile" style="--sf:${col[0]};--t1:${T[0]};--t2:${T[1]}" href="#${"p-"+g+"-"+s.s+"-"+S.exam}"><span class="ct"><b>${esc(({"din-kulturu":"Din Kültürü","sosyal-bilgiler":"Sosyal Bilgiler"})[s.s]||s.n)}</b>${cd?`<small>📅 ${parseD(cd.d).getDate()} ${TR_MON[parseD(cd.d).getMonth()]}</small>`:""}</span><span class="ce" aria-hidden="true">${T[2]}</span>${pct?`<span class="pl"><i style="width:${pct}%"></i></span>`:""}</a>`;
 }
 function examCount(){ return S.steps.length; }
 
