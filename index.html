@@ -661,6 +661,7 @@ footer.site .legal nav{display:flex;flex-wrap:wrap;gap:6px 18px}
 @media(max-width:640px){.lad{grid-template-columns:1fr 1fr}}
 .xlinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.xlinks a{padding:8px 12px;border-radius:30px;border:1px solid var(--line);background:var(--paper,#fff);font-weight:700;font-size:13.5px;color:inherit;text-decoration:none}.xold{font-size:13.5px;text-decoration:underline}
 .mebcard{display:flex;align-items:center;gap:14px;margin-top:14px;padding:14px 16px;border-radius:16px;border:1.5px solid #c7d7f5;background:#f3f7ff;color:inherit;text-decoration:none}.mebcard small{display:block;color:var(--muted);font-size:13px}.mebcard .mi{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#1d4ed8;color:#fff;font-weight:900;font-size:13px;flex:none}.mebrow{display:flex;gap:12px;align-items:flex-start;margin-top:12px;flex-wrap:wrap}.mebrow>b{min-width:70px;padding-top:7px}.mebrow>div{display:flex;flex-wrap:wrap;gap:8px;flex:1}.mebrow a{padding:7px 12px;border-radius:30px;border:1px solid #c7d7f5;background:#f3f7ff;font-weight:700;font-size:13.5px;color:#1d4ed8;text-decoration:none}
+.algrp{margin-top:18px}.algrp h2{font-size:22px;margin-bottom:10px}.algrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}.alcard{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--paper,#fff);color:inherit;text-decoration:none}.alcard small{display:block;color:var(--muted);font-size:13px}
 .ytalt{display:inline-block;margin:6px 0 2px;font-size:13px;font-weight:700;color:var(--muted,#555)}
 </style>
 
@@ -1406,14 +1407,20 @@ async function downloadPdf(id){
 }
 
 /* practice */
+function alIds(p){
+  const groups=(p.konular||[]).map(k=>(k.sorular||[]).slice()); groups.push([].concat(...(p.senaryolar||[]).map(s=>s.sorular||[])));
+  const pref=q=>["acik","kisa","sayisal","bosluk"].includes(q.tip)?0:1;
+  groups.forEach(g=>g.sort((a,b)=>pref(a)-pref(b)||b.seviye-a.seviye||String(a.id).localeCompare(String(b.id))));
+  const out=[]; let i=0; while(out.length<50 && groups.some(g=>g.length)){ const g=groups[i++%groups.length]; if(g.length) out.push(g.shift()); }
+  return out.sort((a,b)=>a.seviye-b.seviye).map(q=>q.id);
+}
 function viewPractice(){
-  const f = S.pf || "Tümü";
-  const list = SCN.filter(x=> f==="Tümü" || x.band===f);
+  const M=window.OYK_MEBORNEK||{}; const byG={}; Object.keys(PACKS).forEach(pk=>{ const p=PACKS[pk]; (byG[p.grade]=byG[p.grade]||[]).push(pk); });
   return `${crumbs([["","Ana sayfa"],["ornek-sorular","Örnek sorular"]])}
-<section class="page-hero wrap"><span class="eyebrow">Soru çalışması</span><h1 style="margin-top:12px">Örnek sorular</h1><p class="lede">Ortak yazılıdaki gibi önce durumu anlatan metni oku, sonra açık uçlu soruya kendi cümlelerinle cevap yaz. Puan anahtarını açıp cevabındaki her ölçütü işaretle; puanın karnene işlenir.</p>
-<div class="tabbar" style="margin-top:22px">${["Tümü","Ortaokul","Lise"].map(x=>`<button type="button" role="tab" data-act="pf" data-v="${x}" aria-selected="${x===f}">${x}</button>`).join("")}</div></section>
-<section class="wrap" style="padding-bottom:18px"><div class="panel-card" style="padding:20px"><span class="eyebrow">Resmî kaynak</span><h2 style="font-size:24px;margin:6px 0 4px">MEB örnek soruları (2026)</h2><p class="muted">Millî Eğitim Bakanlığı'nın 9, 10 ve 11. sınıflar için yayımladığı 1. dönem 1. yazılı örnek soruları. Ders seç, resmî sitede açılsın.</p>${[9,10,11].map(g=>`<div class="mebrow"><b>${g}. sınıf</b><div>${Object.keys(window.OYK_MEBORNEK||{}).filter(k=>k.startsWith(g+"-")).map(k=>{ const sl=k.slice(String(g).length+1); return `<a href="${esc(window.OYK_MEBORNEK[k])}" target="_blank" rel="noopener">${esc((SUB[sl]||{n:sl}).n)}</a>`; }).join("")}</div></div>`).join("")}</div></section>
-<section class="wrap" style="display:flex;flex-direction:column;gap:20px;padding-bottom:40px"><h2 style="font-size:24px">Kendini dene</h2>${list.map(scnCard).join("")}</section>`;
+<section class="page-hero wrap"><span class="eyebrow">Soru çalışması</span><h1 style="margin-top:12px">Örnek sorular</h1><p class="lede">Her ders için yazılıdaki gibi 50 soruluk alıştırma: kolaydan zora, tüm konulardan, çoğu açık uçlu ve kısa cevaplı. Açık uçlu cevaplarını sınav okuyucu puanlar ve eksiğini söyler.</p></section>
+<section class="wrap" style="padding-bottom:18px">${Object.keys(byG).sort((a,b)=>a-b).map(g=>`<div class="algrp"><h2>${g}. sınıf</h2><div class="algrid">${byG[g].sort().map(pk=>{ const p=PACKS[pk], s=SUB[p.subject]; const n=alIds(p).length; return `<a class="alcard" href="#al-${pk}" style="--sf:${scol(s)[0]};--sb:${scol(s)[1]}">${mono(s,44)}<span style="flex:1;min-width:0"><b>${esc(s.n)}</b><small>${n} soruluk yazılı alıştırması</small></span><span class="btn btn-primary btn-sm">Başla</span></a>`; }).join("")}</div></div>`).join("")}
+<p class="muted" style="margin-top:14px">Diğer sınıf ve derslerin alıştırmaları hazırlanıyor.</p></section>
+<section class="wrap" style="padding-bottom:40px"><div class="panel-card" style="padding:20px"><span class="eyebrow">Resmî kaynak</span><h2 style="font-size:24px;margin:6px 0 4px">MEB örnek soruları (2026)</h2><p class="muted">Millî Eğitim Bakanlığı'nın 9, 10 ve 11. sınıflar için yayımladığı 1. dönem 1. yazılı örnek soruları. Ders seç, resmî sitede açılsın.</p>${[9,10,11].map(g=>`<div class="mebrow"><b>${g}. sınıf</b><div>${Object.keys(M).filter(k=>k.startsWith(g+"-")).map(k=>{ const sl=k.slice(String(g).length+1); return `<a href="${esc(M[k])}" target="_blank" rel="noopener">${esc((SUB[sl]||{n:sl}).n)}</a>`; }).join("")}</div></div>`).join("")}</div></section>`;
 }
 function scnCard(x){
   const s=SUB[x.s]; const res=S.practice[x.id];
@@ -2125,6 +2132,9 @@ function learnRoute(r){
   if((m=r.match(/^bs-(\d{1,2}-[a-z-]+)-(k\d+)-([1-4])$/))){ const pk=m[1],kid=m[2],lv=+m[3]; const p=PACKS[pk]; const k=p&&(p.konular||[]).find(x=>x.id===kid); if(!k) return viewNotFound();
     if(false) return `<section class="wrap section"><div class="empty"><b>Bu basamak henüz kilitli.</b><span>Önceki basamakta en az %80 başarı gerekiyor.</span><a class="btn btn-primary btn-sm" href="#kn-${pk}-${kid}">Konuya dön</a></div></section>`;
     if(!S.sess || S.sess.key!==r){ startSession("bas",pk,shuffle((k.sorular||[]).filter(q=>q.seviye===lv).map(q=>q.id)),{kid,lv,title:`${lv}. basamak · ${LV[lv]}`,sub:k.ad,back:"kn-"+pk+"-"+kid}); S.sess.key=r; }
+    return viewSession(); }
+  if((m=r.match(/^al-(\d{1,2}-[a-z-]+)$/))){ const pk=m[1], p=PACKS[pk]; if(!p) return viewNotFound(); const s=SUB[p.subject];
+    if(!S.sess || S.sess.key!==r){ startSession("al",pk,alIds(p),{title:`${p.grade}. Sınıf ${s.n} · yazılı alıştırması`,sub:"50 soru · kolaydan zora",back:"ornek-sorular"}); S.sess.key=r; }
     return viewSession(); }
   if((m=r.match(/^sn-(\d{1,2}-[a-z-]+)-(\d+)$/))) return viewSenaryo(m[1],m[2]);
   if((m=r.match(/^sq-(\d{1,2}-[a-z-]+)-(\d+)$/))){ const pk=m[1]; const p=PACKS[pk]; const sn=p&&(p.senaryolar||[]).find(x=>String(x.no)===m[2]); if(!sn) return viewNotFound();
