@@ -2117,7 +2117,7 @@ function learnRoute(r){
   if((m=r.match(/^pe-(\d{1,2})-([a-z-]+)-(\d-\d)$/))) return viewProgram(+m[1],m[2],m[3]);
   if((m=r.match(/^kt-(\d{1,2})-([a-z-]+?)-(\d\d)$/))) return viewKitapBolum(+m[1],m[2],m[3]);
   if((m=r.match(/^kt-(\d{1,2})-([a-z-]+)$/))) return viewKitap(+m[1],m[2]);
-  if((m=r.match(/^og-(\d{1,2}-[a-z-]+)$/))) return viewOg(m[1]);
+  if((m=r.match(/^og-(\d{1,2}-[a-z-]+)$/))){ const P=PACKS[m[1]]; if(P && [9,10,11].includes(+P.grade) && (S.ogTab||"konular")==="konular"){ try{ history.replaceState(null,"","#p-"+P.grade+"-"+P.subject+"-1-1"); }catch(e){} return viewYazili(+P.grade,P.subject); } return viewOg(m[1]); }
   if((m=r.match(/^kn-(\d{1,2}-[a-z-]+)-(k\d+)$/))) return viewKonu(m[1],m[2]);
   if((m=r.match(/^kr-(\d{1,2}-[a-z-]+)-(k\d+)$/))) return viewKartlar(m[1],m[2]);
   if((m=r.match(/^bs-(\d{1,2}-[a-z-]+)-(k\d+)-([1-4])$/))){ const pk=m[1],kid=m[2],lv=+m[3]; const p=PACKS[pk]; const k=p&&(p.konular||[]).find(x=>x.id===kid); if(!k) return viewNotFound();
@@ -2161,7 +2161,7 @@ document.addEventListener("click", e=>{
 document.addEventListener("change", e=>{ const t=e.target; if(t.dataset.act==="sg-tick"){ const pk=route().replace(/^og-/,""); S.learn.sg[pk]=S.learn.sg[pk]||{}; if(t.checked) S.learn.sg[pk][t.dataset.k]=1; else delete S.learn.sg[pk][t.dataset.k]; saveLearn(); } });
 document.addEventListener("input", e=>{ const t=e.target; if(t.dataset.lq && S.sess && S.sess.cur) S.sess.cur.val=t.value; });
 
-window.addEventListener("hashchange",()=>{ closeModal(); const d=$("#drawer"); if(d) d.remove(); render(true); });
+window.addEventListener("hashchange",()=>{ if(!/^#og-/.test(location.hash)) S.ogTab="konular"; closeModal(); const d=$("#drawer"); if(d) d.remove(); render(true); });
 render(true);
 Store.init().catch(()=>{ S.mode="local"; S.ready=true; refresh(); });
 })();
