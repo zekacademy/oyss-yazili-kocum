@@ -1026,7 +1026,7 @@ main.addEventListener("focusout",()=>{ setTimeout(()=>{ if(S.pending){ const ae=
 /* ---------- giriş (kayıt) sistemi ---------- */
 const KAYIT_URL = window.OYK_KAYIT_URL || "";
 const KAYIT_TABLO = "https://docs.google.com/spreadsheets/d/1JaU3eNSvjUbqI6GQeY0CPO53cGwMsrQsZdrPSSZaHHE/edit";
-S.uye = (()=>{ try{ return JSON.parse(localStorage.getItem("oyk:uye")||"null"); }catch(e){ return null; } })();
+S.uye = (()=>{ try{ return JSON.parse(localStorage.getItem("oyk:uye")||sessionStorage.getItem("oyk:uye")||"null"); }catch(e){ return null; } })();
 const GATED = r => /^(kn|bs|al|sn|sq|tk|kr|kt)-/.test(r) || (/^og-/.test(r) && (S.ogTab||"konular")!=="konular") || r==="ornek-sorular" || r==="cevap-rehberi";
 const ILLER = "Adana,Adıyaman,Afyonkarahisar,Ağrı,Aksaray,Amasya,Ankara,Antalya,Ardahan,Artvin,Aydın,Balıkesir,Bartın,Batman,Bayburt,Bilecik,Bingöl,Bitlis,Bolu,Burdur,Bursa,Çanakkale,Çankırı,Çorum,Denizli,Diyarbakır,Düzce,Edirne,Elazığ,Erzincan,Erzurum,Eskişehir,Gaziantep,Giresun,Gümüşhane,Hakkari,Hatay,Iğdır,Isparta,İstanbul,İzmir,Kahramanmaraş,Karabük,Karaman,Kars,Kastamonu,Kayseri,Kilis,Kırıkkale,Kırklareli,Kırşehir,Kocaeli,Konya,Kütahya,Malatya,Manisa,Mardin,Mersin,Muğla,Muş,Nevşehir,Niğde,Ordu,Osmaniye,Rize,Sakarya,Samsun,Şanlıurfa,Siirt,Sinop,Şırnak,Sivas,Tekirdağ,Tokat,Trabzon,Tunceli,Uşak,Van,Yalova,Yozgat,Zonguldak".split(",");
 function viewGiris(){
@@ -1043,8 +1043,9 @@ function viewGiris(){
       <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px"><a href="#" data-act="kodtekrar">Kodu tekrar gönder</a><a href="#" data-act="dogrulaiptal">Başka hesapla giriş yap</a></div>
     </form>`:`<div class="gtabs"><button type="button" data-act="gtab" data-v="kayit" class="${S.gtab!=="giris"?"on":""}">Ücretsiz kaydol</button><button type="button" data-act="gtab" data-v="giris" class="${S.gtab==="giris"?"on":""}">Giriş yap</button></div>
     ${S.gtab==="giris"?`<form id="lform" novalidate>
-      <label class="gf">Telefon<input name="tel" type="tel" inputmode="tel" autocomplete="tel" required placeholder="05xx xxx xx xx"></label>
+      <label class="gf">Telefon veya kullanıcı adı<input name="tel" type="text" autocomplete="username" autocapitalize="none" required placeholder="05xx xxx xx xx"></label>
       <label class="gf">Şifre<input name="pw" type="password" autocomplete="current-password" required></label>
+      <label class="gk ghat"><input type="checkbox" name="hatirla" checked> <span><b>Beni hatırla</b> — bu cihazda bir daha giriş istemesin</span></label>
       <p class="gerr" id="lerr" role="alert"></p>
       <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">Giriş yap ${ICON.arrow}</button>
       <p class="muted" style="font-size:13px">Şifreni unuttuysan zico1453@gmail.com adresine telefon numaranla yaz.</p>
@@ -1061,6 +1062,7 @@ function viewGiris(){
       <p class="muted" style="font-size:12.5px;margin:-4px 0 0">En az 8 karakter; en az bir büyük harf ve bir rakam olmalı.</p>
       <label class="gk"><input type="checkbox" name="kvkk" required> <span><a href="#" data-act="kvkk">Aydınlatma metnini</a> okudum; bilgilerimin yazılı hazırlık hizmeti ve duyurular için kullanılmasını kabul ediyorum. 18 yaşından küçüksem kaydı velimin bilgisiyle yapıyorum.</span></label>
       <label class="gk"><input type="checkbox" name="duyuru"> <span>Yazılı dönemlerinde WhatsApp/SMS ile duyuru almak istiyorum <b>(isteğe bağlı)</b>.</span></label>
+      <label class="gk ghat"><input type="checkbox" name="hatirla" checked> <span><b>Beni hatırla</b> — bu cihazda bir daha giriş istemesin</span></label>
       <p class="gerr" id="gerr" role="alert"></p>
       <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">Ücretsiz kaydol ve devam et ${ICON.arrow}</button>
     </form>`}`}
@@ -1095,7 +1097,7 @@ document.addEventListener("click",e=>{
 },true);
 async function ozet_(tel,pw){ const data=new TextEncoder().encode("oyss-kocum:"+tel+":"+pw); try{ if(window.crypto&&crypto.subtle){ const b=await crypto.subtle.digest("SHA-256",data); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join(""); } }catch(x){} return sha256hex_(data); }
 async function kayitPost_(o){ const r=await fetch(KAYIT_URL,{method:"POST",body:JSON.stringify(o)}); return r.json(); }
-function uyeKaydet_(u){ S.uye=u; S.girisNot=""; try{ localStorage.setItem("oyk:uye",JSON.stringify(u)); }catch(x){} if(route()==="giris") location.hash=(S.girisDon||("p-"+u.sinif+"-matematik-1-1")); else render(true); }
+function uyeKaydet_(u,hat=true){ S.uye=u; S.girisNot=""; try{ const v=JSON.stringify(u); if(hat){ localStorage.setItem("oyk:uye",v); sessionStorage.removeItem("oyk:uye"); } else { sessionStorage.setItem("oyk:uye",v); localStorage.removeItem("oyk:uye"); } }catch(x){} if(route()==="giris") location.hash=(S.girisDon||("p-"+u.sinif+"-matematik-1-1")); else render(true); }
 document.addEventListener("submit",async e=>{
   const id=e.target.id; if(id!=="gform" && id!=="lform" && id!=="vform") return; e.preventDefault();
   if(id==="vform"){ const f=e.target, err=$("#verr"), kod=String(f.kod.value||"").replace(/\D/g,""); if(kod.length!==6) return err.textContent="6 haneli kodu yaz."; const btn=f.querySelector("button[type=submit]"); btn.disabled=true;
@@ -1103,11 +1105,13 @@ document.addEventListener("submit",async e=>{
   const f=e.target, d=Object.fromEntries(new FormData(f).entries()); const err=$(id==="gform"?"#gerr":"#lerr"); err.textContent="";
   let tel=String(d.tel||"").replace(/\D/g,""); if(tel.length===10) tel="0"+tel;
   const btn=f.querySelector("button[type=submit]");
+  const hat=!!d.hatirla;
   if(id==="lform"){
+    if(String(d.tel||"").trim().toLowerCase()==="admin"){ const oz=await ozet_("admin",String(d.pw||"")); if(oz==="da7e7e60ce2b99b4e1e414b57b46edc9f50dd9be78affb846b25bf2e65d0bdc8") return uyeKaydet_({ad:"Yönetici",sinif:"9",tel:"admin",rol:"Yönetici",t:Date.now()},hat); return err.textContent="Kullanıcı adı veya şifre hatalı."; }
     if(!/^05\d{9}$/.test(tel)) return err.textContent="Telefonu 05xx xxx xx xx şeklinde yaz.";
     if(!d.pw) return err.textContent="Şifreni yaz.";
     if(!KAYIT_URL) return err.textContent="Giriş şu an kullanılamıyor.";
-    btn.disabled=true; try{ const oz=await ozet_(tel,d.pw); const j=await kayitPost_({islem:"giris",tel,ozet:oz}); if(j.ok) uyeKaydet_({...j.uye,t:Date.now()}); else if(j.dogrula){ S.dogrula={tel,ozet:oz,eposta:j.eposta}; render(true); } else err.textContent=j.hata||"Giriş yapılamadı."; }catch(x){ err.textContent="Bağlantı kurulamadı, tekrar dene."; } btn.disabled=false; return;
+    btn.disabled=true; try{ const oz=await ozet_(tel,d.pw); const j=await kayitPost_({islem:"giris",tel,ozet:oz}); if(j.ok) uyeKaydet_({...j.uye,t:Date.now()},hat); else if(j.dogrula){ S.dogrula={tel,ozet:oz,eposta:j.eposta}; render(true); } else err.textContent=j.hata||"Giriş yapılamadı."; }catch(x){ err.textContent="Bağlantı kurulamadı, tekrar dene."; } btn.disabled=false; return;
   }
   if(!d.rol) return err.textContent="Öğrenci mi veli mi olduğunu seç.";
   if(String(d.ad||"").trim().split(/\s+/).length<2) return err.textContent="Adını ve soyadını yaz.";
@@ -1122,7 +1126,7 @@ document.addEventListener("submit",async e=>{
   const u={ad:d.ad.trim(),sinif:d.sinif,tel,rol:d.rol,il:d.il||"",okul:(d.okul||"").trim(),t:Date.now()};
   if(KAYIT_URL){ btn.disabled=true; try{ const oz=await ozet_(tel,pw); const j=await kayitPost_({...u,eposta:ep,kvkk:true,duyuru:f.duyuru.checked,cid,src:location.hash.slice(1),ozet:oz}); btn.disabled=false; if(!j.ok){ err.textContent=j.hata||"Kayıt yapılamadı."; if(/zaten kayıt/.test(j.hata||"")){ S.gtab="giris"; setTimeout(()=>render(false),1500); } return; }
     if(j.dogrula){ S.dogrula={tel,ozet:oz,eposta:ep,uyari:j.gonderildi===false?"Kod şu an gönderilemedi (günlük e-posta sınırı dolmuş olabilir). Biraz sonra \"Kodu tekrar gönder\"e bas.":""}; render(true); return; } }catch(x){ btn.disabled=false; return err.textContent="Bağlantı kurulamadı, tekrar dene."; } }
-  uyeKaydet_(u);
+  uyeKaydet_(u,hat);
 });
 async function kayitlariGetir(){
   const key=(()=>{ try{ return localStorage.getItem("oyk:akey")||""; }catch(e){ return ""; } })(); if(!key||!KAYIT_URL) return null;
@@ -1149,7 +1153,7 @@ document.addEventListener("click",e=>{ const a=e.target.closest("[data-act]"); i
   else if(act==="kodtekrar"){ e.preventDefault(); const er=$("#verr"); er.textContent="Gönderiliyor..."; kayitPost_({islem:"kodtekrar",tel:S.dogrula.tel,ozet:S.dogrula.ozet}).then(j=>{ er.textContent=j.ok?"Yeni kod gönderildi.":(j.hata||"Gönderilemedi."); }).catch(()=>{ er.textContent="Bağlantı kurulamadı."; }); }
   else if(act==="akey"){ const v=$("#akey").value.trim(); try{ localStorage.setItem("oyk:akey",v); }catch(x){} render(false); }
   else if(act==="kcsv"){ const R=S.kayitRows; if(!R) return; const csv="﻿"+R.map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(";")).join("\n"); const a2=document.createElement("a"); a2.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"})); a2.download="oyss-kayitlar.csv"; a2.click(); }
-  else if(act==="cikis"){ e.preventDefault(); try{ localStorage.removeItem("oyk:uye"); }catch(x){} S.uye=null; location.hash=""; render(true); }
+  else if(act==="cikis"){ e.preventDefault(); try{ localStorage.removeItem("oyk:uye"); sessionStorage.removeItem("oyk:uye"); }catch(x){} S.uye=null; location.hash=""; render(true); }
 });
 function render(top){
   S.route = route();
