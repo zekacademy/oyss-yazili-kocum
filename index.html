@@ -1222,7 +1222,6 @@ function afterRender(){
   $$("[data-autoplay]").forEach(el=>mountPlayer(el));
   $$("[data-inline-pdf]").forEach(el=>mountInlinePdf(el));
   $$(".kitap[data-kf]").forEach(el=>mountKitap(el));
-  $$("[data-rank]").forEach(el=>rankYukle(el));
   startTyping();
 }
 
@@ -2312,8 +2311,7 @@ function dnSection(pk,p){ const ms=p.mebSenaryolar||[]; if(!ms.length) return ""
   return `<section class="wrap ysec" id="y-dn"><h2><span class="stepno">4</span> Senaryona göre deneme yazılısı</h2>${S.uye?"":`<a class="lockbar" href="#giris">🔒 <span>Deneme yazılısını çözmek için <b>ücretsiz kaydol</b> ya da giriş yap.</span></a>`}
   <p class="muted">Okulunun duyurduğu senaryoyu seç. Sorular MEB'in resmî konu–soru dağılımına göre gelir; cevabını yaz, sınav okuyucu 100 üzerinden puanlasın.${best!=null?` En iyi puanın: <b class="num">${best}</b>`:""}</p>
   <div class="zsel" role="group" aria-label="Zorluk">${Object.entries(ZOR).map(([k,l])=>`<button type="button" class="${k===z?"on":""}" data-act="dn-z" data-v="${k}">${l}</button>`).join("")}</div>
-  <div class="dngrid">${ms.map(m=>{ const n=m.dagilim.reduce((a,d)=>a+d.soru,0); return `<a class="dncard" href="#dn-${pk}-${m.no}-${z}"><b>Senaryo ${m.no}</b><span class="num">${n} açık uçlu soru · ${n>=7?40:30} dk</span><small>${m.dagilim.map(d=>`${esc(kcode(d.kazanim))}: ${d.soru}`).join(" · ")}</small><i>Başla →</i></a>`; }).join("")}</div>
-  <div class="rank" data-rank="${pk}"><div class="rank-h"><span class="live">● CANLI SIRALAMA</span><b>${p.grade}. Sınıf ${esc(SUB[p.subject].n)} yazılı sıralaması</b></div><div class="rank-b"><span class="muted">Yükleniyor…</span></div></div></section>`; }
+  <div class="dngrid">${ms.map(m=>{ const n=m.dagilim.reduce((a,d)=>a+d.soru,0); return `<a class="dncard" href="#dn-${pk}-${m.no}-${z}"><b>Senaryo ${m.no}</b><span class="num">${n} açık uçlu soru · ${n>=7?40:30} dk</span><small>${m.dagilim.map(d=>`${esc(kcode(d.kazanim))}: ${d.soru}`).join(" · ")}</small><i>Başla →</i></a>`; }).join("")}</div></section>`; }
 const RANKC={};
 async function rankYukle(el){ const pk=el.dataset.rank; const b=el.querySelector(".rank-b"); if(!KAYIT_URL||!b) return;
   try{ let d=RANKC[pk]; if(!d||Date.now()-d.t>60000){ const r=await fetch(KAYIT_URL+"?sira="+encodeURIComponent(pk)); const j=await r.json(); d=RANKC[pk]={t:Date.now(),j}; }
@@ -2330,7 +2328,6 @@ function viewDenemeEnd(){ const s=S.sess, p=PACKS[s.pk], sb=SUB[p.subject]; cons
     ${mono(sb,56)}<h1 style="font-size:30px">${esc(s.meta.title||"Deneme yazılısı")}</h1>
     <div class="ring" style="--p:${puan}"><b class="num">${puan}</b><span>100 üzerinden</span></div>
     <div class="kkarne">${Object.entries(byK).map(([k,v])=>{ const pc=Math.round(v.t/v.n*100); return `<div><span>${esc(k)}</span><i><b style="width:${pc}%"></b></i><em class="num">%${pc}</em></div>`; }).join("")}</div>
-    ${can?(sent?`<p class="muted">✓ Puanın sıralamaya gönderildi.</p>`:`<label class="gk" style="text-align:left;max-width:46ch"><input type="checkbox" id="dnOnay"> <span>Adımın ve soyadımın baş harfi ile ilimin (ör. "Ayşe Y. · İzmir") sıralamada görünmesine izin veriyorum.</span></label><button class="btn btn-primary" type="button" data-act="dn-gonder">Sıralamaya gir</button><p class="muted" style="font-size:13px;max-width:46ch">İzin vermezsen puanın yalnızca sana görünür, sıralamada yer almazsın.</p>`):""}
     <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><button class="btn btn-ghost" type="button" data-act="sess-again">Aynı senaryoyu yeniden çöz</button><a class="btn btn-ghost" href="#p-${p.grade}-${p.subject}-1-1">Ders sayfasına dön</a></div></div></section>`; }
 function yaklasanKartlar(){ const now=[]; [5,6,7,9,10,11].forEach(g=>calFor(g).forEach(x=>{ if(daysTo(x.d)>=0) now.push({g,...x}); }));
   now.sort((a,b)=>a.d.localeCompare(b.d)||a.g-b.g); const grp=[]; now.forEach(x=>{ const o=grp.find(y=>y.s===x.s&&y.d===x.d); if(o) o.gs.push(x.g); else grp.push({...x,gs:[x.g]}); }); const top=grp.slice(0,6); if(!top.length) return "";
