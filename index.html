@@ -689,6 +689,15 @@ footer.site .legal nav{display:flex;flex-wrap:wrap;gap:6px 18px}
 .ybh{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}.ybtag{font-size:12px;font-weight:900;letter-spacing:.06em}.ybrow.yr .ybtag{color:#fff3c4}.ybrow.bg .ybtag{color:var(--muted)}.ybh b{font:900 22px/1.2 var(--f-display)}.ybrow.yr small{color:rgba(255,255,255,.9)}.ybrow.bg small{color:var(--muted)}
 .ybchips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}@media(max-width:560px){.ybchips{grid-template-columns:1fr 1fr}.ybchip .mono{display:none}.ybh b{font-size:20px}}.ybchip{display:flex;align-items:center;gap:8px;background:#fff;color:var(--ink);text-decoration:none;border-radius:14px;padding:8px 10px;border-left:5px solid var(--sf)}.ybchip b{display:block;font-size:14px}.ybchip small{display:block;font-size:12px;color:var(--brand-ink,#14864f)!important;font-weight:700}
 .ybrow.bg .ybchip{border:1px solid var(--line);border-left:5px solid var(--sf)}
+.gsh{font:900 clamp(26px,6vw,36px)/1.1 var(--f-display);margin:10px 0 14px}
+.gtiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(min-width:760px){.gtiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.gtile{position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:150px;padding:14px 14px 12px;border-radius:22px;color:#fff;text-decoration:none;background:radial-gradient(120% 90% at 100% 0%,rgba(255,255,255,.25),transparent 55%),linear-gradient(155deg,var(--a),var(--b));box-shadow:0 5px 0 color-mix(in srgb,var(--b) 70%,#000),0 14px 24px -14px var(--b);transition:transform .15s}
+.gtile:active{transform:translateY(3px);box-shadow:0 2px 0 color-mix(in srgb,var(--b) 70%,#000)}.gtile:hover{transform:translateY(-3px)}
+.gtile .gl{font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+.gtile .gn{display:flex;align-items:baseline;margin:4px 0 10px}.gtile b{font:900 58px/0.95 var(--f-display);text-shadow:0 3px 0 rgba(0,0,0,.12)}.gtile .gs{font-weight:900;font-size:19px;margin-left:2px}
+.gtile .gti{position:absolute;right:12px;top:12px;width:40px;height:40px;stroke:#fff;fill:none;stroke-width:1.8;opacity:.9}
+.gtile em{margin-top:auto;font-style:normal;font-size:12px;font-weight:800;background:rgba(255,255,255,.95);color:var(--b);padding:4px 9px;border-radius:99px;align-self:flex-start;max-width:calc(100% - 34px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gtile .ggo{position:absolute;right:12px;bottom:12px;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.25);display:grid;place-items:center}.gtile .ggo svg{width:15px;height:15px;stroke:#fff}
 .vwrap{display:flex;flex-direction:column;gap:8px}.vact{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .vpdf{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:var(--brand-ink,#14864f);background:var(--brand-soft,#e6f6ec);padding:7px 12px;border-radius:99px;text-decoration:none}.vpdf svg{width:15px;height:15px}
 .vdone{font:800 13px/1 var(--f-body,inherit);border:1.5px solid var(--line);background:var(--paper);color:var(--ink);padding:8px 12px;border-radius:99px;cursor:pointer;margin-left:auto}.vdone.on{background:var(--brand);border-color:var(--brand);color:#fff}
@@ -831,6 +840,7 @@ const sIcon = s => '<svg viewBox="0 0 24 24" aria-hidden="true">'+(SICO[s.s]||'<
 function mono(s,size){ const c=scol(s); const z=size?`width:${size}px;height:${size}px;border-radius:${Math.round(size/3.4)}px;`:""; return `<span class="mono" style="${z}--sf:${c[0]};--sb:${c[1]}">${sIcon(s)}</span>`; }
 const subjectsFor = g => SUBJ.filter(x=>x.g.includes(+g));
 const GRADES = [5,6,7,8,9,10,11,12];
+const GT = {5:["#ff9a3c","#e2551b"],6:["#f0618f","#b8235a"],7:["#9b6cf0","#5a32b8"],8:["#ef5350","#a3171a"],9:["#3d8bfd","#1b4fc4"],10:["#16b3a3","#0b6f66"],11:["#27ae60","#13693a"]};
 const GC = {
   5:["#5fb98a","#2f7d55","puzzle","Merakın ilk yazılısı"],6:["#4aa596","#1f6e64","magnet","Ortaokulun ikinci yılı"],
   7:["#6aa35a","#3b7330","scope","Konular derinleşiyor"],8:["#3f9a75","#175c43","hour","LGS yılı, sağlam temel"],
@@ -1369,11 +1379,9 @@ function viewPrograms(){
   const big=[9,10,11], small=[5,6,7,8,12];
   const lb = leaderboard(true).slice(0,5);
   return `${crumbs([["","Ana sayfa"],["yazililar","Yazılı hazırlık programı"]])}
-<section class="page-hero wrap"><span class="eyebrow">Yazılı hazırlık programı</span><h1 style="margin-top:12px">Sınıfını seç ve başla!</h1><p class="lede">Her sınıf için ders ders hazırlanmış program: konu PDF'i, çözüm videosu, soru çalışması. Adımları sırayla bitir, puanını topla.</p></section>
-<section class="wrap">
-  <div class="grade-hero">${big.map(g=>{const c=GC[g];return `<a class="gcard" style="--c1:${c[0]};--c2:${c[1]}" href="#s${g}">${svgIco(c[2],"gicon")}<div><h3>${g}. Sınıf</h3><p style="margin-top:12px">${g}. sınıfın tüm derslerinde yazılı PDF'leri, video anlatımlar ve çalışma programı</p></div><span class="go">Hemen başla ${ICON.arrow}</span></a>`;}).join("")}</div>
-  <p class="eyebrow" style="text-align:center;margin-top:30px;color:var(--muted)">Diğer sınıflar</p>
-  <div class="grade-mini">${small.map(g=>{const c=GC[g];return `<a class="gmini" style="--c1:${c[0]};--c2:${c[1]}" href="#s${g}">${g}. Sınıf ${svgIco(c[2])}</a>`;}).join("")}</div>
+<section class="wrap" style="padding-top:8px"><h1 class="gsh">Sınıfını seç 👇</h1>
+  <div class="gtiles">${[9,10,11,5,6,7,8].map(g=>{ const c=GT[g]; const nx=nextExamFor(g); const sb=nx&&SUB[nx.s]; const dt=nx?daysTo(nx.d):null;
+    return `<a class="gtile" style="--a:${c[0]};--b:${c[1]}" href="#s${g}"><span class="gl">${g<=8?"Ortaokul":"Lise"}</span><span class="gn"><b class="num">${g}</b><span class="gs">. Sınıf</span></span>${svgIco(GC[g][2],"gti")}${nx?`<em>${dt===0?"Bugün":dt===1?"Yarın":dt+" gün sonra"}: ${esc(({"fen-bilimleri":"Fen","din-kulturu":"Din Kültürü","sosyal-bilgiler":"Sosyal","turk-dili-ve-edebiyati":"Edebiyat","inkilap-tarihi":"İnkılap"})[nx.s]||sb.n)}</em>`:`<em>Derslere git</em>`}<i class="ggo">${ICON.arrow}</i></a>`; }).join("")}</div>
   <div class="duo">
     <div class="community">
       <svg class="bigicon" viewBox="0 0 24 24"><path d="M4 20l1.5-4A8 8 0 1 1 8 19z"/></svg>
