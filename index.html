@@ -1115,8 +1115,7 @@ function viewGiris(){
       <div class="g2"><label class="gf">Sınıf<select name="sinif" required><option value="">Seç</option>${[5,6,7,8,9,10,11,12].map(g=>`<option>${g}</option>`).join("")}</select></label>
       <label class="gf">Telefon<input name="tel" type="tel" inputmode="tel" autocomplete="tel" required placeholder="05xx xxx xx xx"></label></div>
       <label class="gf">E-posta<input name="eposta" type="email" inputmode="email" autocomplete="email" required maxlength="100" placeholder="ornek@gmail.com"><small>Şifreni unutursan sana bu adresten ulaşırız.</small></label>
-      <div class="g2"><label class="gf">İl <small>(isteğe bağlı)</small><select name="il"><option value="">Seç</option>${ILLER.map(x=>`<option>${x}</option>`).join("")}</select></label>
-      <label class="gf">Okul <small>(isteğe bağlı)</small><input name="okul" maxlength="80" placeholder="Okulunun adı"></label></div>
+      <label class="gf">İl <small>(isteğe bağlı)</small><select name="il"><option value="">Seç</option>${ILLER.map(x=>`<option>${x}</option>`).join("")}</select></label>
       <div class="g2"><label class="gf">Şifre<input name="pw" type="password" autocomplete="new-password" required minlength="8"></label>
       <label class="gf">Şifre tekrar<input name="pw2" type="password" autocomplete="new-password" required></label></div>
       <p class="muted" style="font-size:12.5px;margin:-4px 0 0">En az 8 karakter; en az bir büyük harf ve bir rakam olmalı.</p>
@@ -1132,7 +1131,7 @@ function kvkkMetni(){
   closeModal(); const m=document.createElement("div"); m.className="modal"; m.id="modal";
   m.innerHTML=`<div class="box" style="max-width:640px;height:auto"><div class="mh"><b>Aydınlatma metni</b><button class="iconbtn" type="button" data-act="close" aria-label="Kapat">✕</button></div><div class="mb prose" style="padding:20px">
   <p><b>Veri sorumlusu:</b> Zekacademy (OYSS Yazılı Koçum, Zekacademy'nin bir kuruluşudur). İletişim: <a href="mailto:zico1453@gmail.com">zico1453@gmail.com</a></p>
-  <p><b>İşlenen veriler:</b> Ad soyad, sınıf, telefon, e-posta, rol (öğrenci/veli); isteğe bağlı olarak il ve okul; kayıt zamanı ve cihaz kimliği.</p>
+  <p><b>İşlenen veriler:</b> Ad soyad, sınıf, telefon, e-posta, rol (öğrenci/veli); isteğe bağlı olarak il; kayıt zamanı ve cihaz kimliği.</p>
   <p><b>Amaç:</b> Sana uygun yazılı hazırlık içeriği sunmak, üyeliğini yönetmek  ve site kullanımını istatistiksel olarak değerlendirmek. Telefonuna WhatsApp/SMS ile duyuru yalnızca ayrıca izin verirsen gönderilir; bu izni istediğin zaman geri alabilirsin.</p>
   <p><b>Saklama ve aktarım:</b> Veriler yalnızca yöneticinin erişebildiği Google E-Tablolar üzerinde saklanır; bu hizmetin sunucuları yurt dışında olabilir. Veriler üçüncü kişilerle paylaşılmaz, satılmaz ve kayıt tarihinden itibaren en fazla 2 yıl saklandıktan sonra silinir.</p>
   <p><b>Hakların:</b> 6698 sayılı KVKK'nın 11. maddesi uyarınca verilerinin işlenip işlenmediğini öğrenme, düzeltilmesini veya silinmesini isteme gibi haklara sahipsin. Talebini yukarıdaki e-posta adresine iletebilirsin.</p>
