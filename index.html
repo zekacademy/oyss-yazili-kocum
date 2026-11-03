@@ -690,7 +690,18 @@ footer.site .legal nav{display:flex;flex-wrap:wrap;gap:6px 18px}
 .ybchips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}@media(max-width:560px){.ybchips{grid-template-columns:1fr 1fr}.ybchip .mono{display:none}.ybh b{font-size:20px}}.ybchip{display:flex;align-items:center;gap:8px;background:#fff;color:var(--ink);text-decoration:none;border-radius:14px;padding:8px 10px;border-left:5px solid var(--sf)}.ybchip b{display:block;font-size:14px}.ybchip small{display:block;font-size:12px;color:var(--brand-ink,#14864f)!important;font-weight:700}
 .ybrow.bg .ybchip{border:1px solid var(--line);border-left:5px solid var(--sf)}
 .gsh{font:900 clamp(26px,6vw,36px)/1.1 var(--f-display);margin:10px 0 14px}
-.gtiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(min-width:760px){.gtiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.gblk{border-radius:26px;padding:14px 12px 16px;margin-bottom:16px}
+.gblk.lise{background:linear-gradient(160deg,#0f2a5c,#1a1f4e);box-shadow:0 14px 28px -16px #0f2a5c}
+.gblk.orta{background:linear-gradient(160deg,#fff1dc,#ffe3d3);border:2px solid #ffd0a8}
+.gbh{display:flex;align-items:center;gap:8px;margin:0 4px 12px}.gbh .gbi{font-size:22px}.gbh b{font:900 20px/1 var(--f-display);letter-spacing:.02em;text-transform:uppercase}.gbh small{margin-left:auto;font-weight:800;font-size:12px;padding:4px 10px;border-radius:99px}
+.gblk.lise .gbh b{color:#fff}.gblk.lise .gbh small{background:rgba(255,255,255,.14);color:#cfe0ff}
+.gblk.orta .gbh b{color:#b3400a}.gblk.orta .gbh small{background:#fff;color:#c2560f}
+.gtiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gblk.lise .gtiles{grid-template-columns:1fr;gap:10px}
+.gblk.lise .gtile{min-height:0;flex-direction:row;align-items:center;gap:12px;padding:12px 14px}
+.gblk.lise .gtile .gn{margin:0;min-width:118px}.gblk.lise .gtile b{font-size:50px}
+.gblk.lise .gtile em{margin:0;align-self:center}.gblk.lise .gtile .gti{top:50%;right:52px;transform:translateY(-50%);width:30px;height:30px;opacity:.35}.gblk.lise .gtile .ggo{top:50%;bottom:auto;transform:translateY(-50%)}
+@media(min-width:760px){.gblk.lise .gtiles{grid-template-columns:repeat(3,minmax(0,1fr))}.gblk.orta .gtiles{grid-template-columns:repeat(4,minmax(0,1fr))}.gblk.lise .gtile{flex-direction:column;align-items:flex-start;min-height:150px}.gblk.lise .gtile .gti{top:12px;right:12px;transform:none;width:40px;height:40px;opacity:.9}.gblk.lise .gtile .ggo{top:auto;bottom:12px;transform:none}.gblk.lise .gtile em{margin-top:auto;align-self:flex-start}}
 .gtile{position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:150px;padding:14px 14px 12px;border-radius:22px;color:#fff;text-decoration:none;background:radial-gradient(120% 90% at 100% 0%,rgba(255,255,255,.25),transparent 55%),linear-gradient(155deg,var(--a),var(--b));box-shadow:0 5px 0 color-mix(in srgb,var(--b) 70%,#000),0 14px 24px -14px var(--b);transition:transform .15s}
 .gtile:active{transform:translateY(3px);box-shadow:0 2px 0 color-mix(in srgb,var(--b) 70%,#000)}.gtile:hover{transform:translateY(-3px)}
 .gtile .gl{font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
@@ -840,7 +851,7 @@ const sIcon = s => '<svg viewBox="0 0 24 24" aria-hidden="true">'+(SICO[s.s]||'<
 function mono(s,size){ const c=scol(s); const z=size?`width:${size}px;height:${size}px;border-radius:${Math.round(size/3.4)}px;`:""; return `<span class="mono" style="${z}--sf:${c[0]};--sb:${c[1]}">${sIcon(s)}</span>`; }
 const subjectsFor = g => SUBJ.filter(x=>x.g.includes(+g));
 const GRADES = [5,6,7,8,9,10,11,12];
-const GT = {5:["#ff9a3c","#e2551b"],6:["#f0618f","#b8235a"],7:["#9b6cf0","#5a32b8"],8:["#ef5350","#a3171a"],9:["#3d8bfd","#1b4fc4"],10:["#16b3a3","#0b6f66"],11:["#27ae60","#13693a"]};
+const GT = {5:["#ffb020","#e07a00"],6:["#ff7a45","#d9480f"],7:["#f0618f","#b8235a"],8:["#ef5350","#a3171a"],9:["#4d9bff","#1b4fc4"],10:["#7b6cff","#4130c4"],11:["#1fb8c9","#0b6f80"]};
 const GC = {
   5:["#5fb98a","#2f7d55","puzzle","Merakın ilk yazılısı"],6:["#4aa596","#1f6e64","magnet","Ortaokulun ikinci yılı"],
   7:["#6aa35a","#3b7330","scope","Konular derinleşiyor"],8:["#3f9a75","#175c43","hour","LGS yılı, sağlam temel"],
@@ -1380,20 +1391,17 @@ function viewPrograms(){
   const lb = leaderboard(true).slice(0,5);
   return `${crumbs([["","Ana sayfa"],["yazililar","Yazılı hazırlık programı"]])}
 <section class="wrap" style="padding-top:8px"><h1 class="gsh">Sınıfını seç 👇</h1>
-  <div class="gtiles">${[9,10,11,5,6,7,8].map(g=>{ const c=GT[g]; const nx=nextExamFor(g); const sb=nx&&SUB[nx.s]; const dt=nx?daysTo(nx.d):null;
-    return `<a class="gtile" style="--a:${c[0]};--b:${c[1]}" href="#s${g}"><span class="gl">${g<=8?"Ortaokul":"Lise"}</span><span class="gn"><b class="num">${g}</b><span class="gs">. Sınıf</span></span>${svgIco(GC[g][2],"gti")}${nx?`<em>${dt===0?"Bugün":dt===1?"Yarın":dt+" gün sonra"}: ${esc(({"fen-bilimleri":"Fen","din-kulturu":"Din Kültürü","sosyal-bilgiler":"Sosyal","turk-dili-ve-edebiyati":"Edebiyat","inkilap-tarihi":"İnkılap"})[nx.s]||sb.n)}</em>`:`<em>Derslere git</em>`}<i class="ggo">${ICON.arrow}</i></a>`; }).join("")}</div>
-  <div class="duo">
+  ${(()=>{ const tile=g=>{ const c=GT[g]; const nx=nextExamFor(g); const sb=nx&&SUB[nx.s]; const dt=nx?daysTo(nx.d):null;
+    return `<a class="gtile" style="--a:${c[0]};--b:${c[1]}" href="#s${g}"><span class="gn"><b class="num">${g}</b><span class="gs">. Sınıf</span></span>${svgIco(GC[g][2],"gti")}${nx?`<em>${dt===0?"Bugün":dt===1?"Yarın":dt+" gün sonra"}: ${esc(({"fen-bilimleri":"Fen","din-kulturu":"Din Kültürü","sosyal-bilgiler":"Sosyal","turk-dili-ve-edebiyati":"Edebiyat","inkilap-tarihi":"İnkılap"})[nx.s]||sb.n)}</em>`:`<em>Derslere git</em>`}<i class="ggo">${ICON.arrow}</i></a>`; };
+    return `<div class="gblk lise"><div class="gbh"><span class="gbi">🎓</span><b>Lise</b><small>9 · 10 · 11. sınıf</small></div><div class="gtiles">${[9,10,11].map(tile).join("")}</div></div>
+  <div class="gblk orta"><div class="gbh"><span class="gbi">🎒</span><b>Ortaokul</b><small>5 · 6 · 7 · 8. sınıf</small></div><div class="gtiles">${[5,6,7,8].map(tile).join("")}</div></div>`; })()}
+  <div class="duo" style="grid-template-columns:1fr">
     <div class="community">
       <svg class="bigicon" viewBox="0 0 24 24"><path d="M4 20l1.5-4A8 8 0 1 1 8 19z"/></svg>
       <span class="eyebrow" style="color:#d9f5e6;position:relative">Topluluk</span>
       <h3>Gelişmeleri kaçırma, kanala katıl!</h3>
       <p>Yeni PDF'ler, videolar ve takvim değişiklikleri ilk olarak kanalda duyurulur.</p>
       ${S.settings.whatsapp ? `<a class="btn" href="${esc(S.settings.whatsapp)}" target="_blank" rel="noopener">${ICON.chat} Kanala katıl</a>` : `<span class="btn" aria-disabled="true" style="opacity:.85">${ICON.chat} Kanal bağlantısı yakında</span>`}
-    </div>
-    <div class="panel-card lb">
-      <div class="lb-head"><div><h3>Sıralama tablosu</h3><p class="muted">Haftalık sıralama · her pazartesi sıfırlanır</p></div><svg viewBox="0 0 40 48" width="36" aria-hidden="true"><path d="M10 0l10 16L30 0" fill="none" stroke="#2563eb" stroke-width="5"/><circle cx="20" cy="30" r="14" fill="#f4c84a"/><path d="M20 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff6d0"/></svg></div>
-      ${lbTable(lb)}
-      <a href="#siralama" style="display:flex;justify-content:space-between;font-weight:800;text-decoration:none;margin-top:14px">Tümünü gör ${ICON.arrow}</a>
     </div>
   </div>
 </section>
