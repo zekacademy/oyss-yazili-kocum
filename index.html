@@ -1396,7 +1396,7 @@ function viewPrograms(){
   const lb = leaderboard(true).slice(0,5);
   return `${crumbs([["","Ana sayfa"],["yazililar","Yazılı hazırlık programı"]])}
 <section class="wrap" style="padding-top:8px"><h1 class="gsh">Sınıfını seç 👇</h1>
-  ${(()=>{ const tile=g=>{ const c=GT[g]; const nx=nextExamFor(g); const sb=nx&&SUB[nx.s]; const dt=nx?daysTo(nx.d):null;
+  ${(()=>{ const tile=g=>{ const c=GT[g]; const og=new Date().getHours()>=12; const nx=calFor(g).find(x=>daysTo(x.d)>=(og?1:0))||null; const sb=nx&&SUB[nx.s]; const dt=nx?daysTo(nx.d):null;
     return `<a class="gtile" style="--a:${c[0]};--b:${c[1]}" href="#s${g}"><span class="gn"><b class="num">${g}</b><span class="gs">. Sınıf</span></span>${svgIco(GC[g][2],"gti")}${nx?`<em>${dt===0?"Bugün":dt===1?"Yarın":dt+" gün sonra"}: ${esc(({"fen-bilimleri":"Fen","din-kulturu":"Din Kültürü","sosyal-bilgiler":"Sosyal","turk-dili-ve-edebiyati":"Edebiyat","inkilap-tarihi":"İnkılap"})[nx.s]||sb.n)}</em>`:`<em>Derslere git</em>`}<i class="ggo">${ICON.arrow}</i></a>`; };
     return `<div class="gblk lise"><div class="gbh"><span class="gbi">🎓</span><b>Lise</b><small>9 · 10 · 11. sınıf</small></div><div class="gtiles">${[9,10,11].map(tile).join("")}</div></div>
   <div class="gblk orta"><div class="gbh"><span class="gbi">🎒</span><b>Ortaokul</b><small>5 · 6 · 7 · 8. sınıf</small></div><div class="gtiles">${[5,6,7,8].map(tile).join("")}</div></div>`; })()}
