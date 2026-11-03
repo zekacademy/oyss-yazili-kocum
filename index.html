@@ -685,6 +685,10 @@ footer.site .legal nav{display:flex;flex-wrap:wrap;gap:6px 18px}
 .kbcard{display:flex;align-items:center;gap:14px;margin:14px 0 4px;padding:16px;border-radius:18px;text-decoration:none;color:#fff;background:radial-gradient(120% 120% at 100% 0%,rgba(255,255,255,.18),transparent 55%),linear-gradient(150deg,#2f8a3f,#14532d);box-shadow:0 4px 0 #0f3d22}.kbcard .kbk{font-size:30px;background:#fff;border-radius:14px;width:52px;height:52px;display:grid;place-items:center;flex:none}.kbcard em{font-style:normal;font-size:11px;font-weight:800;background:#fdf3c8;color:#3a2c00;padding:2px 8px;border-radius:99px}.kbcard b{display:block;font:800 18px/1.2 var(--f-display);margin-top:4px}.kbcard small{display:block;color:rgba(255,255,255,.85);font-size:13px;margin-top:2px}.kbcard .kbgo{font-weight:800;background:#fff;color:#14532d;padding:8px 12px;border-radius:99px;white-space:nowrap;font-size:13px}@media(max-width:560px){.kbcard{flex-wrap:wrap;align-items:flex-start}.kbcard>span:nth-child(2){flex:1 1 calc(100% - 70px)!important}.kbcard .kbgo{margin-left:66px}}
 .kzoz .kpage{scroll-margin-top:120px;box-shadow:0 6px 20px -10px rgba(0,0,0,.25);border-radius:8px;overflow:hidden;margin-bottom:14px}
 .hsil{color:#c62828!important;border-color:#f3c4c4!important}
+.ybant{padding-top:14px}.ybrow{border-radius:20px;padding:14px;margin-bottom:10px}.ybrow.yr{background:linear-gradient(150deg,#ff7a3d,#e0442a);color:#fff;box-shadow:0 4px 0 #a92d17}.ybrow.bg{background:var(--paper);border:1.5px solid var(--line)}
+.ybh{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}.ybtag{font-size:12px;font-weight:900;letter-spacing:.06em}.ybrow.yr .ybtag{color:#fff3c4}.ybrow.bg .ybtag{color:var(--muted)}.ybh b{font:900 22px/1.2 var(--f-display)}.ybrow.yr small{color:rgba(255,255,255,.9)}.ybrow.bg small{color:var(--muted)}
+.ybchips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}@media(max-width:560px){.ybchips{grid-template-columns:1fr 1fr}.ybchip .mono{display:none}.ybh b{font-size:20px}}.ybchip{display:flex;align-items:center;gap:8px;background:#fff;color:var(--ink);text-decoration:none;border-radius:14px;padding:8px 10px;border-left:5px solid var(--sf)}.ybchip b{display:block;font-size:14px}.ybchip small{display:block;font-size:12px;color:var(--brand-ink,#14864f)!important;font-weight:700}
+.ybrow.bg .ybchip{border:1px solid var(--line);border-left:5px solid var(--sf)}
 .vwrap{display:flex;flex-direction:column;gap:8px}.vact{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .vpdf{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:var(--brand-ink,#14864f);background:var(--brand-soft,#e6f6ec);padding:7px 12px;border-radius:99px;text-decoration:none}.vpdf svg{width:15px;height:15px}
 .vdone{font:800 13px/1 var(--f-body,inherit);border:1.5px solid var(--line);background:var(--paper);color:var(--ink);padding:8px 12px;border-radius:99px;cursor:pointer;margin-left:auto}.vdone.on{background:var(--brand);border-color:var(--brand);color:#fff}
@@ -1243,6 +1247,13 @@ function subjCard(g,s){
 function examCount(){ return S.steps.length; }
 
 function nextExamFor(g){ return calFor(g).find(x=>daysTo(x.d)>=0) || null; }
+function yarinBandi(){
+  const gun=(off)=>{ const L=[]; [5,6,7,9,10,11].forEach(g=>calFor(g).forEach(x=>{ if(daysTo(x.d)===off) L.push({g,...x}); })); const G={}; L.forEach(x=>{ (G[x.s]=G[x.s]||{s:x.s,d:x.d,gs:[]}).gs.push(x.g); }); return Object.values(G); };
+  const yarin=gun(1); if(!yarin.length) return "";
+  const kart=(x)=>{ const sb=SUB[x.s]; return x.gs.map(g=>`<a class="ybchip" href="#p-${g}-${x.s}-1-1" style="--sf:${scol(sb)[0]}">${mono(sb,28)}<span><b>${g}. Sınıf ${esc(sb.n)}</b><small>Hazırlan →</small></span></a>`).join(""); };
+  const blok=(baslik,arr,cls)=>arr.length?`<div class="ybrow ${cls}"><div class="ybh"><span class="ybtag">${baslik}</span><b>${arr.map(x=>esc(SUB[x.s].n)).join(" · ")}</b><small>${fmtD(arr[0].d)}, ${dayN(arr[0].d)}</small></div><div class="ybchips">${arr.map(kart).join("")}</div></div>`:"";
+  return `<section class="wrap ybant">${blok("⏰ YARIN ORTAK YAZILI VAR",yarin,"yr")}</section>`;
+}
 function viewHome(){
   const g = S.grade, subs = subjectsFor(g), name = S.me.name || S.nick;
   const nx = nextExamFor(g); const ns = nx ? SUB[nx.s] : null;
@@ -1251,7 +1262,7 @@ function viewHome(){
   let resumeHtml="";
   if(lastDone){ const ls_=stepsFor(lastDone.grade,lastDone.subject,lastDone.exam); const d_=ls_.filter(x=>S.done[x.id]).length; const sb=SUB[lastDone.subject];
     resumeHtml=`<a class="resume" href="#p-${lastDone.grade}-${lastDone.subject}-${lastDone.exam}">${mono(sb,36)}<span style="min-width:0"><b style="display:block">${name?esc(name)+", ":""}kaldığın yerden devam et</b><small class="muted">${lastDone.grade}. sınıf ${esc(sb.n)} · ${d_}/${ls_.length} adım</small></span><span class="bar"><i style="width:${ls_.length?Math.round(d_/ls_.length*100):0}%"></i></span>${ICON.arrow}</a>`; }
-  return `
+  return `${yarinBandi()}
 <section class="intro"><div class="wrap">
   <div>
     <span class="eyebrow">2026–2027 ortak yazılıya hazırlık</span>
