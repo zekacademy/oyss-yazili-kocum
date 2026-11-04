@@ -693,9 +693,9 @@ footer.site .legal nav{display:flex;flex-wrap:wrap;gap:6px 18px}
 @media(min-width:760px){.cnl{padding:14px;gap:20px}.cnlx b{font-size:28px}.cnlx small{font-size:15px}.cnl-t{font-size:14px}.cnlgo{font-size:16px}}
 @media(max-width:560px){.cnl{flex-direction:column;align-items:stretch}.cnli{flex:none;max-width:none}.cnlx b{font-size:20px}}
 .sgun{border-radius:20px;background:radial-gradient(120% 120% at 100% 0%,rgba(255,255,255,.2),transparent 55%),linear-gradient(150deg,#ff8a3d,#e0442a);box-shadow:0 4px 0 #a92d17;color:#fff;overflow:hidden}
-.sgun summary{list-style:none;display:flex;align-items:center;gap:14px;padding:16px;cursor:pointer}.sgun summary::-webkit-details-marker{display:none}
+.sgh{display:flex;align-items:center;gap:14px;padding:16px}
 .sgz{width:52px;height:52px;flex:none;border-radius:14px;background:#fff;display:grid;place-items:center;font-size:28px}
-.sgun summary em{font-style:normal;font-size:12px;font-weight:900;letter-spacing:.04em;background:#fff3c4;color:#8a3a00;padding:2px 9px;border-radius:99px}.sgun summary b{display:block;font:900 22px/1.2 var(--f-display);margin-top:4px}.sgun summary small{font-size:13px;opacity:.92}
+.sgh em{font-style:normal;font-size:12px;font-weight:900;letter-spacing:.04em;background:#fff3c4;color:#8a3a00;padding:2px 9px;border-radius:99px}.sgh b{display:block;font:900 22px/1.2 var(--f-display);margin-top:4px}.sgh small{font-size:13px;opacity:.92}
 .sgo{flex:none;background:#fff;color:#c2410c;font-weight:900;font-size:14px;padding:8px 12px;border-radius:12px}.
 .sgo::before{content:"Aç ▾"}.sgun[open] .sgo::before{content:"Kapat ▴"}
 .sgl{display:grid;gap:8px;padding:0 12px 14px}@media(min-width:760px){.sgl{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -2422,7 +2422,7 @@ ${(()=>{ const K=(window.OYK_KOD||{})[pk], F=(window.OYK_FORMUL||{})[pk], M=(win
   if(F) it.push(`<a class="sgi sgf" href="${esc(F)}" target="_blank" rel="noopener"><span class="sgic">📐</span><span><b>Formül kartı</b><small>Tek sayfa · bütün formüller ve kurallar</small></span><i>→</i></a>`);
   if(M) it.push(`<a class="sgi sgm" href="${esc(M)}" target="_blank" rel="noopener"><span class="sgic">✓</span><span><b>MEB soruları ve çözümleri</b><small>Örnek soruların adım adım çözümü ve puanlama</small></span><i>→</i></a>`);
   if(!it.length) return "";
-  return `<section class="wrap" style="margin-top:12px"><details class="sgun"><summary><span class="sgz">⚡</span><span style="flex:1;min-width:0"><em>Yazılıdan önce son tekrar</em><b>Son gün çalışması</b><small>${it.length} hazır kaynak · dokun ve aç</small></span><span class="sgo"></span></summary><div class="sgl">${it.join("")}</div></details></section>`; })()}
+  return `<section class="wrap" style="margin-top:12px"><div class="sgun"><div class="sgh"><span class="sgz">⚡</span><span style="flex:1;min-width:0"><em>Yazılıdan önce son tekrar</em><b>Son gün çalışması</b><small>${it.length} hazır kaynak</small></span></div><div class="sgl">${it.join("")}</div></div></section>`; })()}
 ${S.settings.whatsapp?`<div class="wrap"><a class="wabtn" href="${esc(S.settings.whatsapp)}" target="_blank" rel="noopener"><span class="wai">${ICON.chat}</span><span style="flex:1"><b>WhatsApp kanalına katıl</b><small>Yazılı duyuruları, canlı yayın saatleri ve yeni içerikler kanalda.</small></span><span class="wago">Katıl →</span></a></div>`:""}
 ${(()=>{ const items=[...vids.map(v=>v.yt),"not"].concat(p&&(p.mebSenaryolar||[]).length?["deneme"]:[]); const d=items.filter(x=>izlOk(pk,x)).length; return `<div class="wrap yprog"><div class="bar"><i style="width:${Math.round(d/items.length*100)}%"></i></div><span class="num"><b>${d}/${items.length}</b> adım tamamlandı</span></div>`; })()}
 <nav class="wrap ypath" aria-label="Çalışma yolu"><a href="#y-video" data-act="scrollto" data-v="y-video"><span>1</span>Video izle</a><i></i><a href="#y-not" data-act="scrollto" data-v="y-not"><span>2</span>Konu notları</a>${p?`<i></i><a href="#y-bas" data-act="scrollto" data-v="y-bas"><span>3</span>Basamaklı öğrenme</a>`:""}${p&&(p.mebSenaryolar||[]).length?`<i></i><a href="#y-dn" data-act="scrollto" data-v="y-dn"><span>4</span>Deneme yazılısı</a>`:""}</nav>
