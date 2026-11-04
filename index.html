@@ -1101,6 +1101,13 @@ main.addEventListener("focusout",()=>{ setTimeout(()=>{ if(S.pending){ const ae=
 
 /* ---------- giriş (kayıt) sistemi ---------- */
 const KAYIT_URL = window.OYK_KAYIT_URL || "";
+// Ziyaret/tıklama sayacı: kişisel veri göndermez (yalnızca olay türü ve video kimliği).
+function olay(t,v){ if(!KAYIT_URL) return; try{ fetch(KAYIT_URL,{method:"POST",mode:"no-cors",keepalive:true,body:JSON.stringify({islem:"olay",t:t,v:v||""})}).catch(()=>{}); }catch(e){} }
+(function(){ let gun=""; try{ gun=new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Istanbul"}); }catch(e){ gun=new Date().toISOString().slice(0,10); }
+  try{ if(localStorage.getItem("oyk:zg")!==gun){ localStorage.setItem("oyk:zg",gun); olay("ziyaretci"); } }catch(e){}
+  try{ if(!sessionStorage.getItem("oyk:ot")){ sessionStorage.setItem("oyk:ot","1"); olay("oturum"); } }catch(e){} })();
+const olayYt=u=>{ const m=String(u||"").match(/[?&]v=([\w-]{11})|youtu\.be\/([\w-]{11})|embed\/([\w-]{11})/); return m?(m[1]||m[2]||m[3]):""; };
+document.addEventListener("click",e=>{ const a=e.target.closest('a[href*="youtube.com"],a[href*="youtu.be"]'); if(a) olay("yt",olayYt(a.href)); },true);
 const KAYIT_TABLO = "https://docs.google.com/spreadsheets/d/1JaU3eNSvjUbqI6GQeY0CPO53cGwMsrQsZdrPSSZaHHE/edit";
 S.izl = ls.get("oyk:izl",{}); S.dnBest = ls.get("oyk:dnbest",{}); S.dnZ = ls.get("oyk:dnz","x");
 S.uye = (()=>{ try{ return JSON.parse(localStorage.getItem("oyk:uye")||sessionStorage.getItem("oyk:uye")||"null"); }catch(e){ return null; } })();
@@ -1210,7 +1217,9 @@ async function kayitlariGetir(){
   try{ const r=await fetch(KAYIT_URL+"?key="+encodeURIComponent(key)); const j=await r.json(); S.kota=j.kota; return j.ok? j.satirlar : {hata:j.hata||"hata"}; }catch(e){ return {hata:"bağlantı"}; }
 }
 function viewKayitlar(){
-  setTimeout(async()=>{ const box=$("#kbox"); if(!box) return; const rows=await kayitlariGetir(); if(!rows){ box.innerHTML=`<p class="muted">Yönetici anahtarını gir.</p>`; return; } if(rows.hata){ box.innerHTML=`<p class="gerr">Liste alınamadı (${esc(rows.hata)}). Anahtarı kontrol et.</p>`; return; }
+  setTimeout(async()=>{ const ib=$("#ibox"); const key=(()=>{ try{ return localStorage.getItem("oyk:akey")||""; }catch(e){ return ""; } })(); if(ib&&key&&KAYIT_URL){ try{ const j=await (await fetch(KAYIT_URL+"?istat=1&key="+encodeURIComponent(key))).json(); if(j.ok){ const G=j.gunler; const top={}; G.forEach(d=>Object.entries(d.ytv||{}).forEach(([k,n])=>top[k]=(top[k]||0)+n)); const tt=Object.entries(top).sort((a,b)=>b[1]-a[1]).slice(0,8); const vt=id=>{ for(const L of Object.values(window.OYK_GENEL||{})) for(const x of L) if(x.yt===id) return x.baslik; return (typeof CANLI!=="undefined"&&CANLI.yt===id)?CANLI.baslik:id; };
+      ib.innerHTML=`<h2 style="margin:0 0 10px">Ziyaret ve tıklamalar</h2><div class="kstat"><b class="num">${G[0].ziyaretci}</b> tekil ziyaretçi bugün · ${G[0].oturum} oturum · ${G[0].yt} YouTube'a geçiş · ${G[0].video} sitede video</div><div class="ktbl"><table><thead><tr><th>Gün</th><th>Tekil ziyaretçi</th><th>Oturum</th><th>YouTube'a geçiş</th><th>Sitede video</th></tr></thead><tbody>${G.filter(d=>d.ziyaretci||d.oturum||d.yt||d.video).map(d=>`<tr><td>${esc(d.gun)}</td><td>${d.ziyaretci}</td><td>${d.oturum}</td><td>${d.yt}</td><td>${d.video}</td></tr>`).join("")||`<tr><td colspan="5">Henüz veri yok; sayaç 4 Kasım 2026 akşamı kuruldu.</td></tr>`}</tbody></table></div>${tt.length?`<h3 style="margin:14px 0 6px">En çok tıklanan videolar (14 gün)</h3><div class="ktbl"><table><tbody>${tt.map(([k,n])=>`<tr><td>${esc(vt(k))}</td><td style="text-align:right"><b>${n}</b></td></tr>`).join("")}</tbody></table></div>`:""}`; } }catch(e){ ib.innerHTML=""; } }
+    const box=$("#kbox"); if(!box) return; const rows=await kayitlariGetir(); if(!rows){ box.innerHTML=`<p class="muted">Yönetici anahtarını gir.</p>`; return; } if(rows.hata){ box.innerHTML=`<p class="gerr">Liste alınamadı (${esc(rows.hata)}). Anahtarı kontrol et.</p>`; return; }
     const [h0,...L0]=rows; const cnt={}; L0.forEach(x=>{ const t=String(x[3]).replace(/\D/g,""); cnt[t]=(cnt[t]||0)+1; });
     const sus=t=>/^0?5(\d)\1{8}$/.test(t)||/^0?5\d{2}(\d)\1{6}$/.test(t)||/1234567|9876543/.test(t);
     const L=L0.map(x=>{ const t=String(x[3]).replace(/\D/g,""); return [sus(t)?"Şüpheli numara":(cnt[t]>1?"Tekrar kayıt":""),...x]; }); const h=["Durum",...h0];
@@ -1221,7 +1230,7 @@ function viewKayitlar(){
   <span class="eyebrow">Yönetim</span><h1 style="font-size:clamp(26px,4vw,36px);margin:6px 0 12px">Üye kayıtları</h1>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><input id="akey" type="password" placeholder="Yönetici anahtarı" style="padding:10px 12px;border:1px solid var(--line);border-radius:10px;min-width:240px"><button class="btn btn-primary btn-sm" type="button" data-act="akey">Göster</button><button class="btn btn-ghost btn-sm" type="button" data-act="kcsv">${ICON.down} CSV indir</button><a class="btn btn-ghost btn-sm" href="${KAYIT_TABLO}" target="_blank" rel="noopener">${ICON.ext} Google Tabloda aç</a></div>
   <p class="muted" style="margin-top:8px">Kayıtlar Google E-Tablo'na düşer; her gece Drive'daki "OYSS Kayıt Yedekleri" klasörüne yedek alınır.</p>
-  <div id="kbox" style="margin-top:16px"><div class="spin"></div></div></section>`;
+  <div id="ibox" style="margin-top:16px"></div><div id="kbox" style="margin-top:16px"><div class="spin"></div></div></section>`;
 }
 document.addEventListener("click",e=>{ const a=e.target.closest("[data-act]"); if(!a) return; const act=a.dataset.act;
   if(act==="kvkk"){ e.preventDefault(); kvkkMetni(); }
@@ -2351,7 +2360,7 @@ function izlKey(pk,x){ return pk+"|"+x; }
 function izlOk(pk,x){ return !!(S.izl||{})[izlKey(pk,x)]; }
 function vcardFull(v,g,sb){ const pk=g+"-"+sb.s; const ok=izlOk(pk,v.yt); return `<div class="vwrap"><button type="button" class="vbig" data-act="vfull" data-v="${esc(v.yt)}" data-t="${esc(v.baslik)}">${cover({grade:g,exam:"1-1",yt:v.yt},sb)}<span class="t"><b>${esc(v.baslik)}</b><small>${(()=>{ const t=(v.tur==="Ders Platosu"||(!v.tur&&v.dp))?"Yazılı çalışması":v.tur; return t?`<em class="vtur">${esc(t)}</em> `:""; })()}${esc(v.kanal||"")}</small></span></button><div class="vact">${(v.pdf||[]).map((u,i)=>`<a class="vpdf" href="${esc(u)}" target="_blank" rel="noopener">${ICON.doc} ${(v.pdf.length>1?"PDF "+(i+1):"Hocanın PDF'i")}</a>`).join("")}<button type="button" class="vdone${ok?" on":""}" data-act="izl" data-v="${esc(izlKey(pk,v.yt))}">${ok?"✓ İzledim":"İzledim, işaretle"}</button></div></div>`; }
 function openVideo(id,title){
-  closeModal();
+  closeModal(); olay("video",id);
   const m=document.createElement("div"); m.className="modal vmodal"; m.id="modal"; m.setAttribute("role","dialog"); m.setAttribute("aria-modal","true"); m.setAttribute("aria-label",title||"Video");
   const src = EMBED_OK ? `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1&origin=${encodeURIComponent(location.origin)}` : "";
   m.innerHTML=`<div class="vbox"><div class="vbar"><b>${esc(title||"")}</b><a class="iconbtn" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener" aria-label="YouTube'da aç">${ICON.ext}</a><button class="iconbtn" type="button" data-act="close" aria-label="Kapat">✕</button></div>${src?`<div class="vframe"><iframe src="${src}" title="${esc(title||"Video")}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>`:`<div class="empty" style="margin:auto"><b>Video burada açılamadı.</b><a class="btn btn-primary" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">YouTube'da izle</a></div>`}</div>`;
