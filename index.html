@@ -47,6 +47,7 @@
 
 *{box-sizing:border-box}
 body{background:var(--ground);color:var(--ink);font:16px/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
+@media(min-width:1100px){html{zoom:1.12}}@media(min-width:1500px){html{zoom:1.22}}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--paper)}
 a{color:var(--brand-ink)}
 h1,h2,h3,h4{font-family:var(--f-display);line-height:1.1;letter-spacing:-.01em;margin:0;text-wrap:balance}
@@ -689,6 +690,7 @@ footer.site .legal nav{display:flex;flex-wrap:wrap;gap:6px 18px}
 .cnli{position:relative;flex:0 0 44%;max-width:300px;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}.cnli img{width:100%;height:100%;object-fit:cover;display:block}.cnli i{position:absolute;inset:0;margin:auto;width:42px;height:42px;border-radius:50%;background:#e53935;display:grid;place-items:center;font-style:normal;font-size:16px;box-shadow:0 0 0 6px rgba(229,57,53,.3)}
 .cnlx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}.cnl-t{font-style:normal;font-size:12px;font-weight:900;color:#ffd166;letter-spacing:.02em}.cnl.on .cnl-t{color:#fff;background:#e53935;align-self:flex-start;padding:3px 9px;border-radius:99px;animation:cnlp 1.4s infinite}@keyframes cnlp{50%{opacity:.6}}
 .cnlx b{font:900 18px/1.2 var(--f-display)}.cnlx small{font-size:12.5px;opacity:.85}.cnlgo{margin-top:4px;font-weight:900;font-size:13px;color:#ff8a80}
+@media(min-width:760px){.cnl{padding:14px;gap:20px}.cnlx b{font-size:28px}.cnlx small{font-size:15px}.cnl-t{font-size:14px}.cnlgo{font-size:16px}}
 @media(max-width:560px){.cnl{flex-direction:column;align-items:stretch}.cnli{flex:none;max-width:none}.cnlx b{font-size:20px}}
 .ybant{padding-top:14px}.ybrow{border-radius:20px;padding:14px;margin-bottom:10px}.ybrow.yr{background:linear-gradient(160deg,#eefaf2,#dff3e7);color:var(--ink);border:2px solid #b9e4c9;box-shadow:0 10px 24px -18px #1E9E4A}.ybrow.bg{background:var(--paper);border:1.5px solid var(--line)}
 .ybh{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}.ybtag{font-size:12px;font-weight:900;letter-spacing:.06em}.ybrow.yr .ybtag{color:#fff;background:#1E9E4A;align-self:flex-start;padding:4px 10px;border-radius:99px;margin-bottom:4px}.ybrow.yr .ybh b{color:#14532d}.ybrow.yr .ybh small{color:#3f6b52}.ybrow.bg .ybtag{color:var(--muted)}.ybh b{font:900 22px/1.2 var(--f-display)}.ybrow.yr small{color:rgba(255,255,255,.9)}.ybrow.bg small{color:var(--muted)}
@@ -1155,7 +1157,7 @@ document.addEventListener("click",e=>{
   const el=e.target.closest("a[href],[data-act]"); if(!el) return;
   const href=el.getAttribute("href")||""; const act=el.dataset?el.dataset.act:"";
   const isPdf=/\.pdf(\?|#|$)/i.test(href) || /drive\.google\.com|docs\.google\.com|drive\.usercontent/i.test(href) || act==="dprev" || act==="pdf";
-  if(!isPdf) return;
+  if(!isPdf || el.closest(".cnl,[data-free]") || /youtube\.com|youtu\.be/i.test(href)) return;
   e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
   S.girisDon=route(); S.girisNot="PDF’leri ve kitapçıkları açmak ya da indirmek için ücretsiz kaydol veya giriş yap."; location.hash="giris";
 },true);
