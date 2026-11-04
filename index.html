@@ -685,6 +685,11 @@ footer.site .legal nav{display:flex;flex-wrap:wrap;gap:6px 18px}
 .kbcard{display:flex;align-items:center;gap:14px;margin:14px 0 4px;padding:16px;border-radius:18px;text-decoration:none;color:#fff;background:radial-gradient(120% 120% at 100% 0%,rgba(255,255,255,.18),transparent 55%),linear-gradient(150deg,#2f8a3f,#14532d);box-shadow:0 4px 0 #0f3d22}.kbcard .kbk{font-size:30px;background:#fff;border-radius:14px;width:52px;height:52px;display:grid;place-items:center;flex:none}.kbcard em{font-style:normal;font-size:11px;font-weight:800;background:#fdf3c8;color:#3a2c00;padding:2px 8px;border-radius:99px}.kbcard b{display:block;font:800 18px/1.2 var(--f-display);margin-top:4px}.kbcard small{display:block;color:rgba(255,255,255,.85);font-size:13px;margin-top:2px}.kbcard .kbgo{font-weight:800;background:#fff;color:#14532d;padding:8px 12px;border-radius:99px;white-space:nowrap;font-size:13px}@media(max-width:560px){.kbcard{flex-wrap:wrap;align-items:flex-start}.kbcard>span:nth-child(2){flex:1 1 calc(100% - 70px)!important}.kbcard .kbgo{margin-left:66px}}
 .kzoz .kpage{scroll-margin-top:120px;box-shadow:0 6px 20px -10px rgba(0,0,0,.25);border-radius:8px;overflow:hidden;margin-bottom:14px}
 .hsil{color:#c62828!important;border-color:#f3c4c4!important}
+.cnlw{padding-top:14px}.cnl{display:flex;gap:12px;align-items:center;padding:10px;border-radius:20px;background:linear-gradient(150deg,#1b2a4a,#0f1830);color:#fff;text-decoration:none;box-shadow:0 4px 0 #c62828;border:2px solid #e53935}
+.cnli{position:relative;flex:0 0 44%;max-width:300px;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}.cnli img{width:100%;height:100%;object-fit:cover;display:block}.cnli i{position:absolute;inset:0;margin:auto;width:42px;height:42px;border-radius:50%;background:#e53935;display:grid;place-items:center;font-style:normal;font-size:16px;box-shadow:0 0 0 6px rgba(229,57,53,.3)}
+.cnlx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}.cnl-t{font-style:normal;font-size:12px;font-weight:900;color:#ffd166;letter-spacing:.02em}.cnl.on .cnl-t{color:#fff;background:#e53935;align-self:flex-start;padding:3px 9px;border-radius:99px;animation:cnlp 1.4s infinite}@keyframes cnlp{50%{opacity:.6}}
+.cnlx b{font:900 18px/1.2 var(--f-display)}.cnlx small{font-size:12.5px;opacity:.85}.cnlgo{margin-top:4px;font-weight:900;font-size:13px;color:#ff8a80}
+@media(max-width:560px){.cnl{flex-direction:column;align-items:stretch}.cnli{flex:none;max-width:none}.cnlx b{font-size:20px}}
 .ybant{padding-top:14px}.ybrow{border-radius:20px;padding:14px;margin-bottom:10px}.ybrow.yr{background:linear-gradient(160deg,#eefaf2,#dff3e7);color:var(--ink);border:2px solid #b9e4c9;box-shadow:0 10px 24px -18px #1E9E4A}.ybrow.bg{background:var(--paper);border:1.5px solid var(--line)}
 .ybh{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}.ybtag{font-size:12px;font-weight:900;letter-spacing:.06em}.ybrow.yr .ybtag{color:#fff;background:#1E9E4A;align-self:flex-start;padding:4px 10px;border-radius:99px;margin-bottom:4px}.ybrow.yr .ybh b{color:#14532d}.ybrow.yr .ybh small{color:#3f6b52}.ybrow.bg .ybtag{color:var(--muted)}.ybh b{font:900 22px/1.2 var(--f-display)}.ybrow.yr small{color:rgba(255,255,255,.9)}.ybrow.bg small{color:var(--muted)}
 .ybgs{display:grid;gap:10px}@media(min-width:760px){.ybgs{grid-template-columns:1fr 1fr}}
@@ -1270,6 +1275,12 @@ function subjCard(g,s){
 function examCount(){ return S.steps.length; }
 
 function nextExamFor(g){ return calFor(g).find(x=>daysTo(x.d)>=0) || null; }
+const CANLI={yt:"EIv-m4PqQso",baslik:"Matematik 9-10-11. Sınıf 1. Dönem 1. Yazılı | Son Gece Hızlı Tekrar | OYSS",kanal:"Yaşar Hoca",bas:Date.parse("2026-11-04T18:00:00+03:00"),bit:Date.parse("2026-11-05T00:00:00+03:00"),pk:["9-matematik","10-matematik","11-matematik"]};
+function canliAktif(){ return Date.now()<CANLI.bit; }
+function canliDurum(){ const k=CANLI.bas-Date.now(); if(k<=0) return "🔴 ŞU AN CANLI · Hemen katıl"; const sa=Math.floor(k/36e5), dk=Math.ceil((k%36e5)/6e4); return "Bugün 18.00'de canlı · "+(sa?sa+" sa ":"")+dk+" dk kaldı"; }
+function canliBandi(){ if(!canliAktif()) return "";
+  return `<section class="wrap cnlw"><a class="cnl${Date.now()>=CANLI.bas?" on":""}" href="https://www.youtube.com/watch?v=${CANLI.yt}" target="_blank" rel="noopener"><span class="cnli"><img src="https://i.ytimg.com/vi/${CANLI.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${CANLI.yt}/hqdefault.jpg'" alt="${esc(CANLI.baslik)}" loading="eager"><i>▶</i></span><span class="cnlx"><em class="cnl-t">${canliDurum()}</em><b>Son Gece Hızlı Tekrar · Matematik</b><small>9, 10 ve 11. sınıf · 1. dönem 1. yazılı · ${esc(CANLI.kanal)}</small><span class="cnlgo">Canlı yayına git →</span></span></a></section>`; }
+setInterval(()=>{ document.querySelectorAll(".cnl-t").forEach(x=>{ x.textContent=canliDurum(); }); document.querySelectorAll(".cnl").forEach(x=>x.classList.toggle("on",Date.now()>=CANLI.bas)); if(!canliAktif()) document.querySelectorAll(".cnlw").forEach(x=>x.remove()); },30000);
 function yarinBandi(){
   const L=[]; [5,6,7,9,10,11].forEach(g=>calFor(g).forEach(x=>{ if(daysTo(x.d)===1) L.push({g,...x}); }));
   if(!L.length) return "";
@@ -1287,7 +1298,7 @@ function viewHome(){
   let resumeHtml="";
   if(lastDone){ const ls_=stepsFor(lastDone.grade,lastDone.subject,lastDone.exam); const d_=ls_.filter(x=>S.done[x.id]).length; const sb=SUB[lastDone.subject];
     resumeHtml=`<a class="resume" href="#p-${lastDone.grade}-${lastDone.subject}-${lastDone.exam}">${mono(sb,36)}<span style="min-width:0"><b style="display:block">${name?esc(name)+", ":""}kaldığın yerden devam et</b><small class="muted">${lastDone.grade}. sınıf ${esc(sb.n)} · ${d_}/${ls_.length} adım</small></span><span class="bar"><i style="width:${ls_.length?Math.round(d_/ls_.length*100):0}%"></i></span>${ICON.arrow}</a>`; }
-  return `${yarinBandi()}
+  return `${canliBandi()}${yarinBandi()}
 <section class="intro"><div class="wrap">
   <div>
     <span class="eyebrow">2026–2027 ortak yazılıya hazırlık</span>
@@ -2383,7 +2394,7 @@ function yaklasanKartlar(){ const now=[]; [5,6,7,9,10,11].forEach(g=>calFor(g).f
 function viewYazili(g,sl){
   const s=SUB[sl]; if(!s||!s.g.includes(g)) return viewNotFound();
   if(S.exam!=="1-1"){ S.exam="1-1"; ls.set("oyk:exam","1-1"); }
-  const pk=g+"-"+sl, p=PACKS[pk], k=kitapOf(g,sl), vids=GENEL[pk]||[]; const cal=calFor(g).find(x=>x.s===sl);
+  const pk=g+"-"+sl, p=PACKS[pk], k=kitapOf(g,sl), vids=(canliAktif()&&CANLI.pk.includes(pk)?[{yt:CANLI.yt,baslik:CANLI.baslik,kanal:CANLI.kanal,tur:"Canlı son tekrar"}]:[]).concat(GENEL[pk]||[]); const cal=calFor(g).find(x=>x.s===sl);
   const notes = k ? `<div class="ngrid">${k.s.map(x=>{ const den=/deneme|hızlı tekrar|yazılı öncesi/i.test(x[1]); return `<a class="ncard${den?" nden":""}" href="#kt-${g}-${sl}-${x[0]}"><span class="num">${den?"★":x[0]}</span><b>${esc(x[1])}</b><small>${x[4]-x[3]+1} sayfa${x[2]?" · "+esc(x[2]):""}</small></a>`; }).join("")}</div><a class="btn btn-ghost btn-sm" style="margin-top:12px" href="${esc(k.f)}" target="_blank" rel="noopener" download>${ICON.down} Kitapçığın tamamını indir (PDF)</a>`
     : p ? `<div class="ngrid">${p.konular.map((x,i)=>`<a class="ncard" href="#kn-${pk}-${x.id}"><span class="num">${i+1}</span><b>${esc(x.ad)}</b><small>Konu özeti ve formüller</small></a>`).join("")}</div>`
     : (libCountGS(g,sl) ? libSection(g,sl) : `<p class="muted">Bu dersin notları hazırlanıyor.</p>`);
