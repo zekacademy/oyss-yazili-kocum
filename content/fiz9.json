@@ -1,0 +1,10 @@
+{"sinif": 9, "ders": "FİZİK", "ders_dosya": "Fizik", "ikon": "Φ",
+ "konular": [
+  {"ad": "Fizik Biliminin Tanımı ve Tümevarımsal Akıl Yürütme", "kod": "FİZ.9.1.1"},
+  {"ad": "Fiziğin Alt Dalları", "kod": "FİZ.9.1.2"},
+  {"ad": "Fiziğe Katkı Yapan Bilim İnsanlarının Deneyimleri", "kod": "FİZ.9.1.3"},
+  {"ad": "Bilim ve Teknolojide Kariyer Olanakları", "kod": "FİZ.9.1.4"},
+  {"ad": "SI Birim Sistemi: Temel ve Türetilmiş Nicelikler", "kod": "FİZ.9.2.1"},
+  {"ad": "Skaler ve Vektörel Nicelikler", "kod": "FİZ.9.2.2"},
+  {"ad": "Aynı Doğrultudaki Vektörler · Deneme ve Cevap Anahtarı", "kod": "FİZ.9.2.3"}
+ ]}

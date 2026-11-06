@@ -1,0 +1,705 @@
+<!-- ===================== 1. TEPKİMELERDE ENERJİ DEĞİŞİMİ ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">1</div><div class="ad"><h2>Tepkimelerde Enerji Değişimi</h2><div class="kod">KİM.11.1.1 · Kimyasal tepkimelerdeki enerji değişimini deneyle inceleme</div></div></div>
+
+  <p>Elindeki soğuk paketi (kırınca soğuyan) ya da el ısıtıcı poşetini düşün. İkisi de kimyasal bir olay sonucu çalışır; biri çevresinden ısı alıp seni soğutur, diğeri ısı verip seni ısıtır. Kimyasal tepkimelerde bağlar kırılır, yeni bağlar oluşur ve bu yüzden her tepkimede <b>enerji alışverişi</b> vardır. Bu bölümde bu alışverişi önce kavramlarla, sonra bir <b>deney verisiyle</b> ölçmeyi öğreneceksin.</p>
+
+  <h3>Sistem, çevre ve entalpi değişimi</h3>
+  <div class="kutu tanim"><span class="et">Tanım</span>
+    <p><b>Sistem:</b> incelediğimiz kısım (kapta tepkimeye giren maddeler). <b>Çevre:</b> sistemin dışındaki her şey (kabın kendisi, hava, çözücü su, elimiz). <b>Entalpi değişimi (<span class="m">ΔH</span>):</b> sabit basınçta tepkime sırasında sistemin aldığı ya da verdiği ısıdır. Birimi <span class="m">kJ</span> (ya da <span class="m">kJ/mol</span>) dür.</p>
+  </div>
+  <table class="tam sol">
+    <tr><th>Özellik</th><th>Ekzotermik (ısı veren)</th><th>Endotermik (ısı alan)</th></tr>
+    <tr><td>Isı akışı</td><td>Sistem → çevre</td><td>Çevre → sistem</td></tr>
+    <tr><td>Çevrenin sıcaklığı</td><td>Yükselir (kap ısınır)</td><td>Düşer (kap soğur)</td></tr>
+    <tr><td><span class="m">ΔH</span> işareti</td><td class="m">ΔH &lt; 0 (negatif)</td><td class="m">ΔH &gt; 0 (pozitif)</td></tr>
+    <tr><td>Ürünlerin entalpisi</td><td>Girenlerden <b>küçük</b></td><td>Girenlerden <b>büyük</b></td></tr>
+    <tr><td>Günlük hayat örneği</td><td>Yanma, el ısıtıcı, NaOH'ın suda çözünmesi</td><td>Soğuk paket, <span class="m">NH<sub>4</sub>NO<sub>3</sub></span>'ın suda çözünmesi, fotosentez</td></tr>
+  </table>
+
+  <div class="ikili">
+    <div class="sekil"><svg viewBox="0 0 250 170" width="250" font-family="Inter" font-size="11">
+      <line x1="30" y1="10" x2="30" y2="150" stroke="#1d2a24" stroke-width="1.5"/><line x1="30" y1="150" x2="240" y2="150" stroke="#1d2a24" stroke-width="1.5"/>
+      <text x="12" y="80" font-size="10" transform="rotate(-90 12 80)" text-anchor="middle">Entalpi (H)</text>
+      <text x="135" y="166" text-anchor="middle" font-size="10">Tepkime ilerlemesi</text>
+      <path d="M40,55 L95,55 C115,55 115,22 135,22 C155,22 155,112 175,112 L228,112" fill="none" stroke="#178a4e" stroke-width="2.2"/>
+      <line x1="40" y1="55" x2="95" y2="55" stroke="#1d2a24" stroke-width="1" stroke-dasharray="3 2"/>
+      <line x1="175" y1="112" x2="228" y2="112" stroke="#1d2a24" stroke-width="1" stroke-dasharray="3 2"/>
+      <line x1="55" y1="55" x2="190" y2="55" stroke="#b9c4be" stroke-dasharray="2 3"/>
+      <line x1="205" y1="57" x2="205" y2="110" stroke="#b93a32" stroke-width="1.6"/><polygon points="205,110 201,102 209,102" fill="#b93a32"/>
+      <text x="212" y="86" fill="#b93a32" font-size="11">ΔH &lt; 0</text>
+      <text x="48" y="47" font-size="10">Girenler</text><text x="178" y="130" font-size="10">Ürünler</text>
+      <text x="110" y="15" font-size="10" fill="#2563a8">Etkinleşme eşiği</text>
+    </svg></div>
+    <div class="sekil"><svg viewBox="0 0 250 170" width="250" font-family="Inter" font-size="11">
+      <line x1="30" y1="10" x2="30" y2="150" stroke="#1d2a24" stroke-width="1.5"/><line x1="30" y1="150" x2="240" y2="150" stroke="#1d2a24" stroke-width="1.5"/>
+      <text x="12" y="80" font-size="10" transform="rotate(-90 12 80)" text-anchor="middle">Entalpi (H)</text>
+      <text x="135" y="166" text-anchor="middle" font-size="10">Tepkime ilerlemesi</text>
+      <path d="M40,112 L95,112 C115,112 115,22 135,22 C155,22 155,55 175,55 L228,55" fill="none" stroke="#2563a8" stroke-width="2.2"/>
+      <line x1="55" y1="55" x2="190" y2="55" stroke="#b9c4be" stroke-dasharray="2 3"/>
+      <line x1="205" y1="110" x2="205" y2="57" stroke="#b93a32" stroke-width="1.6"/><polygon points="205,57 201,65 209,65" fill="#b93a32"/>
+      <text x="212" y="86" fill="#b93a32" font-size="11">ΔH &gt; 0</text>
+      <text x="48" y="128" font-size="10">Girenler</text><text x="178" y="48" font-size="10">Ürünler</text>
+    </svg></div>
+  </div>
+  <p style="text-align:center;font-size:9.5pt;margin-top:-1mm"><b>Sol:</b> ekzotermik tepkime (ürünler daha düşük enerjili) · <b>Sağ:</b> endotermik tepkime (ürünler daha yüksek enerjili)</p>
+
+  <div class="kutu hata"><span class="et">Sık yapılan hata</span>
+    <p>"Ekzotermik tepkimede ısı <i>alınır</i> çünkü tepkime kabı sıcak" diye düşünmek. Isı akışını <b>sistem</b> açısından yorumla: sistem ısı <b>verdiyse</b> <span class="m">ΔH &lt; 0</span>, çevre ısındığı için kap sıcak hissedilir. Ayrıca "Isı alan tepkime kendiliğinden olmaz" demek de yanlıştır (bkz. Konu 5).</p>
+  </div>
+
+  <h3>Deneyle ölçme: kalorimetre ve ısı hesabı</h3>
+  <p>Tepkimenin ısısını doğrudan göremeyiz; ama tepkimenin içinde olduğu <b>suyun sıcaklık değişimini</b> ölçebiliriz. Tepkimenin verdiği ısıyı su alırsa su ısınır; tepkime ısı alırsa su soğur. Bu amaçla yalıtımlı bir kap (<b>kalorimetre kabı</b>, çoğu zaman strafor bardak), bir termometre ve karıştırıcı kullanırız.</p>
+  <div class="ikili">
+    <div class="kutu formul"><span class="et">Kural · Isı hesabı</span>
+      <div class="blok">Q = m · c · ΔT</div>
+      <p><span class="v">Q</span>: ısı (J) · <span class="v">m</span>: çözeltinin/suyun kütlesi (g) · <span class="v">c</span>: özgül ısı (suyun <span class="m">c = 4,18 J/g·°C</span>) · <span class="m">ΔT = T<sub>son</sub> − T<sub>ilk</sub></span> (°C).</p>
+      <p>Tepkimenin entalpi değişimi: <span class="m">ΔH = −Q<sub>su</sub> / n</span> (kJ/mol). Su ısındıysa tepkime ısı vermiştir, bu yüzden eksi işareti gelir.</p>
+    </div>
+    <div class="sekil"><svg viewBox="0 0 220 170" width="220" font-family="Inter" font-size="10">
+      <rect x="55" y="75" width="90" height="75" fill="#dbeaf7" stroke="#1d2a24" stroke-width="1.8" rx="2"/>
+      <path d="M50,60 L50,150 L150,150 L150,60" fill="none" stroke="#1d2a24" stroke-width="3"/>
+      <rect x="45" y="55" width="110" height="6" fill="#b9c4be" stroke="#1d2a24"/>
+      <rect x="92" y="20" width="6" height="85" fill="#fff" stroke="#b93a32" stroke-width="1.4" rx="2"/><rect x="94" y="62" width="2" height="42" fill="#b93a32"/>
+      <line x1="118" y1="30" x2="118" y2="125" stroke="#1d2a24" stroke-width="1.6"/><path d="M110,125 H126" stroke="#1d2a24" stroke-width="2"/>
+      <text x="165" y="35" fill="#b93a32">Termometre</text><line x1="163" y1="33" x2="99" y2="38" stroke="#b93a32" stroke-width=".8"/>
+      <text x="152" y="50">Karıştırıcı</text><line x1="150" y1="48" x2="120" y2="48" stroke="#1d2a24" stroke-width=".8"/>
+      <text x="160" y="100" fill="#2563a8">Su +</text><text x="160" y="112" fill="#2563a8">çözünen madde</text>
+      <text x="42" y="168" font-size="10">Yalıtımlı kap (strafor)</text>
+    </svg></div>
+  </div>
+  <div class="kutu ipucu"><span class="et">Deney becerisi</span>
+    <p>Bir deneyde <b>bağımsız değişken</b> (senin değiştirdiğin, ör. çözünen maddenin cinsi), <b>bağımlı değişken</b> (ölçtüğün, ör. sıcaklık değişimi) ve <b>kontrol edilen değişkenler</b> (aynı su kütlesi, aynı başlangıç sıcaklığı, aynı kap) vardır. Yazılıda "deneyi adil kılan koşullar nelerdir?" sorusu bu üçüncü gruptan gelir.</p>
+  </div>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Temel · Sınıflandırma</span></div>
+      <p>Aşağıdaki olayları ekzotermik ya da endotermik olarak sınıflandırınız ve her biri için <span class="m">ΔH</span>'nin işaretini yazınız.</p>
+      <div class="alt-soru"><b class="h">a)</b> Odunun yanması &nbsp; <b class="h">b)</b> Buzun erimesi &nbsp; <b class="h">c)</b> Bitkilerde fotosentez &nbsp; <b class="h">d)</b> Kalsiyum oksidin suyla tepkimesiyle kabın ısınması</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Çevreye ısı veriyorsa ekzotermiktir (<span class="m">ΔH &lt; 0</span>); çevreden ısı alıyorsa endotermiktir (<span class="m">ΔH &gt; 0</span>).</div></div>
+      <div class="adim"><span class="n">2</span><div>a) Yanma ısı verir: ekzotermik, <span class="m">ΔH &lt; 0</span>. b) Buz erirken çevresinden ısı alır: endotermik, <span class="m">ΔH &gt; 0</span>. c) Fotosentez Güneş enerjisi alır: endotermik, <span class="m">ΔH &gt; 0</span>. d) Kap ısındığına göre çevreye ısı verilmiştir: ekzotermik, <span class="m">ΔH &lt; 0</span>.</div></div>
+      <span class="cevap">a) ekzo (−) · b) endo (+) · c) endo (+) · d) ekzo (−)</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Hesaplama · Kalorimetre</span></div>
+      <p>Bir öğrenci strafor bardaktaki <span class="m">100 g</span> suya <span class="m">4,0 g</span> katı <span class="m">NaOH</span> (<span class="m">M = 40 g/mol</span>) ekleyip çözdürüyor. Suyun sıcaklığı <span class="m">20,0 °C</span>'den <span class="m">30,0 °C</span>'ye çıkıyor. (Suyun özgül ısısı <span class="m">4,18 J/g·°C</span>; ısı kaybı ve <span class="m">NaOH</span>'ın kütlesi ihmal edilecek.)</p>
+      <div class="alt-soru"><b class="h">a)</b> Suyun kazandığı ısıyı kJ cinsinden bulunuz.</div>
+      <div class="alt-soru"><b class="h">b)</b> <span class="m">NaOH</span>'ın çözünmesinin molar entalpi değişimini (<span class="m">kJ/mol</span>) bulunuz ve tepkimenin türünü yazınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><span class="m">ΔT = 30,0 − 20,0 = 10,0 °C</span>. <span class="m">Q = m · c · ΔT = 100 · 4,18 · 10,0 = 4180 J = 4,18 kJ</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>Mol sayısı: <span class="m">n = 4,0 / 40 = 0,1 mol</span>.</div></div>
+      <div class="adim"><span class="n">3</span><div>Su ısı kazandığına göre çözünme ısı vermiştir: <span class="m">ΔH = −4,18 kJ / 0,1 mol = −41,8 kJ/mol</span>. <span class="m">ΔH &lt; 0</span> olduğundan olay ekzotermiktir.</div></div>
+      <span class="cevap">a) 4,18 kJ · b) ΔH = −41,8 kJ/mol, ekzotermik</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Endotermik çözünme</span></div>
+      <p>Soğuk paket üretiminde kullanılan amonyum nitrat (<span class="m">NH<sub>4</sub>NO<sub>3</sub></span>, <span class="m">M = 80 g/mol</span>) ile deney yapılıyor. <span class="m">100 g</span> suya <span class="m">8,0 g</span> katı eklenip çözüldüğünde sıcaklık <span class="m">22,0 °C</span>'den <span class="m">17,0 °C</span>'ye düşüyor.</p>
+      <div class="alt-soru"><b class="h">a)</b> Sıcaklık düşüşü neyin kanıtıdır? Gerekçelendirerek açıklayınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Çözünmenin molar entalpi değişimini hesaplayınız.</div>
+      <div class="alt-soru"><b class="h">c)</b> Aynı deneyi daha fazla su (<span class="m">200 g</span>) ile yapsaydı sıcaklık düşüşü nasıl değişirdi? Nedenini yazınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Su soğuduğuna göre ısı sudan (çevreden) sisteme geçmiştir. Çözünme <b>ısı alan (endotermik)</b> bir olaydır, <span class="m">ΔH &gt; 0</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">|ΔT| = 5,0 °C</span>; <span class="m">Q = 100 · 4,18 · 5,0 = 2090 J = 2,09 kJ</span>. <span class="m">n = 8,0 / 80 = 0,10 mol</span>. <span class="m">ΔH = +2,09 / 0,10 = +20,9 kJ/mol</span>.</div></div>
+      <div class="adim"><span class="n">3</span><div>c) Aynı ısı daha büyük kütleye yayılır: <span class="m">ΔT = Q / (m·c)</span>. Kütle iki katına çıkınca düşüş yaklaşık <span class="m">2,5 °C</span> olurdu. Çözünen madde miktarı aynı olduğu için alınan ısı değişmez.</div></div>
+      <span class="cevap">a) endotermik · b) +20,9 kJ/mol · c) yaklaşık 2,5 °C düşüş</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Veri ve grafik yorumu</span></div>
+      <p>Bir öğrenci <span class="m">50 mL 1,0 M HCl</span> ile <span class="m">50 mL 1,0 M NaOH</span> çözeltilerini (ikisi de <span class="m">21,0 °C</span>) strafor kapta karıştırıp sıcaklığı her dakika ölçüyor. Çözeltiler 2. dakikada karıştırılıyor. Sonuçlar grafiktedir. (Çözelti yoğunluğu <span class="m">1 g/mL</span>, <span class="m">c = 4,18 J/g·°C</span>.)</p>
+      <div class="sekil"><svg viewBox="0 0 320 175" width="360" font-family="Inter" font-size="10">
+        <line x1="40" y1="10" x2="40" y2="140" stroke="#1d2a24" stroke-width="1.5"/><line x1="40" y1="140" x2="305" y2="140" stroke="#1d2a24" stroke-width="1.5"/>
+        <g stroke="#e3e9e5"><line x1="40" y1="125" x2="305" y2="125"/><line x1="40" y1="95" x2="305" y2="95"/><line x1="40" y1="65" x2="305" y2="65"/><line x1="40" y1="35" x2="305" y2="35"/></g>
+        <g text-anchor="end"><text x="35" y="144">20</text><text x="35" y="129">21</text><text x="35" y="99">23</text><text x="35" y="69">25</text><text x="35" y="39">27</text></g>
+        <g text-anchor="middle"><text x="40" y="153">0</text><text x="83" y="153">1</text><text x="127" y="153">2</text><text x="170" y="153">3</text><text x="213" y="153">4</text><text x="257" y="153">5</text></g>
+        <text x="172" y="168" text-anchor="middle">Zaman (dakika)</text><text x="10" y="75" transform="rotate(-90 10 75)" text-anchor="middle">Sıcaklık (°C)</text>
+        <polyline points="40,125 83,125 127,125 127,27.5 170,30.5 213,33.5 257,36.5" fill="none" stroke="#178a4e" stroke-width="2"/>
+        <g fill="#178a4e"><circle cx="40" cy="125" r="3"/><circle cx="83" cy="125" r="3"/><circle cx="127" cy="125" r="3"/><circle cx="127" cy="27.5" r="3"/><circle cx="170" cy="30.5" r="3"/><circle cx="213" cy="33.5" r="3"/><circle cx="257" cy="36.5" r="3"/></g>
+        <text x="132" y="115" fill="#b93a32">Karıştırma (2. dk)</text><text x="135" y="22" fill="#1d2a24">27,5 °C</text>
+      </svg></div>
+      <div class="alt-soru"><b class="h">a)</b> Tepkimenin türünü grafikten gerekçelendirerek yazınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Açığa çıkan ısıyı ve tepkimenin <span class="m">kJ/mol</span> cinsinden entalpi değişimini bulunuz (<span class="m">HCl + NaOH → NaCl + H<sub>2</sub>O</span>).</div>
+      <div class="alt-soru"><b class="h">c)</b> 2. dakikadan sonra sıcaklık neden yavaşça düşmektedir? Bu durum sonucu nasıl etkiler?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Karıştırma anında sıcaklık <span class="m">21,0 °C</span>'den <span class="m">27,5 °C</span>'ye yükselmiştir: tepkime çevreye ısı vermiştir, yani <b>ekzotermiktir</b>.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">m = 50 + 50 = 100 g</span>, <span class="m">ΔT = 27,5 − 21,0 = 6,5 °C</span>. <span class="m">Q = 100 · 4,18 · 6,5 = 2717 J ≈ 2,72 kJ</span>. Tepkimeye giren <span class="m">n = 0,050 L · 1,0 mol/L = 0,050 mol</span> (sınırlayıcı bile yok, ikisi eşit). <span class="m">ΔH = −2,717 / 0,050 ≈ −54,3 kJ/mol</span>.</div></div>
+      <div class="adim"><span class="n">3</span><div>c) Kap yalıtımlı olsa da bir miktar ısı çevreye (hava, kap) kaybolur. Bu nedenle ölçülen ısı gerçek değerden biraz küçük kalır; deney sonucu teorik değere göre biraz düşük çıkar.</div></div>
+      <span class="cevap">a) ekzotermik · b) Q ≈ 2,72 kJ, ΔH ≈ −54,3 kJ/mol · c) ısı kaybı</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 2. ENERJİ KAYNAKLARI ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">2</div><div class="ad"><h2>Enerji Kaynakları ve Hipotez Kurma</h2><div class="kod">KİM.11.1.2 · Maddelerin enerji kaynağı olabilme durumlarına ilişkin hipotez kurma</div></div></div>
+
+  <p>Aracın deposuna benzin, evine doğal gaz, vücuduna ekmek koyarsın. Hepsinin ortak noktası, <b>kimyasal bağlarında depoladıkları enerjiyi tepkimeyle (çoğunlukla yanmayla) ısı olarak vermeleridir</b>. Ama hangisi daha iyi bir enerji kaynağıdır? Bunu karar vermek için sayılara, yani <b>yanma entalpisi</b> ve <b>ısıl değer</b> kavramlarına ihtiyacımız var.</p>
+
+  <div class="kutu tanim"><span class="et">Tanım</span>
+    <p><b>Molar yanma entalpisi:</b> 1 mol maddenin oksijenle tam yanması sırasındaki entalpi değişimidir (<span class="m">kJ/mol</span>, ekzotermik olduğu için negatif). <b>Isıl değer:</b> 1 gram yakıt tam yandığında açığa çıkan ısıdır (<span class="m">kJ/g</span>). Besinlerde aynı mantık "enerji değeri" olarak verilir.</p>
+  </div>
+  <div class="kutu formul"><span class="et">Kural · Karşılaştırma</span>
+    <div class="blok">Isıl değer (kJ/g) = |ΔH<sub>yanma</sub>| (kJ/mol) : M (g/mol)</div>
+    <p>Yakıtları adil karşılaştırmak için aynı <b>kütle</b> (kJ/g) ya da aynı <b>mol</b> (kJ/mol) üzerinden bakılmalıdır. Ayrıca bir yakıtın iyi olması için <b>ürünleri</b> (<span class="m">CO<sub>2</sub></span>, <span class="m">CO</span>, kurum), maliyeti, taşınması ve güvenliği de değerlendirilir.</p>
+  </div>
+
+  <table class="tam">
+    <tr><th>Yakıt</th><th>Formül</th><th>M (g/mol)</th><th>|ΔH<sub>yanma</sub>| (kJ/mol)</th><th>Isıl değer (kJ/g)</th></tr>
+    <tr><td>Hidrojen</td><td class="m">H<sub>2</sub></td><td>2</td><td>286</td><td class="m">143</td></tr>
+    <tr><td>Metan (doğal gaz)</td><td class="m">CH<sub>4</sub></td><td>16</td><td>890</td><td class="m">55,6</td></tr>
+    <tr><td>Propan (tüp gaz)</td><td class="m">C<sub>3</sub>H<sub>8</sub></td><td>44</td><td>2220</td><td class="m">50,5</td></tr>
+    <tr><td>Oktan (benzin)</td><td class="m">C<sub>8</sub>H<sub>18</sub></td><td>114</td><td>5471</td><td class="m">48,0</td></tr>
+    <tr><td>Etanol</td><td class="m">C<sub>2</sub>H<sub>5</sub>OH</td><td>46</td><td>1367</td><td class="m">29,7</td></tr>
+    <tr><td>Glikoz (besin)</td><td class="m">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></td><td>180</td><td>2800</td><td class="m">15,6</td></tr>
+  </table>
+  <div class="sekil"><svg viewBox="0 0 520 150" width="520" font-family="Inter" font-size="11">
+    <g fill="#1d2a24"><text x="95" y="19" text-anchor="end">Hidrojen</text><text x="95" y="41" text-anchor="end">Metan</text><text x="95" y="63" text-anchor="end">Propan</text><text x="95" y="85" text-anchor="end">Oktan</text><text x="95" y="107" text-anchor="end">Etanol</text><text x="95" y="129" text-anchor="end">Glikoz</text></g>
+    <rect x="100" y="8" width="358" height="15" fill="#178a4e"/><rect x="100" y="30" width="139" height="15" fill="#2563a8"/><rect x="100" y="52" width="126" height="15" fill="#2563a8"/><rect x="100" y="74" width="120" height="15" fill="#2563a8"/><rect x="100" y="96" width="74" height="15" fill="#2563a8"/><rect x="100" y="118" width="39" height="15" fill="#2563a8"/>
+    <g fill="#1d2a24"><text x="464" y="20">143</text><text x="245" y="42">55,6</text><text x="232" y="64">50,5</text><text x="226" y="86">48,0</text><text x="180" y="108">29,7</text><text x="145" y="130">15,6</text></g>
+    <text x="300" y="146" font-size="10">Isıl değer (kJ/g)</text>
+  </svg></div>
+
+  <div class="kutu dikkat"><span class="et">Dikkat</span>
+    <p>Aynı maddenin sıvı ve gaz hâlindeki suyla yanması farklı entalpi verir; tablodaki değerler ürün suyunun <b>sıvı</b> hâli içindir. Ayrıca "en çok kJ/mol veren" ile "en çok kJ/g veren" aynı yakıt olmayabilir: oktan mol başına en çok, hidrojen gram başına en çok ısı verir.</p>
+  </div>
+
+  <h3>Hipotez kurma</h3>
+  <p><b>Hipotez</b>, test edilebilir bir tahmindir: "<i>Eğer … yaparsam, … olur; çünkü …</i>". İyi bir hipotez ölçülebilir değişkenler içerir ve deneyle <b>çürütülebilir</b>. Kimyada enerji kaynağıyla ilgili bir hipotezi sınamak için genellikle bir kalorimetre düzeneği kurulur: eşit kütlede yakıt yakılır, belirli kütle suyun sıcaklık artışı ölçülür.</p>
+  <div class="kutu ipucu"><span class="et">Yazılı kalıbı</span>
+    <p>(1) Hipotezi yaz. (2) Bağımsız / bağımlı / kontrol değişkenlerini belirt. (3) Veriyi nasıl toplayacağını yaz. (4) Veri hipotezi destekliyorsa "destekler", değilse "çürütür" de; <b>sayıyla gerekçelendir</b>.</p>
+  </div>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Temel · Isıl değer hesabı</span></div>
+      <p>Propanın molar yanma entalpisi <span class="m">−2220 kJ/mol</span>, molar kütlesi <span class="m">44 g/mol</span> dir. <b class="h">a)</b> Isıl değerini bulunuz. <b class="h">b)</b> <span class="m">11 g</span> propan yandığında kaç kJ ısı açığa çıkar?</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) <span class="m">2220 / 44 ≈ 50,5 kJ/g</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">n = 11 / 44 = 0,25 mol</span>; <span class="m">Q = 0,25 · 2220 = 555 kJ</span> (ya da <span class="m">11 · 50,5 ≈ 555 kJ</span>).</div></div>
+      <span class="cevap">a) ≈ 50,5 kJ/g · b) 555 kJ</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Yazılı tarzı · Yakıt seçimi</span></div>
+      <p>Bir okul kantininde kullanılacak ısıtıcı için metan (<span class="m">CH<sub>4</sub></span>) ve etanol (<span class="m">C<sub>2</sub>H<sub>5</sub>OH</span>) değerlendiriliyor (yukarıdaki tablo kullanılacak).</p>
+      <div class="alt-soru"><b class="h">a)</b> Aynı kütlede yakıt yakıldığında hangisi daha fazla ısı verir? Sayısal veriyle gerekçelendiriniz.</div>
+      <div class="alt-soru"><b class="h">b)</b> <span class="m">4450 kJ</span> ısı elde etmek için kaç gram metan yakılmalıdır?</div>
+      <div class="alt-soru"><b class="h">c)</b> Yalnızca ısıl değer yeterli bir seçim ölçütü müdür? İki başka ölçüt yazınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Metan <span class="m">55,6 kJ/g</span>, etanol <span class="m">29,7 kJ/g</span> verir; metan yaklaşık <span class="m">1,9</span> kat fazla ısı verir.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">n = 4450 / 890 = 5 mol</span>; <span class="m">m = 5 · 16 = 80 g</span> metan.</div></div>
+      <div class="adim"><span class="n">3</span><div>c) Hayır. Maliyet ve bulunabilirlik, depolama/taşıma güvenliği, yanma ürünlerinin çevreye etkisi (sera gazı, kurum), yenilenebilir olup olmaması gibi ölçütler de değerlendirilir.</div></div>
+      <span class="cevap">a) metan (55,6 &gt; 29,7 kJ/g) · b) 80 g · c) maliyet, güvenlik, çevre</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Hipotez ve deney tasarımı</span></div>
+      <p>Bir öğrenci "<i>Aynı kütlede alınan hidrojen, metandan daha çok ısı verir.</i>" hipotezini sınamak istiyor.</p>
+      <div class="alt-soru"><b class="h">a)</b> Deneyin bağımsız, bağımlı ve iki kontrol değişkenini yazınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> <span class="m">1,0 g</span> metanın yanma ısısı <span class="m">200 g</span> suya aktarılırsa (ısı kaybı yok) suyun sıcaklığı kaç °C artar? (<span class="m">c = 4,18 J/g·°C</span>)</div>
+      <div class="alt-soru"><b class="h">c)</b> Aynı kütle hidrojen için artış <span class="m">143 / 55,6</span> oranında olacağına göre hipotez desteklenir mi? Hesaplayıp yorumlayınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Bağımsız: yakıtın cinsi. Bağımlı: suyun sıcaklık artışı. Kontrol: yakıt kütlesi (1,0 g), su kütlesi (200 g), suyun başlangıç sıcaklığı, kap.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">Q = 55,6 kJ = 55 600 J</span>. <span class="m">ΔT = Q / (m·c) = 55 600 / (200 · 4,18) ≈ 66,5 °C</span>.</div></div>
+      <div class="adim"><span class="n">3</span><div>c) Hidrojen için <span class="m">ΔT ≈ 66,5 · (143 / 55,6) ≈ 171 °C</span> beklenir. Su bu kadar ısınamayacağından (kaynar) gerçek deneyde daha çok su ya da daha az yakıt kullanılır, ama <b>hidrojenin 1 g başına daha çok ısı verdiği</b> açıktır: hipotez desteklenir.</div></div>
+      <span class="cevap">b) ≈ 66,5 °C · c) 143 &gt; 55,6 kJ/g, hipotez desteklenir</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Çevresel etki</span></div>
+      <p>Metan ve propan için her birinin bir molü yandığında açığa çıkan <span class="m">CO<sub>2</sub></span> mol sayısını yazınız. Her <span class="m">1 MJ</span> (1000 kJ) ısı için kaç gram <span class="m">CO<sub>2</sub></span> oluştuğunu hesaplayarak hangisinin atmosfere daha fazla sera gazı verdiğine karar veriniz (<span class="m">M<sub>CO<sub>2</sub></sub> = 44 g/mol</span>).</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><span class="m">CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O</span>: 1 mol metandan 1 mol <span class="m">CO<sub>2</sub></span>. <span class="m">C<sub>3</sub>H<sub>8</sub> + 5O<sub>2</sub> → 3CO<sub>2</sub> + 4H<sub>2</sub>O</span>: 1 mol propandan 3 mol <span class="m">CO<sub>2</sub></span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>Metan: <span class="m">44 g / 890 kJ ≈ 49,4 g CO<sub>2</sub> / MJ</span>. Propan: <span class="m">3 · 44 / 2220 = 132 / 2220 ≈ 59,5 g CO<sub>2</sub> / MJ</span>.</div></div>
+      <span class="cevap">Aynı ısı için propan daha çok CO₂ verir (≈ 59,5 &gt; 49,4 g/MJ)</span>
+    </div>
+  </div>
+</section>
+<!-- ===================== 3. BAĞ ENERJİLERİ ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">3</div><div class="ad"><h2>Bağ Enerjileri ve Entalpi Değişimi</h2><div class="kod">KİM.11.1.3 · Bağ enerjilerinden hareketle tepkime entalpisini tümevarımla yorumlama</div></div></div>
+
+  <p>Bir legodan yapılmış yapıyı sökmek emek ister; yeni bir yapı kurarken ise parçalar yerine oturur. Kimyasal tepkimelerde de önce girenlerdeki bağlar <b>koparılır</b> (enerji harcanır), sonra ürünlerde yeni bağlar <b>oluşur</b> (enerji açığa çıkar). Net sonuç bu ikisinin farkıdır.</p>
+  <div class="kutu tanim"><span class="et">Tanım</span>
+    <p><b>Bağ enerjisi:</b> gaz hâlindeki 1 mol bağı koparmak için gereken enerjidir (<span class="m">kJ/mol</span>). Bağ kopması her zaman enerji <b>gerektirir</b> (endotermik); bağ oluşumu ise aynı büyüklükte enerji <b>verir</b>.</p>
+  </div>
+  <div class="kutu formul"><span class="et">Kural</span>
+    <div class="blok">ΔH = Σ E(kırılan bağlar) − Σ E(oluşan bağlar)</div>
+    <p>Girenlerdeki <b>bütün</b> bağları (tepkimede kopan), ürünlerdeki bütün bağları (tepkimede oluşan) bağ sayısıyla çarparak topla. Tepkime denklemini <b>denkleştirmeden</b> hesap yapma!</p>
+  </div>
+  <table class="tam">
+    <tr><th>Bağ</th><th>H–H</th><th>O=O</th><th>O–H</th><th>C–H</th><th>C=O (CO<sub>2</sub>)</th><th>Cl–Cl</th><th>H–Cl</th><th>N≡N</th><th>N–H</th></tr>
+    <tr><td>E (kJ/mol)</td><td>436</td><td>498</td><td>463</td><td>413</td><td>799</td><td>243</td><td>431</td><td>945</td><td>391</td></tr>
+  </table>
+  <div class="kutu ipucu"><span class="et">Kontrol ipucu</span>
+    <p>Kopan bağlar toplamı <b>büyükse</b> (sağlam bağlar sökülüyor) tepkime endotermiğe; oluşan bağlar toplamı <b>büyükse</b> ekzotermiğe yatkındır. İşaretin mantığını her zaman kontrol et: <span class="m">ΔH &lt; 0</span> demek, yeni bağların daha sağlam olması demektir.</p>
+  </div>
+
+  <h3>Tümevarımla yorumlama</h3>
+  <p><b>Tümevarım</b>, birkaç özel durumdan genel bir sonuç çıkarmaktır. Bağ enerjisi tablolarına bakıp örüntü ararız:</p>
+  <table class="tam">
+    <tr><th>Bağ</th><th>H–F</th><th>H–Cl</th><th>H–Br</th><th>H–I</th></tr>
+    <tr><td>Bağ enerjisi (kJ/mol)</td><td>567</td><td>431</td><td>366</td><td>299</td></tr>
+    <tr><td>Atom yarıçapı (halojen)</td><td colspan="4">F &lt; Cl &lt; Br &lt; I (soldan sağa artar)</td></tr>
+  </table>
+  <table class="tam">
+    <tr><th>Bağ</th><th>C–C</th><th>C=C</th><th>C≡C</th></tr>
+    <tr><td>Bağ enerjisi (kJ/mol)</td><td>346</td><td>614</td><td>839</td></tr>
+    <tr><td>Bağ uzunluğu (pm)</td><td>154</td><td>134</td><td>120</td></tr>
+  </table>
+  <p><b>Çıkarım:</b> Halojen atomu büyüdükçe bağ uzar ve H–X bağı zayıflar. Aynı iki atom arasındaki bağ sayısı (bağ düzeyi) arttıkça bağ <b>kısalır ve sağlamlaşır</b>. Bu genelleme, tabloda olmayan bir bağ için bile tahmin yapmamızı sağlar.</p>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Temel · Bağ sayma</span></div>
+      <p><span class="m">H<sub>2</sub>(g) + Cl<sub>2</sub>(g) → 2HCl(g)</span> tepkimesinin entalpi değişimini bağ enerjilerinden bulunuz.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Kırılan: 1 H–H + 1 Cl–Cl = <span class="m">436 + 243 = 679 kJ</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>Oluşan: 2 H–Cl = <span class="m">2 · 431 = 862 kJ</span>.</div></div>
+      <div class="adim"><span class="n">3</span><div><span class="m">ΔH = 679 − 862 = −183 kJ</span> (ekzotermik).</div></div>
+      <span class="cevap">ΔH = −183 kJ</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Yazılı tarzı · Yanma</span></div>
+      <p><span class="m">CH<sub>4</sub>(g) + 2O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2H<sub>2</sub>O(g)</span> tepkimesi veriliyor.</p>
+      <div class="alt-soru"><b class="h">a)</b> Kırılan ve oluşan bağları ve sayılarını yazınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Tepkime entalpisini hesaplayınız ve tepkimenin türünü belirtiniz.</div>
+      <div class="alt-soru"><b class="h">c)</b> <span class="m">8 g</span> metan yandığında ne kadar ısı açığa çıkar? (<span class="m">M<sub>CH<sub>4</sub></sub> = 16 g/mol</span>)</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Kırılan: 4 C–H ve 2 O=O. Oluşan: 2 C=O ve 4 O–H.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) Kırılan: <span class="m">4 · 413 + 2 · 498 = 1652 + 996 = 2648 kJ</span>. Oluşan: <span class="m">2 · 799 + 4 · 463 = 1598 + 1852 = 3450 kJ</span>. <span class="m">ΔH = 2648 − 3450 = −802 kJ</span>, ekzotermik.</div></div>
+      <div class="adim"><span class="n">3</span><div>c) <span class="m">n = 8 / 16 = 0,5 mol</span>; ısı <span class="m">= 0,5 · 802 = 401 kJ</span> açığa çıkar.</div></div>
+      <span class="cevap">b) ΔH = −802 kJ, ekzotermik · c) 401 kJ</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Amonyak sentezi</span></div>
+      <p><span class="m">N<sub>2</sub>(g) + 3H<sub>2</sub>(g) → 2NH<sub>3</sub>(g)</span> tepkimesi gübre üretiminin temelidir. <b class="h">a)</b> Entalpi değişimini hesaplayınız. <b class="h">b)</b> N≡N bağı çok sağlam olduğu hâlde tepkime neden yine de ekzotermiktir? Gerekçelendiriniz.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Kırılan: <span class="m">945 + 3 · 436 = 2253 kJ</span>. Oluşan: 6 N–H <span class="m">= 6 · 391 = 2346 kJ</span>. <span class="m">ΔH = 2253 − 2346 = −93 kJ</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) Tek bir N≡N bağı çok enerji ister (945 kJ) ama oluşan <b>altı</b> N–H bağının toplam enerjisi (2346 kJ) kırılanlardan büyüktür. Net sonuçta enerji açığa çıkar.</div></div>
+      <span class="cevap">a) ΔH = −93 kJ · b) oluşan bağların toplamı daha büyük</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Bilinmeyen bağ enerjisi</span></div>
+      <p><span class="m">2H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2H<sub>2</sub>O(g)</span> tepkimesinin entalpi değişimi <span class="m">−482 kJ</span> dür. <span class="m">H–H = 436 kJ/mol</span>, <span class="m">O=O = 498 kJ/mol</span> olduğuna göre <span class="m">O–H</span> bağ enerjisini bulunuz.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Kırılan: <span class="m">2 · 436 + 498 = 1370 kJ</span>. Oluşan: 4 O–H <span class="m">= 4x</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m">−482 = 1370 − 4x</span> → <span class="m">4x = 1852</span> → <span class="m">x = 463 kJ/mol</span>.</div></div>
+      <span class="cevap">O–H = 463 kJ/mol</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 5</span><span class="tur">Yazılı tarzı · Tümevarım</span></div>
+      <p><span class="m">C<sub>2</sub>H<sub>4</sub>(g) + H<sub>2</sub>(g) → C<sub>2</sub>H<sub>6</sub>(g)</span> tepkimesinde <span class="m">C=C = 614</span>, <span class="m">C–C = 346</span>, <span class="m">C–H = 413</span>, <span class="m">H–H = 436 kJ/mol</span> dir. <b class="h">a)</b> Entalpi değişimini bulunuz. <b class="h">b)</b> Tablodaki C–C, C=C, C≡C verilerinden hareketle bağ sayısı arttıkça bağ enerjisi ve uzunluğu için nasıl bir genelleme yapılabilir?</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Kırılan: 1 C=C + 1 H–H <span class="m">= 614 + 436 = 1050 kJ</span> (4 C–H bağı iki tarafta da vardır ve birbirini götürür). Oluşan: 1 C–C + 2 C–H <span class="m">= 346 + 826 = 1172 kJ</span>. <span class="m">ΔH = 1050 − 1172 = −122 kJ</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) 346 → 614 → 839 kJ/mol artarken 154 → 134 → 120 pm azalır: aynı atomlar arasındaki bağ sayısı arttıkça bağ <b>kısalır</b> ve <b>sağlamlaşır</b> (bağ enerjisi artar).</div></div>
+      <span class="cevap">a) −122 kJ · b) bağ düzeyi ↑, uzunluk ↓, enerji ↑</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 4. STANDART OLUŞUM ENTALPİLERİ ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">4</div><div class="ad"><h2>Standart Oluşum Entalpileri ve Tepkime Entalpisi</h2><div class="kod">KİM.11.1.4 · Standart oluşum entalpilerini kullanarak standart tepkime entalpisini tahmin etme</div></div></div>
+
+  <p>Harita üzerinde iki şehir arasındaki mesafeyi bulmak için herkes aynı <b>başlangıç noktasını</b> (ör. deniz seviyesi) kullanırsa kıyaslama kolaylaşır. Kimyada da maddelerin entalpilerini kıyaslamak için ortak bir başlangıç seçilir: <b>kararlı hâldeki elementler</b>. Bir bileşiğin bu elementlerden oluşurken yaptığı entalpi değişimine <b>standart oluşum entalpisi</b> denir.</p>
+  <div class="kutu tanim"><span class="et">Tanım</span>
+    <p><b>Standart oluşum entalpisi (<span class="m">ΔH<sub>f</sub>°</span>):</b> standart koşullarda (25 °C, 1 atm) 1 mol bileşiğin, kararlı hâldeki elementlerinden oluşmasının entalpi değişimidir. Standart koşullarda kararlı hâlde bulunan <b>elementlerin</b> (<span class="m">O<sub>2</sub>, H<sub>2</sub>, N<sub>2</sub></span>, grafit <span class="m">C</span>, <span class="m">Fe(k)</span> …) oluşum entalpisi <b>sıfır</b> kabul edilir.</p>
+  </div>
+  <div class="kutu formul"><span class="et">Kural</span>
+    <div class="blok">ΔH°<sub>tepkime</sub> = Σ n·ΔH<sub>f</sub>°(ürünler) − Σ n·ΔH<sub>f</sub>°(girenler)</div>
+    <p><span class="v">n</span>, denkleştirilmiş denklemdeki katsayıdır. "Ürünler eksi girenler" sırasına dikkat et; ters yazarsan işaret yanlış çıkar.</p>
+  </div>
+  <table class="tam">
+    <tr><th>Madde</th><th class="m">CH<sub>4</sub>(g)</th><th class="m">C<sub>3</sub>H<sub>8</sub>(g)</th><th class="m">CO<sub>2</sub>(g)</th><th class="m">H<sub>2</sub>O(s)</th><th class="m">H<sub>2</sub>O(g)</th></tr>
+    <tr><td>ΔH<sub>f</sub>° (kJ/mol)</td><td>−75</td><td>−104</td><td>−394</td><td>−286</td><td>−242</td></tr>
+  </table>
+  <table class="tam">
+    <tr><th>Madde</th><th class="m">NH<sub>3</sub>(g)</th><th class="m">NO(g)</th><th class="m">C<sub>2</sub>H<sub>5</sub>OH(s)</th><th class="m">Fe<sub>2</sub>O<sub>3</sub>(k)</th><th class="m">Al<sub>2</sub>O<sub>3</sub>(k)</th></tr>
+    <tr><td>ΔH<sub>f</sub>° (kJ/mol)</td><td>−46</td><td>+90</td><td>−279</td><td>−824</td><td>−1676</td></tr>
+  </table>
+  <div class="kutu hata"><span class="et">Sık yapılan hata</span>
+    <p>(1) Katsayıyı çarpmayı unutmak. (2) Elementlerin <span class="m">ΔH<sub>f</sub>°</span> değerini sıfır almak yerine tablodan bir değer aramak. (3) <span class="m">H<sub>2</sub>O(s)</span> ile <span class="m">H<sub>2</sub>O(g)</span> değerlerini karıştırmak: hâl farklıysa değer de farklıdır.</p>
+  </div>
+
+  <h3>Hess yasası: yoldan bağımsızlık</h3>
+  <div class="ikili">
+    <div>
+      <div class="kutu formul"><span class="et">Kural · Hess yasası</span>
+        <p>Entalpi bir hâl fonksiyonudur: tepkime tek basamakta ya da birçok basamakta gerçekleşsin, <b>toplam</b> entalpi değişimi aynıdır. Basamak denklemlerini toplayarak hedef denklemi bulur, entalpileri de aynı işlemle toplarız. Denklemi ters çevirirsen <span class="m">ΔH</span>'nin işareti değişir; denklemi bir sayıyla çarparsan <span class="m">ΔH</span> de aynı sayıyla çarpılır.</p>
+      </div>
+    </div>
+    <div class="sekil"><svg viewBox="0 0 300 190" width="300" font-family="Inter" font-size="10.5">
+      <line x1="15" y1="30" x2="235" y2="30" stroke="#1d2a24" stroke-width="2"/><text x="17" y="24">C(grafit) + O₂(g)  (0 kJ)</text>
+      <line x1="15" y1="85" x2="235" y2="85" stroke="#1d2a24" stroke-width="2"/><text x="17" y="79">CO(g) + ½O₂(g)  (−111 kJ)</text>
+      <line x1="15" y1="155" x2="235" y2="155" stroke="#1d2a24" stroke-width="2"/><text x="17" y="149">CO₂(g)  (−394 kJ)</text>
+      <line x1="165" y1="32" x2="165" y2="83" stroke="#2563a8" stroke-width="1.6"/><polygon points="165,83 161,75 169,75" fill="#2563a8"/><text x="171" y="62" fill="#2563a8">−111</text>
+      <line x1="165" y1="87" x2="165" y2="153" stroke="#178a4e" stroke-width="1.6"/><polygon points="165,153 161,145 169,145" fill="#178a4e"/><text x="171" y="124" fill="#178a4e">−283</text>
+      <line x1="226" y1="32" x2="226" y2="153" stroke="#b93a32" stroke-width="1.6"/><polygon points="226,153 222,145 230,145" fill="#b93a32"/><text x="232" y="112" fill="#b93a32">−394</text><text x="232" y="124" fill="#b93a32">(tek adım)</text>
+    </svg></div>
+  </div>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Temel · Formül uygulama</span></div>
+      <p><span class="m">CH<sub>4</sub>(g) + 2O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2H<sub>2</sub>O(s)</span> tepkimesinin standart entalpi değişimini tablodaki değerlerle bulunuz.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Ürünler: <span class="m">−394 + 2 · (−286) = −394 − 572 = −966 kJ</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>Girenler: <span class="m">−75 + 2 · 0 = −75 kJ</span> (<span class="m">O<sub>2</sub></span> element).</div></div>
+      <div class="adim"><span class="n">3</span><div><span class="m">ΔH° = −966 − (−75) = −891 kJ</span>.</div></div>
+      <span class="cevap">ΔH° = −891 kJ</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Yazılı tarzı · Propan tüpü</span></div>
+      <p>Tüp gazın ana bileşeni propandır: <span class="m">C<sub>3</sub>H<sub>8</sub>(g) + 5O<sub>2</sub>(g) → 3CO<sub>2</sub>(g) + 4H<sub>2</sub>O(s)</span>.</p>
+      <div class="alt-soru"><b class="h">a)</b> Tepkimenin standart entalpi değişimini hesaplayınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> <span class="m">11 g</span> propan yandığında açığa çıkan ısıyı bulunuz (<span class="m">M = 44 g/mol</span>).</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Ürünler: <span class="m">3(−394) + 4(−286) = −1182 − 1144 = −2326 kJ</span>. Girenler: <span class="m">−104 + 0 = −104 kJ</span>. <span class="m">ΔH° = −2326 − (−104) = −2222 kJ</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">n = 11/44 = 0,25 mol</span>; <span class="m">Q = 0,25 · 2222 = 555,5 kJ</span>.</div></div>
+      <span class="cevap">a) −2222 kJ · b) 555,5 kJ</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Termit tepkimesi</span></div>
+      <p>Ray kaynağında kullanılan termit tepkimesi: <span class="m">2Al(k) + Fe<sub>2</sub>O<sub>3</sub>(k) → Al<sub>2</sub>O<sub>3</sub>(k) + 2Fe(k)</span>.</p>
+      <div class="alt-soru"><b class="h">a)</b> Standart entalpi değişimini bulunuz.</div>
+      <div class="alt-soru"><b class="h">b)</b> Tepkimenin türünü yazınız ve bu tepkimenin demir parçalarını eritebilmesini bu sonuçla ilişkilendiriniz.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Ürünler: <span class="m">−1676 + 2 · 0 = −1676 kJ</span>. Girenler: <span class="m">2 · 0 + (−824) = −824 kJ</span>. <span class="m">ΔH° = −1676 − (−824) = −852 kJ</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">ΔH° &lt; 0</span> olduğundan ekzotermiktir. Büyük miktarda açığa çıkan ısı, oluşan demiri eritecek sıcaklığa ulaşmayı sağlar.</div></div>
+      <span class="cevap">a) −852 kJ · b) ekzotermik</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Bilinmeyen oluşum entalpisi</span></div>
+      <p>Etanolün yanma entalpisi <span class="m">−1367 kJ/mol</span> dür: <span class="m">C<sub>2</sub>H<sub>5</sub>OH(s) + 3O<sub>2</sub>(g) → 2CO<sub>2</sub>(g) + 3H<sub>2</sub>O(s)</span>. <span class="m">ΔH<sub>f</sub>°(CO<sub>2</sub>) = −394</span>, <span class="m">ΔH<sub>f</sub>°(H<sub>2</sub>O(s)) = −286 kJ/mol</span> olduğuna göre etanolün standart oluşum entalpisini bulunuz.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Ürünler: <span class="m">2(−394) + 3(−286) = −788 − 858 = −1646 kJ</span>. Girenler: <span class="m">x + 0</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m">−1367 = −1646 − x</span> → <span class="m">x = −1646 + 1367 = −279 kJ/mol</span>.</div></div>
+      <span class="cevap">ΔH<sub>f</sub>°(C₂H₅OH) = −279 kJ/mol</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 5</span><span class="tur">Yazılı tarzı · Hess yasası</span></div>
+      <p><span class="m">C(grafit) + O<sub>2</sub>(g) → CO<sub>2</sub>(g)</span> &nbsp; <span class="m">ΔH = −394 kJ</span><br><span class="m">CO(g) + ½O<sub>2</sub>(g) → CO<sub>2</sub>(g)</span> &nbsp; <span class="m">ΔH = −283 kJ</span><br>Verilenlere göre <span class="m">C(grafit) + ½O<sub>2</sub>(g) → CO(g)</span> tepkimesinin entalpi değişimini bulunuz. Neden bu değeri doğrudan ölçmek zordur?</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Birinci denklemi aynen yaz; ikinciyi <b>ters çevir</b> (<span class="m">ΔH = +283 kJ</span>): <span class="m">CO₂ → CO + ½O₂</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>Topla: <span class="m">C + O₂ + CO₂ → CO₂ + CO + ½O₂</span>; sadeleşince <span class="m">C + ½O₂ → CO</span>. <span class="m">ΔH = −394 + 283 = −111 kJ</span>.</div></div>
+      <div class="adim"><span class="n">3</span><div>Karbon yanarken ürün kolayca <span class="m">CO₂</span>'ye kadar gittiği için yalnızca CO elde etmek zordur; bu yüzden Hess yasasıyla dolaylı hesaplanır.</div></div>
+      <span class="cevap">ΔH = −111 kJ</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 5. GERÇEKLEŞME KOŞULLARI ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">5</div><div class="ad"><h2>Tepkimelerin Gerçekleşme Koşulları</h2><div class="kod">KİM.11.1.5 · Kimyasal tepkimelerin gerçekleşme koşullarını kanıtla açıklama</div></div></div>
+
+  <p>Kâğıt sıcak bir odada kendiliğinden alev almaz ama kibritle tutuşturursan yanar ve ısı verir. Buz sıcak havada kendiliğinden erir ama erirken ısı alır. Demek ki bir olayın olup olmaması "ısı veriyor mu?" sorusundan fazlasına bağlı. Bu bölümde bir tepkimenin <b>gerçekleşme eğilimini</b> belirleyen üç fikri kanıtlarla ele alacağız.</p>
+
+  <h3>1) Enerji: ekzotermik eğilim</h3>
+  <p>Doğadaki olaylar genellikle enerjinin <b>azalma</b> yönündedir. <span class="m">ΔH &lt; 0</span> olan tepkimeler gerçekleşmeye daha yatkındır. Ama tek ölçüt bu değildir.</p>
+  <h3>2) Düzensizlik: entropi</h3>
+  <div class="kutu tanim"><span class="et">Tanım</span>
+    <p><b>Entropi (<span class="m">S</span>):</b> bir sistemdeki düzensizliğin (taneciklerin dağılabileceği olası düzenlenişlerin) ölçüsüdür. Düzensizlik artarsa <span class="m">ΔS &gt; 0</span>, azalırsa <span class="m">ΔS &lt; 0</span> dır. Genel sıra: <span class="m">S(katı) &lt; S(sıvı) &lt; S(gaz)</span>; gaz mol sayısı artan tepkimelerde genellikle <span class="m">ΔS &gt; 0</span> dır.</p>
+  </div>
+  <p>Örneğin <span class="m">NH<sub>4</sub>NO<sub>3</sub></span> suda çözünürken <b>endotermiktir</b> ama kendiliğinden gerçekleşir: katı kristal düzeni bozulur ve iyonlar suya dağılır, yani düzensizlik artar.</p>
+  <h3>3) Birleştirme ve sıcaklığın rolü</h3>
+  <div class="kutu formul"><span class="et">Kural · Kendiliğindenlik</span>
+    <div class="blok">ΔG = ΔH − T·ΔS &nbsp;&nbsp;(ΔG &lt; 0 ⇒ kendiliğinden)</div>
+    <p><span class="m">ΔG</span> serbest enerji değişimidir, <span class="m">T</span> kelvin cinsindendir. Entalpi ve entropi etkileri birlikte değerlendirilir:</p>
+  </div>
+  <table class="tam sol">
+    <tr><th><span class="m">ΔH</span></th><th><span class="m">ΔS</span></th><th>Kendiliğindenlik</th></tr>
+    <tr><td>− (ekzotermik)</td><td>+ (düzensizlik artar)</td><td>Her sıcaklıkta kendiliğinden</td></tr>
+    <tr><td>+ (endotermik)</td><td>− (düzensizlik azalır)</td><td>Hiçbir sıcaklıkta kendiliğinden değil</td></tr>
+    <tr><td>− (ekzotermik)</td><td>− (düzensizlik azalır)</td><td>Düşük sıcaklıkta kendiliğinden</td></tr>
+    <tr><td>+ (endotermik)</td><td>+ (düzensizlik artar)</td><td>Yüksek sıcaklıkta kendiliğinden</td></tr>
+  </table>
+  <h3>4) Etkin çarpışma ve etkinleşme enerjisi</h3>
+  <div class="ikili">
+    <div>
+      <p>"Kendiliğinden" olması tepkimenin <b>hızlı</b> olduğu anlamına gelmez. Tepkime için taneciklerin <b>doğru doğrultuda</b> ve <b>yeterli enerjiyle</b> çarpışması gerekir. Gereken en küçük enerjiye <b>etkinleşme enerjisi</b> (<span class="m">E<sub>a</sub></span>) denir. Odun ve oksijen için <span class="m">ΔH &lt; 0</span> olsa da kıvılcım (<span class="m">E<sub>a</sub></span> sağlayan enerji) olmadan yanma başlamaz.</p>
+      <div class="kutu dikkat"><span class="et">Dikkat</span><p><span class="m">E<sub>a</sub></span> küçükse tepkime hızlıdır; büyükse yavaştır. <span class="m">E<sub>a</sub></span> tepkimenin ekzotermik/endotermik olmasını <b>değiştirmez</b>, <span class="m">ΔH</span> yalnızca girenlerle ürünlerin enerji farkına bağlıdır.</p></div>
+    </div>
+    <div class="sekil"><svg viewBox="0 0 240 170" width="240" font-family="Inter" font-size="10.5">
+      <line x1="30" y1="10" x2="30" y2="150" stroke="#1d2a24" stroke-width="1.5"/><line x1="30" y1="150" x2="235" y2="150" stroke="#1d2a24" stroke-width="1.5"/>
+      <text x="12" y="80" transform="rotate(-90 12 80)" text-anchor="middle" font-size="10">Potansiyel enerji</text><text x="130" y="165" text-anchor="middle" font-size="10">Tepkime ilerlemesi</text>
+      <path d="M40,100 L80,100 C100,100 100,28 125,28 C150,28 150,125 175,125 L225,125" fill="none" stroke="#178a4e" stroke-width="2.2"/>
+      <line x1="60" y1="100" x2="125" y2="100" stroke="#b9c4be" stroke-dasharray="2 3"/><line x1="60" y1="28" x2="125" y2="28" stroke="#b9c4be" stroke-dasharray="2 3"/>
+      <line x1="62" y1="102" x2="62" y2="30" stroke="#2563a8" stroke-width="1.6"/><polygon points="62,30 58,38 66,38" fill="#2563a8"/><text x="38" y="68" fill="#2563a8">Eₐ</text>
+      <line x1="200" y1="102" x2="200" y2="123" stroke="#b93a32" stroke-width="1.6"/><polygon points="200,123 196,115 204,115" fill="#b93a32"/><text x="150" y="112" fill="#b93a32">ΔH &lt; 0</text>
+      <text x="40" y="115" font-size="10">Girenler</text><text x="185" y="141" font-size="10">Ürünler</text><text x="100" y="20" font-size="10">Aktifleşmiş kompleks</text>
+    </svg></div>
+  </div>
+  <div class="kutu ipucu"><span class="et">Kanıtla açıklama</span>
+    <p>Yazılıda "tepkime kendiliğinden gerçekleşir mi?" sorusu geldiğinde cevabın üç parçalı olsun: (1) <span class="m">ΔH</span>'nin işareti, (2) <span class="m">ΔS</span>'nin işareti ve nedeni (gaz mol sayısı, hâl değişimi, çözünme), (3) varsa sıcaklık verisiyle <span class="m">ΔG</span> hesabı veya yorumu.</p>
+  </div>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Temel · Entropi işareti</span></div>
+      <p>Aşağıdaki olaylarda <span class="m">ΔS</span> işaretini gerekçesiyle yazınız. <b class="h">a)</b> <span class="m">H<sub>2</sub>O(s) → H<sub>2</sub>O(g)</span> &nbsp; <b class="h">b)</b> <span class="m">N<sub>2</sub>(g) + 3H<sub>2</sub>(g) → 2NH<sub>3</sub>(g)</span> &nbsp; <b class="h">c)</b> <span class="m">CaCO<sub>3</sub>(k) → CaO(k) + CO<sub>2</sub>(g)</span></p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Sıvıdan gaza geçilir, düzensizlik artar: <span class="m">ΔS &gt; 0</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) Gaz mol sayısı 4'ten 2'ye iner, düzensizlik azalır: <span class="m">ΔS &lt; 0</span>.</div></div>
+      <div class="adim"><span class="n">3</span><div>c) Katıdan gaz çıkar, gaz mol sayısı 0'dan 1'e çıkar: <span class="m">ΔS &gt; 0</span>.</div></div>
+      <span class="cevap">a) + · b) − · c) +</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Yazılı tarzı · Kanıtla açıklama</span></div>
+      <p>Aşağıdaki tabloda dört tepkimenin <span class="m">ΔH</span> ve <span class="m">ΔS</span> işaretleri verilmiştir.</p>
+      <table class="tam"><tr><th>Tepkime</th><th class="m">ΔH</th><th class="m">ΔS</th></tr><tr><td>I</td><td>−</td><td>+</td></tr><tr><td>II</td><td>+</td><td>−</td></tr><tr><td>III</td><td>−</td><td>−</td></tr><tr><td>IV</td><td>+</td><td>+</td></tr></table>
+      <div class="alt-soru"><b class="h">a)</b> Her sıcaklıkta kendiliğinden olan ve hiçbir sıcaklıkta kendiliğinden olmayan tepkimeleri belirtiniz.</div>
+      <div class="alt-soru"><b class="h">b)</b> III ve IV numaralı tepkimeler için sıcaklık arttıkça kendiliğindenlik nasıl değişir? <span class="m">ΔG = ΔH − T·ΔS</span> bağıntısı ile açıklayınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) I: <span class="m">ΔH &lt; 0</span> ve <span class="m">−TΔS &lt; 0</span>; <span class="m">ΔG</span> hep negatif, her sıcaklıkta kendiliğinden. II: <span class="m">ΔH &gt; 0</span> ve <span class="m">−TΔS &gt; 0</span>; <span class="m">ΔG</span> hep pozitif, hiçbir sıcaklıkta kendiliğinden değil.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) III: <span class="m">ΔG = (−) − T(−) = (−) + T|ΔS|</span>; <span class="m">T</span> arttıkça pozitif terim büyür, <b>düşük sıcaklıkta</b> kendiliğinden, yüksekte değil. IV: <span class="m">ΔG = (+) − T|ΔS|</span>; <span class="m">T</span> arttıkça negatif terim baskın olur, <b>yüksek sıcaklıkta</b> kendiliğinden.</div></div>
+      <span class="cevap">a) I her sıcaklıkta, II hiçbir sıcaklıkta · b) III düşük T, IV yüksek T</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Hesaplamalı</span></div>
+      <p>Buzun erimesi için <span class="m">ΔH = +6010 J/mol</span> ve <span class="m">ΔS = +22,0 J/mol·K</span> dir.</p>
+      <div class="alt-soru"><b class="h">a)</b> <span class="m">263 K</span> (−10 °C) ve <span class="m">283 K</span> (+10 °C) sıcaklıklarında <span class="m">ΔG</span> değerini hesaplayarak buzun erimesinin kendiliğinden olup olmadığını yorumlayınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> <span class="m">ΔG = 0</span> alarak yaklaşık geçiş sıcaklığını bulunuz. Bu sonuç neyi gösterir?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) 263 K: <span class="m">ΔG = 6010 − 263 · 22,0 = 6010 − 5786 = +224 J/mol</span> → kendiliğinden değil (buz erimez). 283 K: <span class="m">ΔG = 6010 − 283 · 22,0 = 6010 − 6226 = −216 J/mol</span> → kendiliğinden (buz erir).</div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">T = ΔH / ΔS = 6010 / 22,0 ≈ 273 K = 0 °C</span>. Bu, buzun erime noktasıdır: bu sıcaklıkta iki hâl dengededir.</div></div>
+      <span class="cevap">a) 263 K: +224 J/mol (olmaz); 283 K: −216 J/mol (olur) · b) ≈ 273 K</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Gözlemden çıkarım</span></div>
+      <p>Bir öğrenci aşağıdaki gözlemleri yapıyor: (I) Doğal gaz alevi kendiliğinden başlamıyor, kıvılcımla başlıyor ve sonra sürüyor. (II) <span class="m">NH<sub>4</sub>NO<sub>3</sub></span> suda çözünüyor ve su soğuyor.</p>
+      <div class="alt-soru"><b class="h">a)</b> (I) için, tepkimenin ekzotermik olmasına rağmen kıvılcımın gerekli olmasını açıklayınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> (II) için, endotermik olmasına rağmen çözünmenin gerçekleşme nedenini yazınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Yanma ekzotermiktir (<span class="m">ΔH &lt; 0</span>), ama tepkimenin başlaması için çarpışan taneciklerin <b>etkinleşme enerjisini</b> aşması gerekir. Kıvılcım bu enerjiyi sağlar; sonra açığa çıkan ısı tepkimeyi sürdürür.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) Katı kristal düzeni bozulur, iyonlar suda dağılır: <span class="m">ΔS &gt; 0</span>. <span class="m">ΔH &gt; 0</span> olsa da <span class="m">−TΔS</span> terimi yeterince negatif olduğundan <span class="m">ΔG &lt; 0</span> olur ve çözünme kendiliğinden gerçekleşir.</div></div>
+      <span class="cevap">a) etkinleşme enerjisi gerekir · b) düzensizlik artışı baskındır</span>
+    </div>
+  </div>
+</section>
+<!-- ===================== ÖZET ===================== -->
+<section class="ozet">
+  <div class="konu-bas"><div class="no">★</div><div class="ad"><h2>Yazılı Öncesi Hızlı Tekrar</h2><div class="kod">Tüm konuların özeti</div></div></div>
+  <div class="ozet-grid">
+    <div class="kutu tanim"><span class="et">1 · Enerji değişimi</span>
+      <p>Ekzotermik: sistem ısı verir, <span class="m">ΔH &lt; 0</span>, çevre ısınır. Endotermik: sistem ısı alır, <span class="m">ΔH &gt; 0</span>, çevre soğur.</p>
+      <p><span class="m">Q = m · c · ΔT</span> · <span class="m">ΔH = ∓Q / n</span> · Su: <span class="m">c = 4,18 J/g·°C</span></p>
+      <p>Deney: bağımsız / bağımlı / kontrol değişkeni.</p>
+    </div>
+    <div class="kutu tanim"><span class="et">2 · Enerji kaynakları</span>
+      <p>Isıl değer (kJ/g) = |ΔH<sub>yanma</sub>| : M. Karşılaştırmayı aynı kütle ya da aynı mol üzerinden yap.</p>
+      <p>Hidrojen en yüksek kJ/g (143), sonra metan (55,6), propan (50,5), oktan (48,0), etanol (29,7).</p>
+      <p>Hipotez: "Eğer … ise … olur" + test edilebilir değişkenler.</p>
+    </div>
+    <div class="kutu formul"><span class="et">3 · Bağ enerjisi</span>
+      <div class="blok" style="font-size:10.5pt">ΔH = Σ E(kırılan) − Σ E(oluşan)</div>
+      <p>Bağ kopması enerji ister, oluşması enerji verir. Bağ düzeyi arttıkça bağ kısalır, enerji artar.</p>
+    </div>
+    <div class="kutu formul"><span class="et">4 · Oluşum entalpisi</span>
+      <div class="blok" style="font-size:10.5pt">ΔH° = Σ n·ΔH<sub>f</sub>°(ürün) − Σ n·ΔH<sub>f</sub>°(giren)</div>
+      <p>Elementlerin <span class="m">ΔH<sub>f</sub>°</span> değeri 0. Hess: ters çevir ⇒ işaret değişir; çarp ⇒ <span class="m">ΔH</span> de çarpılır.</p>
+    </div>
+    <div class="kutu formul"><span class="et">5 · Kendiliğindenlik</span>
+      <div class="blok" style="font-size:10.5pt">ΔG = ΔH − T·ΔS</div>
+      <p><span class="m">ΔG &lt; 0</span> ⇒ kendiliğinden. (−,+) hep; (+,−) hiç; (−,−) düşük T; (+,+) yüksek T. T kelvin olmalı.</p>
+    </div>
+    <div class="kutu ipucu"><span class="et">Etkinleşme enerjisi</span>
+      <p>Tepkimenin başlaması için gereken en küçük enerjidir. <span class="m">E<sub>a</sub></span> küçükse tepkime hızlı; ΔH'yi değiştirmez.</p>
+    </div>
+  </div>
+  <div class="kutu hata" style="margin-top:3mm"><span class="et">Yazılıda en sık yapılan hatalar</span>
+    <ul>
+      <li>Birimler: <span class="m">J</span> ile <span class="m">kJ</span> karıştırmak; <span class="m">°C</span> yerine <span class="m">K</span> ya da tersi. <span class="m">ΔG</span> hesabında <span class="m">ΔS</span> J cinsinden, <span class="m">ΔH</span> kJ ise ikisini aynı birime getir.</li>
+      <li>Bağ enerjisi formülünde işareti ters kullanmak (kırılan − oluşan olmalı).</li>
+      <li>Oluşum entalpisinde katsayıyla çarpmamak; elementlere sıfır yerine değer yazmak; <span class="m">H<sub>2</sub>O(s)</span> ile <span class="m">H<sub>2</sub>O(g)</span>'yi karıştırmak.</li>
+      <li>"Endotermik tepkime asla olmaz" demek: entropi artışı bunu mümkün kılabilir.</li>
+      <li>Hesaplamada mol sayısını (<span class="m">n = m / M</span>) hesaplamadan kJ/mol'ü kJ'e çevirmek.</li>
+      <li>Deney sorularında kontrol değişkenlerini yazmamak, sonucu "sayıyla" gerekçelendirmemek.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== DENEME ===================== -->
+<section class="deneme">
+  <div class="deneme-ust"><div><h2>Deneme Yazılısı</h2><div class="bilgi">11. Sınıf Kimya · 1. Dönem 1. Ortak Yazılı · Süre: 40 dk · 100 puan</div></div><div class="bilgi">Senaryo tarzı: açık uçlu</div>
+    <div class="kim"><span>Adı Soyadı:</span><span>Sınıfı / No:</span><span>Puan:</span></div></div>
+  <p style="font-size:9.5pt"><i>Gerekli olduğunda: suyun özgül ısısı 4,18 J/g·°C. Bütün işlemleri göstererek birimleriyle yazınız.</i></p>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">1.</span> Aşağıdaki olayların her birini ekzotermik ya da endotermik olarak sınıflandırınız. <span class="m">ΔH</span> işaretini de yazınız. <span class="puan">5 × 2 p</span>
+    <div class="alt-soru"><b class="h">a)</b> Mumun yanması &nbsp; <b class="h">b)</b> Sıvı suyun buharlaşması &nbsp; <b class="h">c)</b> Suyun donması &nbsp; <b class="h">d)</b> <span class="m">NH<sub>4</sub>NO<sub>3</sub></span>'ın suda çözünüp suyun soğuması &nbsp; <b class="h">e)</b> Asit ve bazın nötrleşmesiyle kabın ısınması</div>
+    <div class="bosluk k"></div></div>
+
+  <div class="dsoru"><span class="puan">14 puan</span><span class="no">2.</span> Strafor bardaktaki <span class="m">200 g</span> suya <span class="m">11,1 g</span> katı <span class="m">CaCl<sub>2</sub></span> (<span class="m">M = 111 g/mol</span>) eklenip çözülüyor. Suyun sıcaklığı <span class="m">20,0 °C</span>'den <span class="m">28,0 °C</span>'ye çıkıyor (ısı kaybı yok).
+    <div class="alt-soru"><b class="h">a)</b> Çözünmenin türünü gerekçesiyle yazınız. <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Suyun kazandığı ısıyı kJ cinsinden hesaplayınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Çözünmenin molar entalpi değişimini (<span class="m">kJ/mol</span>) bulunuz. <span class="puan">5 p</span></div>
+    <div class="alt-soru"><b class="h">d)</b> Gerçek deneyde ısı kaybı olsaydı hesaplanan değer büyüklük bakımından nasıl etkilenirdi? <span class="puan">2 p</span></div>
+    <div class="bosluk u"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">3.</span> Bir öğrenci "<i>Yakıtta karbon atomu sayısı arttıkça 1 mol yakıtın verdiği ısı artar</i>" hipotezini sınamak için şu molar yanma entalpilerini buluyor: <span class="m">CH<sub>4</sub></span> 890, <span class="m">C<sub>3</sub>H<sub>8</sub></span> 2220, <span class="m">C<sub>8</sub>H<sub>18</sub></span> 5471 (<span class="m">kJ/mol</span>, mutlak değer; <span class="m">M</span>: 16, 44, 114 g/mol).
+    <div class="alt-soru"><b class="h">a)</b> Veriler hipotezi destekler mi? Gerekçelendiriniz. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> <span class="m">CH<sub>4</sub></span> ve <span class="m">C<sub>8</sub>H<sub>18</sub></span> için ısıl değeri (<span class="m">kJ/g</span>) hesaplayınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Hangisi 1 g başına daha çok ısı verir? Bu sonuç (a) şıkkı ile çelişir mi? Açıklayınız. <span class="puan">4 p</span></div>
+    <div class="bosluk u"></div></div>
+
+  <div class="dsoru"><span class="puan">14 puan</span><span class="no">4.</span> <span class="m">CH<sub>4</sub>(g) + Cl<sub>2</sub>(g) → CH<sub>3</sub>Cl(g) + HCl(g)</span> tepkimesi için bağ enerjileri (<span class="m">kJ/mol</span>): <span class="m">C–H 413, Cl–Cl 243, C–Cl 339, H–Cl 431</span>.
+    <div class="alt-soru"><b class="h">a)</b> Kırılan ve oluşan bağları yazınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Tepkime entalpisini hesaplayınız ve türünü yazınız. <span class="puan">6 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> <span class="m">2 mol CH<sub>4</sub></span> tamamen tepkimeye girerse ne kadar ısı alışverişi olur? <span class="puan">4 p</span></div>
+    <div class="bosluk u"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">5.</span> Hidrojen halojenürlerin bağ enerjileri (<span class="m">kJ/mol</span>): <span class="m">H–F 567, H–Cl 431, H–Br 366</span>.
+    <div class="alt-soru"><b class="h">a)</b> Bağ enerjisindeki eğilimi yazınız ve halojenin atom boyutuyla ilişkilendiriniz. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Bu eğilimden hareketle <span class="m">H–I</span> bağ enerjisi <span class="m">366 kJ/mol</span>'den büyük mü küçük mü olur? Gerekçesi nedir? <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> <span class="m">2HBr(g) → H<sub>2</sub>(g) + Br<sub>2</sub>(g)</span> tepkimesinin entalpisini bulunuz (<span class="m">H–H 436, Br–Br 193</span>). <span class="puan">4 p</span></div>
+    <div class="bosluk u"></div></div>
+
+  <div class="dsoru"><span class="puan">14 puan</span><span class="no">6.</span> <span class="m">4NH<sub>3</sub>(g) + 5O<sub>2</sub>(g) → 4NO(g) + 6H<sub>2</sub>O(g)</span> tepkimesi nitrik asit üretiminin ilk basamağıdır. <span class="m">ΔH<sub>f</sub>°</span> (kJ/mol): <span class="m">NH<sub>3</sub> = −46, NO = +90, H<sub>2</sub>O(g) = −242</span>.
+    <div class="alt-soru"><b class="h">a)</b> Standart oluşum entalpisini tanımlayınız; <span class="m">O<sub>2</sub></span>'nin değeri neden sıfırdır? <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Tepkimenin standart entalpi değişimini hesaplayınız. <span class="puan">8 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> <span class="m">17 g NH<sub>3</sub></span> (<span class="m">M = 17 g/mol</span>) tepkimeye girerse ne kadar ısı açığa çıkar? <span class="puan">3 p</span></div>
+    <div class="bosluk u"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">7.</span> <span class="m">S(k) + O<sub>2</sub>(g) → SO<sub>2</sub>(g)</span> &nbsp; <span class="m">ΔH = −297 kJ</span><br><span class="m">2SO<sub>2</sub>(g) + O<sub>2</sub>(g) → 2SO<sub>3</sub>(g)</span> &nbsp; <span class="m">ΔH = −198 kJ</span>
+    <div class="alt-soru"><b class="h">a)</b> Hess yasasını kullanarak <span class="m">S(k) + 3/2 O<sub>2</sub>(g) → SO<sub>3</sub>(g)</span> tepkimesinin entalpisini bulunuz. <span class="puan">8 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> <span class="m">8 g S</span> (<span class="m">M = 32 g/mol</span>) bu tepkimeyle <span class="m">SO<sub>3</sub></span>'e dönüşürse açığa çıkan ısıyı bulunuz. <span class="puan">4 p</span></div>
+    <div class="bosluk u"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">8.</span> <span class="m">CaCO<sub>3</sub>(k) → CaO(k) + CO<sub>2</sub>(g)</span> tepkimesi için <span class="m">ΔH = +178 kJ</span> ve <span class="m">ΔS = +161 J/K</span> dır.
+    <div class="alt-soru"><b class="h">a)</b> <span class="m">ΔS</span>'nin pozitif olmasının nedenini açıklayınız. <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> <span class="m">298 K</span>'de <span class="m">ΔG</span>'yi hesaplayarak tepkimenin kendiliğinden olup olmadığını yorumlayınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Tepkimenin kendiliğinden olmaya başladığı yaklaşık sıcaklığı bulunuz. <span class="puan">5 p</span></div>
+    <div class="bosluk u"></div></div>
+</section>
+
+<!-- ===================== ANAHTAR ===================== -->
+<section class="anahtar">
+  <div class="konu-bas"><div class="no">✓</div><div class="ad"><h2>Cevap Anahtarı ve Çözümler</h2><div class="kod">Deneme yazılısının adım adım çözümü ve puanlama</div></div></div>
+
+  <div class="dsoru"><span class="no">1.</span> <b>(10 p)</b>
+    <div class="adim"><span class="n">1</span><div>Her doğru sınıflandırma + işaret 2 p.</div></div>
+    <div class="adim"><span class="n">2</span><div>a) ekzotermik, <span class="m">ΔH &lt; 0</span> · b) endotermik, <span class="m">ΔH &gt; 0</span> · c) ekzotermik, <span class="m">ΔH &lt; 0</span> (bağlar/etkileşimler oluşur, ısı verilir) · d) endotermik, <span class="m">ΔH &gt; 0</span> (su soğur) · e) ekzotermik, <span class="m">ΔH &lt; 0</span> (kap ısınır).</div></div>
+    <span class="cevap">e, a, c ekzo · b, d endo</span></div>
+
+  <div class="dsoru"><span class="no">2.</span> <b>(14 p)</b>
+    <div class="adim"><span class="n">1</span><div>a) Sıcaklık yükseldiği için çevreye ısı verilmiştir: ekzotermik (3 p: tür 1, gerekçe 2).</div></div>
+    <div class="adim"><span class="n">2</span><div>b) <span class="m">ΔT = 8,0 °C</span> (1 p); <span class="m">Q = 200 · 4,18 · 8,0 = 6688 J</span> (2 p) <span class="m">= 6,688 kJ ≈ 6,69 kJ</span> (1 p).</div></div>
+    <div class="adim"><span class="n">3</span><div>c) <span class="m">n = 11,1 / 111 = 0,10 mol</span> (2 p); <span class="m">ΔH = −6,688 / 0,10 = −66,9 kJ/mol</span> (2 p, işaret 1 p).</div></div>
+    <div class="adim"><span class="n">4</span><div>d) Isı kaybı olursa suyun ölçülen sıcaklık artışı gerçekten küçük olur; hesaplanan |ΔH| gerçek değerden küçük çıkar (2 p).</div></div>
+    <span class="cevap">a) ekzotermik · b) 6,69 kJ · c) −66,9 kJ/mol · d) daha küçük çıkar</span></div>
+
+  <div class="dsoru"><span class="no">3.</span> <b>(12 p)</b>
+    <div class="adim"><span class="n">1</span><div>a) C sayısı 1 → 3 → 8 iken ısı 890 → 2220 → 5471 kJ/mol artıyor: hipotezi <b>destekler</b> (4 p).</div></div>
+    <div class="adim"><span class="n">2</span><div>b) <span class="m">890 / 16 = 55,6 kJ/g</span> (2 p); <span class="m">5471 / 114 = 48,0 kJ/g</span> (2 p).</div></div>
+    <div class="adim"><span class="n">3</span><div>c) Gram başına metan daha çok ısı verir (55,6 &gt; 48,0). Çelişki yoktur: (a) mol, (b) gram bazındadır; oktanın molar kütlesi çok büyük olduğundan 1 g oktan metandan az mol içerir (4 p).</div></div>
+    <span class="cevap">a) destekler · b) 55,6 ve 48,0 kJ/g · c) metan; çelişki yok</span></div>
+
+  <div class="dsoru"><span class="no">4.</span> <b>(14 p)</b>
+    <div class="adim"><span class="n">1</span><div>a) Kırılan: 1 C–H, 1 Cl–Cl. Oluşan: 1 C–Cl, 1 H–Cl (4 p).</div></div>
+    <div class="adim"><span class="n">2</span><div>b) Kırılan: <span class="m">413 + 243 = 656 kJ</span> (2 p). Oluşan: <span class="m">339 + 431 = 770 kJ</span> (2 p). <span class="m">ΔH = 656 − 770 = −114 kJ</span>, ekzotermik (2 p).</div></div>
+    <div class="adim"><span class="n">3</span><div>c) 1 mol için <span class="m">114 kJ</span>; 2 mol için <span class="m">228 kJ</span> ısı açığa çıkar (4 p).</div></div>
+    <span class="cevap">b) −114 kJ, ekzotermik · c) 228 kJ açığa çıkar</span></div>
+
+  <div class="dsoru"><span class="no">5.</span> <b>(12 p)</b>
+    <div class="adim"><span class="n">1</span><div>a) F → Cl → Br yönünde atom boyutu arttıkça H–X bağı uzar ve bağ enerjisi azalır (567 → 431 → 366) (4 p).</div></div>
+    <div class="adim"><span class="n">2</span><div>b) Iyot Br'den de büyüktür; eğilim sürer, H–I bağı daha uzun ve zayıf olur: 366'dan <b>küçüktür</b> (4 p).</div></div>
+    <div class="adim"><span class="n">3</span><div>c) Kırılan: <span class="m">2 · 366 = 732 kJ</span>; oluşan: <span class="m">436 + 193 = 629 kJ</span> (2 p). <span class="m">ΔH = 732 − 629 = +103 kJ</span> (endotermik) (2 p).</div></div>
+    <span class="cevap">b) küçük · c) +103 kJ</span></div>
+
+  <div class="dsoru"><span class="no">6.</span> <b>(14 p)</b>
+    <div class="adim"><span class="n">1</span><div>a) 25 °C ve 1 atm'de 1 mol bileşiğin kararlı elementlerinden oluşmasının entalpi değişimidir (2 p). <span class="m">O<sub>2</sub></span> kararlı haldeki elementtir, yeni bir oluşum gerçekleşmez (1 p).</div></div>
+    <div class="adim"><span class="n">2</span><div>b) Ürünler: <span class="m">4(+90) + 6(−242) = 360 − 1452 = −1092 kJ</span> (3 p). Girenler: <span class="m">4(−46) + 5(0) = −184 kJ</span> (3 p). <span class="m">ΔH° = −1092 − (−184) = −908 kJ</span> (2 p).</div></div>
+    <div class="adim"><span class="n">3</span><div>c) <span class="m">17 g = 1 mol NH<sub>3</sub></span> (1 p); 4 mol için 908 kJ ise 1 mol için <span class="m">908 / 4 = 227 kJ</span> açığa çıkar (2 p).</div></div>
+    <span class="cevap">b) −908 kJ · c) 227 kJ</span></div>
+
+  <div class="dsoru"><span class="no">7.</span> <b>(12 p)</b>
+    <div class="adim"><span class="n">1</span><div>a) 1. denklem aynen (<span class="m">−297</span>). 2. denklem 2'ye bölünür: <span class="m">SO<sub>2</sub> + ½O<sub>2</sub> → SO<sub>3</sub></span>, <span class="m">ΔH = −99 kJ</span> (4 p). Toplayınca <span class="m">SO<sub>2</sub></span> sadeleşir: <span class="m">S + 3/2 O<sub>2</sub> → SO<sub>3</sub></span> (2 p). <span class="m">ΔH = −297 + (−99) = −396 kJ</span> (2 p).</div></div>
+    <div class="adim"><span class="n">2</span><div>b) <span class="m">n = 8 / 32 = 0,25 mol</span> (2 p); <span class="m">Q = 0,25 · 396 = 99 kJ</span> açığa çıkar (2 p).</div></div>
+    <span class="cevap">a) −396 kJ · b) 99 kJ</span></div>
+
+  <div class="dsoru"><span class="no">8.</span> <b>(12 p)</b>
+    <div class="adim"><span class="n">1</span><div>a) Katıdan gaz oluşuyor (gaz mol sayısı 0 → 1), düzensizlik artar (3 p).</div></div>
+    <div class="adim"><span class="n">2</span><div>b) <span class="m">ΔG = 178 000 J − 298 K · 161 J/K = 178 000 − 47 978 = +130 022 J ≈ +130 kJ</span> (3 p). <span class="m">ΔG &gt; 0</span>: oda sıcaklığında kendiliğinden değil (1 p).</div></div>
+    <div class="adim"><span class="n">3</span><div>c) <span class="m">ΔG = 0</span> ⇒ <span class="m">T = ΔH / ΔS = 178 000 / 161 ≈ 1106 K</span> (≈ 833 °C) (4 p, birim dönüşümü 1 p). Bu sıcaklığın üzerinde tepkime kendiliğinden olur.</div></div>
+    <span class="cevap">b) ΔG ≈ +130 kJ (olmaz) · c) T ≈ 1106 K</span></div>
+
+  <div class="kutu ipucu"><span class="et">Puanlama</span>
+    <p>1) 10 · 2) 14 · 3) 12 · 4) 14 · 5) 12 · 6) 14 · 7) 12 · 8) 12 = <b>100 puan</b>. Yarım puanlık hatalar: birim yazmamak (−1), işareti yanlış yazmak (−1), yalnızca sonuç yazıp işlem göstermemek (soru puanının yarısı).</p>
+  </div>
+</section>

@@ -1,0 +1,10 @@
+{"sinif": 11, "ders": "KİMYA", "ders_dosya": "Kimya", "ikon": "⚛",
+ "kapak_alt": "Kapsam: KİM.11.1.1–11.1.5 (Kimyasal Tepkimelerde Enerji); 1. ortak yazılı senaryo dağılımına göre hazırlanmıştır.",
+ "konular": [
+  {"ad": "Tepkimelerde Enerji Değişimi (Deney, Isı Hesabı)", "kod": "KİM.11.1.1"},
+  {"ad": "Enerji Kaynakları ve Hipotez Kurma", "kod": "KİM.11.1.2"},
+  {"ad": "Bağ Enerjileri ve Entalpi Değişimi", "kod": "KİM.11.1.3"},
+  {"ad": "Standart Oluşum Entalpileri ve Tepkime Entalpisi", "kod": "KİM.11.1.4"},
+  {"ad": "Tepkimelerin Gerçekleşme Koşulları", "kod": "KİM.11.1.5"},
+  {"ad": "Hızlı Tekrar, Deneme Yazılısı ve Cevap Anahtarı", "kod": ""}
+ ]}

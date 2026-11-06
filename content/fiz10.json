@@ -1,0 +1,28 @@
+{
+ "sinif": 10,
+ "ders": "FİZİK",
+ "ders_dosya": "Fizik",
+ "ikon": "Φ",
+ "konular": [
+  {
+   "ad": "Yatay Doğrultuda Sabit Hızlı Hareket",
+   "kod": "FİZ.10.1.1"
+  },
+  {
+   "ad": "İvme ve Hız Değişimi",
+   "kod": "FİZ.10.1.2"
+  },
+  {
+   "ad": "Sabit İvmeli Hareket ve Grafikleri",
+   "kod": "FİZ.10.1.3"
+  },
+  {
+   "ad": "Yazılı Öncesi Hızlı Tekrar",
+   "kod": ""
+  },
+  {
+   "ad": "Deneme Yazılısı + Cevap Anahtarı",
+   "kod": ""
+  }
+ ]
+}

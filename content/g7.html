@@ -1,0 +1,829 @@
+<!-- ===================== KONU 1 ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">1</div><div class="ad"><h2>Tam Sayılar, Sayı Doğrusu ve Mutlak Değer</h2><div class="kod">MAT.7.1.1 · Gerçek yaşam ya da matematiksel durumlarda doğal sayı, tam sayı ve rasyonel sayıları yorumlayabilme</div></div></div>
+
+  <h3>Sıfırın altında da sayılar var</h3>
+  <p>Kışın televizyonda "Kars'ta hava sıfırın altında 12 derece" dendiğini duymuşsundur. Asansörde zemin katın altında "−1, −2" yazan otopark katlarını görmüşsündür. Bir dalgıç deniz seviyesinin altına iner, bir dağcı deniz seviyesinin üstüne çıkar. Bütün bu durumlarda bir <b>başlangıç noktası (sıfır)</b> vardır ve bu noktanın iki yanında kalan değerleri anlatmak için <b>işaretli sayılar</b> kullanırız.</p>
+
+  <table class="tam sol">
+    <tr><th>Durum</th><th>Sıfır (başlangıç)</th><th>Pozitif (+)</th><th>Negatif (−)</th></tr>
+    <tr><td>Hava sıcaklığı</td><td>0 °C</td><td>sıfırın üstü: +8 °C</td><td>sıfırın altı: −5 °C</td></tr>
+    <tr><td>Yükseklik / derinlik</td><td>deniz seviyesi</td><td>deniz seviyesinin 40 m üstü: +40</td><td>deniz seviyesinin 25 m altı: −25</td></tr>
+    <tr><td>Para</td><td>borç da alacak da yok</td><td>alacak, kâr, gelir: +300 TL</td><td>borç, zarar, gider: −300 TL</td></tr>
+    <tr><td>Bina katları</td><td>zemin kat</td><td>zemin katın 3 kat üstü: +3</td><td>2. bodrum kat: −2</td></tr>
+  </table>
+
+  <div class="kutu tanim"><span class="et">Tanım</span>
+    <p><b>Tam sayılar</b>; negatif tam sayılar, sıfır ve pozitif tam sayılardan oluşur ve <b>ℤ</b> ile gösterilir:</p>
+    <div class="blok">ℤ = { …, −3, −2, −1, 0, 1, 2, 3, … }</div>
+    <p>Sıfır ne pozitif ne negatiftir; <b>işaretsizdir</b>. Pozitif sayıların önündeki "+" işaretini genelde yazmayız: +7 = 7.</p>
+  </div>
+
+  <h3>Sayı doğrusu</h3>
+  <p>Bir doğru çiz, ortasına 0'ı koy, eşit aralıklarla sağa pozitifleri, sola negatifleri yerleştir. İşte sayı doğrusu:</p>
+  <div class="sekil"><svg viewBox="0 0 520 52" width="520" font-family="Inter" font-size="12"><line x1="6" y1="20" x2="514" y2="20" stroke="#1d2a24" stroke-width="1.4"/><path d="M514,20 l-7,-4 v8z M6,20 l7,-4 v8z" fill="#1d2a24"/><line x1="24.0" y1="14" x2="24.0" y2="26" stroke="#1d2a24" stroke-width="1.3"/><text x="24.0" y="40" text-anchor="middle" fill="#1d2a24">−6</text><line x1="63.3" y1="14" x2="63.3" y2="26" stroke="#1d2a24" stroke-width="1.3"/><text x="63.3" y="40" text-anchor="middle" fill="#1d2a24">−5</text><line x1="102.7" y1="14" x2="102.7" y2="26" stroke="#1d2a24" stroke-width="1.3"/><text x="102.7" y="40" text-anchor="middle" fill="#1d2a24">−4</text><line x1="142.0" y1="14" x2="142.0" y2="26" stroke="#1d2a24" stroke-width="1.3"/><text x="142.0" y="40" text-anchor="middle" fill="#1d2a24">−3</text><line x1="181.3" y1="14" x2="181.3" y2="26" stroke="#1d2a24" stroke-width="1.3"/><text x="181.3" y="40" text-anchor="middle" fill="#1d2a24">−2</text><line x1="220.7" y1="14" x2="220.7" y2="26" stroke="#1d2a24" stroke-width="1.3"/><text x="220.7" y="40" text-anchor="middle" fill="#1d2a24">−1</text><line x1="260.0" y1="14" x2="260.0" y2="26" stroke="#1d2a24" stroke-width="1.3"/><text x="260.0" y="40" text-anchor="middle" fill="#1d2a24">0</text><line x1="299.3" y1="14" x2="299.3" y2="26" stroke="#1d2a24" stroke-width="1.3"/><text x="299.3" y="40" text-anchor="middle" fill="#1d2a24">1</text><line x1="338.7" y1="14" x2="338.7" y2="26" stroke="#1d2a24" stroke-width="1.3"/><text x="338.7" y="40" text-anchor="middle" fill="#1d2a24">2</text><line x1="378.0" y1="14" x2="378.0" y2="26" stroke="#1d2a24" stroke-width="1.3"/><text x="378.0" y="40" text-anchor="middle" fill="#1d2a24">3</text><line x1="417.3" y1="14" x2="417.3" y2="26" stroke="#1d2a24" stroke-width="1.3"/><text x="417.3" y="40" text-anchor="middle" fill="#1d2a24">4</text><line x1="456.7" y1="14" x2="456.7" y2="26" stroke="#1d2a24" stroke-width="1.3"/><text x="456.7" y="40" text-anchor="middle" fill="#1d2a24">5</text><line x1="496.0" y1="14" x2="496.0" y2="26" stroke="#1d2a24" stroke-width="1.3"/><text x="496.0" y="40" text-anchor="middle" fill="#1d2a24">6</text></svg></div>
+  <div class="kutu formul"><span class="et">Kural</span>
+    <ul>
+      <li>Sayı doğrusunda <b>sağdaki sayı soldakinden büyüktür</b>. Bu yüzden: her pozitif sayı &gt; 0 &gt; her negatif sayı.</li>
+      <li>Negatif sayılarda <b>sıfıra yakın olan büyüktür</b>: <span class="m">−2 &gt; −9</span> (−2 °C, −9 °C'den daha sıcaktır).</li>
+      <li>Sıfıra uzaklıkları eşit, işaretleri farklı iki sayıya <b>ters sayılar</b> denir: 5 ile −5, −11 ile 11. 0'ın tersi 0'dır.</li>
+    </ul>
+  </div>
+
+  <h3>Mutlak değer: sıfıra olan uzaklık</h3>
+  <p>Bir sayının sayı doğrusunda <b>sıfıra olan uzaklığına</b> o sayının mutlak değeri denir ve iki dik çizgi arasına yazılarak gösterilir. Uzaklık hiçbir zaman negatif olmaz!</p>
+  <div class="sekil"><svg viewBox="0 0 460 84" width="460" font-family="Inter" font-size="12"><line x1="6" y1="58" x2="454" y2="58" stroke="#1d2a24" stroke-width="1.4"/><path d="M454,58 l-7,-4 v8z M6,58 l7,-4 v8z" fill="#1d2a24"/><line x1="24.0" y1="52" x2="24.0" y2="64" stroke="#1d2a24" stroke-width="1.3"/><text x="24.0" y="78" text-anchor="middle" fill="#1d2a24">−5</text><line x1="65.2" y1="52" x2="65.2" y2="64" stroke="#1d2a24" stroke-width="1.3"/><text x="65.2" y="78" text-anchor="middle" fill="#1d2a24">−4</text><line x1="106.4" y1="52" x2="106.4" y2="64" stroke="#1d2a24" stroke-width="1.3"/><text x="106.4" y="78" text-anchor="middle" fill="#1d2a24">−3</text><line x1="147.6" y1="52" x2="147.6" y2="64" stroke="#1d2a24" stroke-width="1.3"/><text x="147.6" y="78" text-anchor="middle" fill="#1d2a24">−2</text><line x1="188.8" y1="52" x2="188.8" y2="64" stroke="#1d2a24" stroke-width="1.3"/><text x="188.8" y="78" text-anchor="middle" fill="#1d2a24">−1</text><line x1="230.0" y1="52" x2="230.0" y2="64" stroke="#1d2a24" stroke-width="1.3"/><text x="230.0" y="78" text-anchor="middle" fill="#1d2a24">0</text><line x1="271.2" y1="52" x2="271.2" y2="64" stroke="#1d2a24" stroke-width="1.3"/><text x="271.2" y="78" text-anchor="middle" fill="#1d2a24">1</text><line x1="312.4" y1="52" x2="312.4" y2="64" stroke="#1d2a24" stroke-width="1.3"/><text x="312.4" y="78" text-anchor="middle" fill="#1d2a24">2</text><line x1="353.6" y1="52" x2="353.6" y2="64" stroke="#1d2a24" stroke-width="1.3"/><text x="353.6" y="78" text-anchor="middle" fill="#1d2a24">3</text><line x1="394.8" y1="52" x2="394.8" y2="64" stroke="#1d2a24" stroke-width="1.3"/><text x="394.8" y="78" text-anchor="middle" fill="#1d2a24">4</text><line x1="436.0" y1="52" x2="436.0" y2="64" stroke="#1d2a24" stroke-width="1.3"/><text x="436.0" y="78" text-anchor="middle" fill="#1d2a24">5</text><path d="M230.0,54 Q147.6,22 65.2,54" fill="none" stroke="#b93a32" stroke-width="1.6"/><path d="M65.2,54 l7,-6 l-1,7z" fill="#b93a32"/><text x="147.6" y="34" text-anchor="middle" fill="#b93a32" font-weight="700">4 birim</text><path d="M230.0,54 Q312.4,22 394.8,54" fill="none" stroke="#2563a8" stroke-width="1.6"/><path d="M394.8,54 l-7,-6 l1,7z" fill="#2563a8"/><text x="312.4" y="34" text-anchor="middle" fill="#2563a8" font-weight="700">4 birim</text><circle cx="65.2" cy="58" r="4.2" fill="#178a4e"/><circle cx="394.8" cy="58" r="4.2" fill="#178a4e"/></svg></div>
+  <div class="blok">|−4| = 4 &nbsp;&nbsp;&nbsp; |4| = 4 &nbsp;&nbsp;&nbsp; |0| = 0</div>
+  <div class="ikili">
+    <div class="kutu dikkat"><span class="et">Dikkat</span><p>Mutlak değer işaretin <b>önündeki eksiyi atmaz</b>: <span class="m">−|−6| = −6</span>. Önce mutlak değeri hesapla (6), sonra dışarıdaki eksiyi uygula.</p></div>
+    <div class="kutu ipucu"><span class="et">İpucu</span><p><span class="m">|<span class="v">a</span>| = 7</span> ise <span class="v">a</span> sayısı sıfıra 7 birim uzaktadır: <span class="m"><span class="v">a</span> = 7</span> ya da <span class="m"><span class="v">a</span> = −7</span>. İki cevap vardır!</p></div>
+  </div>
+
+  <div class="kutu hata"><span class="et">Sık yapılan hata</span><p>"9, 2'den büyük; o hâlde −9 da −2'den büyüktür" demek YANLIŞ. Negatiflerde mutlak değeri büyük olan sayı <b>daha küçüktür</b>: <span class="m">−9 &lt; −2</span>. Termometreyi düşün: −9 °C daha soğuktur.</p></div>
+
+  <h3>Çözümlü örnekler</h3>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Temel · Gerçek yaşam</span></div>
+      <p>Aşağıdaki ifadeleri birer tam sayı ile gösteriniz.</p>
+      <div class="alt-soru"><b class="h">a)</b> Bir dalgıcın deniz seviyesinin 18 m altında olması &nbsp; <b class="h">b)</b> 750 TL alacak &nbsp; <b class="h">c)</b> Sıfırın 9 derece altı</div>
+      <div class="alt-soru"><b class="h">d)</b> Zemin katın 3 kat altındaki otopark &nbsp; <b class="h">e)</b> Hiç borcu ya da alacağı olmamak</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>"Altı, borç, zarar, aşağı" gibi ifadeler negatif; "üstü, alacak, kâr, yukarı" ifadeleri pozitif sayıyla gösterilir.</div></div>
+      <span class="cevap">a) −18 · b) +750 · c) −9 · d) −3 · e) 0</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Sayı doğrusu</span></div>
+      <p>Aşağıdaki eşit aralıklı sayı doğrusunda A, B ve C noktaları işaretlenmiştir.</p>
+      <div class="sekil"><svg viewBox="0 0 470 64" width="470" font-family="Inter" font-size="12"><line x1="6" y1="30" x2="464" y2="30" stroke="#1d2a24" stroke-width="1.4"/><path d="M464,30 l-7,-4 v8z M6,30 l7,-4 v8z" fill="#1d2a24"/><line x1="24.0" y1="24" x2="24.0" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="62.4" y1="24" x2="62.4" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="100.7" y1="24" x2="100.7" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="139.1" y1="24" x2="139.1" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="177.5" y1="24" x2="177.5" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="215.8" y1="24" x2="215.8" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="254.2" y1="24" x2="254.2" y2="36" stroke="#1d2a24" stroke-width="1.3"/><text x="254.2" y="50" text-anchor="middle" fill="#1d2a24">0</text><line x1="292.5" y1="24" x2="292.5" y2="36" stroke="#1d2a24" stroke-width="1.3"/><text x="292.5" y="50" text-anchor="middle" fill="#1d2a24">1</text><line x1="330.9" y1="24" x2="330.9" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="369.3" y1="24" x2="369.3" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="407.6" y1="24" x2="407.6" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="446.0" y1="24" x2="446.0" y2="36" stroke="#1d2a24" stroke-width="1.3"/><circle cx="62.4" cy="30" r="4.2" fill="#178a4e"/><text x="62.4" y="19" text-anchor="middle" fill="#178a4e" font-weight="700">A</text><circle cx="177.5" cy="30" r="4.2" fill="#2563a8"/><text x="177.5" y="19" text-anchor="middle" fill="#2563a8" font-weight="700">B</text><circle cx="369.3" cy="30" r="4.2" fill="#b93a32"/><text x="369.3" y="19" text-anchor="middle" fill="#b93a32" font-weight="700">C</text></svg></div>
+      <div class="alt-soru"><b class="h">a)</b> A, B ve C noktalarına karşılık gelen tam sayıları yazınız. &nbsp; <b class="h">b)</b> Bu sayıları büyükten küçüğe sıralayınız. &nbsp; <b class="h">c)</b> Sıfıra en uzak olan noktayı mutlak değer kullanarak bulunuz.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>0 ile 1 arası bir birimdir. A, 0'ın 5 birim solunda: −5. B, 2 birim solunda: −2. C, 3 birim sağında: 3.</div></div>
+      <div class="adim"><span class="n">2</span><div>Sağdaki büyüktür: <span class="m">3 &gt; −2 &gt; −5</span>.</div></div>
+      <div class="adim"><span class="n">3</span><div><span class="m">|−5| = 5, |−2| = 2, |3| = 3</span>. En büyük mutlak değer 5 olduğundan sıfıra en uzak nokta A'dır.</div></div>
+      <span class="cevap">a) A = −5, B = −2, C = 3 · b) 3 &gt; −2 &gt; −5 · c) A</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Matematiksel durum</span></div>
+      <div class="alt-soru"><b class="h">a)</b> −4 ile 3 arasında kaç tam sayı vardır? Yazınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Mutlak değeri 4'ten küçük olan tam sayıları yazınız.</div>
+      <div class="alt-soru"><b class="h">c)</b> <span class="m">|−6| + |4| − |−3|</span> işleminin sonucunu bulunuz.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>"Arasında" demek uç sayılar dahil değil demektir: −3, −2, −1, 0, 1, 2 → <b>6 tane</b>.</div></div>
+      <div class="adim"><span class="n">2</span><div>Sıfıra uzaklığı 4'ten az olan sayılar: −3, −2, −1, 0, 1, 2, 3 → 7 tane. (±4 dahil değil.)</div></div>
+      <div class="adim"><span class="n">3</span><div><span class="m">6 + 4 − 3 = 7</span></div></div>
+      <span class="cevap">a) 6 tane · b) −3, −2, −1, 0, 1, 2, 3 · c) 7</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Gerçek yaşam</span></div>
+      <p>Bir ocak sabahı bazı illerde ölçülen hava sıcaklıkları tabloda verilmiştir.</p>
+      <table class="tam"><tr><th>İl</th><td>Erzurum</td><td>Kars</td><td>Ardahan</td><td>Ağrı</td><td>Antalya</td></tr>
+      <tr><th>Sıcaklık (°C)</th><td>−11</td><td>−14</td><td>−9</td><td>−12</td><td>8</td></tr></table>
+      <div class="alt-soru"><b class="h">a)</b> En soğuk ve en sıcak il hangisidir? Gerekçesiyle açıklayınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Sıcaklıkları küçükten büyüğe sıralayınız.</div>
+      <div class="alt-soru"><b class="h">c)</b> Sıcaklığı 0 °C'ye en uzak olan il hangisidir? Mutlak değer kullanarak açıklayınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Pozitif tek sayı 8 olduğundan en sıcak il Antalya'dır. Negatifler içinde mutlak değeri en büyük olan −14 en küçüktür; en soğuk il Kars'tır.</div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m">−14 &lt; −12 &lt; −11 &lt; −9 &lt; 8</span></div></div>
+      <div class="adim"><span class="n">3</span><div>Mutlak değerler: 11, 14, 9, 12, 8. En büyüğü <span class="m">|−14| = 14</span>. 0 °C'ye en uzak il Kars'tır. (Antalya 8 °C ile sıfıra en <b>yakın</b> olandır.)</div></div>
+      <span class="cevap">a) En soğuk Kars, en sıcak Antalya · b) −14, −12, −11, −9, 8 · c) Kars</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 5</span><span class="tur">Yazılı tarzı · Gerekçe isteyen</span></div>
+      <p>Ece, "<span class="m">|<span class="v">x</span>| = 5</span> ise <span class="v">x</span> yalnızca 5 olabilir." diyor. Berk ise "<span class="m">|<span class="v">x</span>|</span> negatif bir sayı da olabilir." diyor.</p>
+      <div class="alt-soru"><b class="h">a)</b> Ece'nin ifadesi doğru mudur? Sayı doğrusu üzerinde açıklayınız. &nbsp; <b class="h">b)</b> Berk'in ifadesini değerlendiriniz.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Sıfıra 5 birim uzaklıkta <b>iki</b> nokta vardır: sağda 5, solda −5. <span class="m">|5| = |−5| = 5</span>. Ece eksik söylemiştir.</div></div>
+      <div class="adim"><span class="n">2</span><div>Mutlak değer bir <b>uzaklıktır</b>; uzaklık negatif olamaz. En küçük değeri <span class="m">|0| = 0</span>'dır. Berk yanılıyor.</div></div>
+      <span class="cevap">a) Yanlış; x = 5 ya da x = −5 · b) Yanlış; mutlak değer hiçbir zaman negatif değildir</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== KONU 2 ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">2</div><div class="ad"><h2>Tam Sayılarla İşlemler ve Üslü İfadeler</h2><div class="kod">MAT.7.1.1 · Toplama, çıkarma, çarpma, bölme, tekrarlı çarpım ve işlem önceliği</div></div></div>
+
+  <h3>Toplama: sayma pulları ile sezgi</h3>
+  <p>Her yeşil pul <b>+1</b>, her kırmızı pul <b>−1</b> olsun. Bir yeşil ile bir kırmızı pul bir araya gelince birbirini götürür: <span class="m">(+1) + (−1) = 0</span>. Bunlara <b>sıfır çifti</b> denir. <span class="m">(+5) + (−8)</span> işlemini modelleyelim:</p>
+  <div class="ikili">
+    <div><div class="sekil"><svg viewBox="0 0 260 86" width="260" font-family="Inter" font-size="14" font-weight="700"><circle cx="24" cy="22" r="11" fill="#e8f6ee" stroke="#178a4e" stroke-width="1.5"/><text x="24" y="27" text-anchor="middle" fill="#178a4e">+</text><circle cx="54" cy="22" r="11" fill="#e8f6ee" stroke="#178a4e" stroke-width="1.5"/><text x="54" y="27" text-anchor="middle" fill="#178a4e">+</text><circle cx="84" cy="22" r="11" fill="#e8f6ee" stroke="#178a4e" stroke-width="1.5"/><text x="84" y="27" text-anchor="middle" fill="#178a4e">+</text><circle cx="114" cy="22" r="11" fill="#e8f6ee" stroke="#178a4e" stroke-width="1.5"/><text x="114" y="27" text-anchor="middle" fill="#178a4e">+</text><circle cx="144" cy="22" r="11" fill="#e8f6ee" stroke="#178a4e" stroke-width="1.5"/><text x="144" y="27" text-anchor="middle" fill="#178a4e">+</text><circle cx="24" cy="62" r="11" fill="#fdeceb" stroke="#b93a32" stroke-width="1.5"/><text x="24" y="67" text-anchor="middle" fill="#b93a32">−</text><circle cx="54" cy="62" r="11" fill="#fdeceb" stroke="#b93a32" stroke-width="1.5"/><text x="54" y="67" text-anchor="middle" fill="#b93a32">−</text><circle cx="84" cy="62" r="11" fill="#fdeceb" stroke="#b93a32" stroke-width="1.5"/><text x="84" y="67" text-anchor="middle" fill="#b93a32">−</text><circle cx="114" cy="62" r="11" fill="#fdeceb" stroke="#b93a32" stroke-width="1.5"/><text x="114" y="67" text-anchor="middle" fill="#b93a32">−</text><circle cx="144" cy="62" r="11" fill="#fdeceb" stroke="#b93a32" stroke-width="1.5"/><text x="144" y="67" text-anchor="middle" fill="#b93a32">−</text><circle cx="174" cy="62" r="11" fill="#fdeceb" stroke="#b93a32" stroke-width="1.5"/><text x="174" y="67" text-anchor="middle" fill="#b93a32">−</text><circle cx="204" cy="62" r="11" fill="#fdeceb" stroke="#b93a32" stroke-width="1.5"/><text x="204" y="67" text-anchor="middle" fill="#b93a32">−</text><circle cx="234" cy="62" r="11" fill="#fdeceb" stroke="#b93a32" stroke-width="1.5"/><text x="234" y="67" text-anchor="middle" fill="#b93a32">−</text><rect x="10" y="7" width="28" height="70" rx="8" fill="none" stroke="#2563a8" stroke-dasharray="3 2" stroke-width="1.2"/><rect x="40" y="7" width="28" height="70" rx="8" fill="none" stroke="#2563a8" stroke-dasharray="3 2" stroke-width="1.2"/><rect x="70" y="7" width="28" height="70" rx="8" fill="none" stroke="#2563a8" stroke-dasharray="3 2" stroke-width="1.2"/><rect x="100" y="7" width="28" height="70" rx="8" fill="none" stroke="#2563a8" stroke-dasharray="3 2" stroke-width="1.2"/><rect x="130" y="7" width="28" height="70" rx="8" fill="none" stroke="#2563a8" stroke-dasharray="3 2" stroke-width="1.2"/></svg></div></div>
+    <div><p style="margin-top:3mm">5 sıfır çifti (mavi çerçeveler) birbirini götürür. Geriye <b>3 kırmızı pul</b> kalır:</p><div class="blok">(+5) + (−8) = −3</div></div>
+  </div>
+  <p>Aynı işlemi sayı doğrusunda da yapabilirsin: pozitif sayı eklerken <b>sağa</b>, negatif sayı eklerken <b>sola</b> gidilir. <span class="m">(−2) + (+5)</span>: −2'den başla, 5 birim sağa git, 3'e ulaş.</p>
+  <div class="sekil"><svg viewBox="0 0 430 76" width="430" font-family="Inter" font-size="12"><line x1="6" y1="52" x2="424" y2="52" stroke="#1d2a24" stroke-width="1.4"/><path d="M424,52 l-7,-4 v8z M6,52 l7,-4 v8z" fill="#1d2a24"/><line x1="24.0" y1="46" x2="24.0" y2="58" stroke="#1d2a24" stroke-width="1.3"/><text x="24.0" y="72" text-anchor="middle" fill="#1d2a24">−4</text><line x1="66.4" y1="46" x2="66.4" y2="58" stroke="#1d2a24" stroke-width="1.3"/><text x="66.4" y="72" text-anchor="middle" fill="#1d2a24">−3</text><line x1="108.9" y1="46" x2="108.9" y2="58" stroke="#1d2a24" stroke-width="1.3"/><text x="108.9" y="72" text-anchor="middle" fill="#1d2a24">−2</text><line x1="151.3" y1="46" x2="151.3" y2="58" stroke="#1d2a24" stroke-width="1.3"/><text x="151.3" y="72" text-anchor="middle" fill="#1d2a24">−1</text><line x1="193.8" y1="46" x2="193.8" y2="58" stroke="#1d2a24" stroke-width="1.3"/><text x="193.8" y="72" text-anchor="middle" fill="#1d2a24">0</text><line x1="236.2" y1="46" x2="236.2" y2="58" stroke="#1d2a24" stroke-width="1.3"/><text x="236.2" y="72" text-anchor="middle" fill="#1d2a24">1</text><line x1="278.7" y1="46" x2="278.7" y2="58" stroke="#1d2a24" stroke-width="1.3"/><text x="278.7" y="72" text-anchor="middle" fill="#1d2a24">2</text><line x1="321.1" y1="46" x2="321.1" y2="58" stroke="#1d2a24" stroke-width="1.3"/><text x="321.1" y="72" text-anchor="middle" fill="#1d2a24">3</text><line x1="363.6" y1="46" x2="363.6" y2="58" stroke="#1d2a24" stroke-width="1.3"/><text x="363.6" y="72" text-anchor="middle" fill="#1d2a24">4</text><line x1="406.0" y1="46" x2="406.0" y2="58" stroke="#1d2a24" stroke-width="1.3"/><text x="406.0" y="72" text-anchor="middle" fill="#1d2a24">5</text><path d="M108.9,48 Q215.0,20 321.1,48" fill="none" stroke="#178a4e" stroke-width="1.6"/><path d="M321.1,48 l-7,-6 l1,7z" fill="#178a4e"/><text x="215.0" y="30" text-anchor="middle" fill="#178a4e" font-weight="700">+5</text><circle cx="108.9" cy="52" r="4.2" fill="#178a4e"/><circle cx="321.1" cy="52" r="4.2" fill="#b93a32"/></svg></div>
+
+  <div class="kutu formul"><span class="et">Toplama kuralı</span>
+    <ul>
+      <li><b>İşaretler aynı ise:</b> mutlak değerleri topla, ortak işareti koy. <span class="m">(−7) + (−6) = −13</span></li>
+      <li><b>İşaretler farklı ise:</b> büyük mutlak değerden küçüğü çıkar, mutlak değeri büyük olanın işaretini koy. <span class="m">(−12) + 5 = −7</span>, <span class="m">(+9) + (−4) = 5</span></li>
+      <li>Bir sayı ile tersinin toplamı 0'dır: <span class="m">(−15) + 15 = 0</span>.</li>
+    </ul>
+  </div>
+
+  <h3>Çıkarma: tersini ekle</h3>
+  <p>Çıkarma işlemini toplamaya çevirmek her şeyi kolaylaştırır: <b>Birinci sayı aynen kalır, çıkarma toplama olur, ikinci sayının işareti değişir.</b></p>
+  <div class="blok"><span class="v">a</span> − <span class="v">b</span> = <span class="v">a</span> + (−<span class="v">b</span>)</div>
+  <table class="tam">
+    <tr><th>İşlem</th><th>Toplamaya çevir</th><th>Sonuç</th></tr>
+    <tr><td>(−6) − (+9)</td><td>(−6) + (−9)</td><td>−15</td></tr>
+    <tr><td>7 − (−4)</td><td>7 + (+4)</td><td>11</td></tr>
+    <tr><td>(−3) − (−10)</td><td>(−3) + (+10)</td><td>7</td></tr>
+  </table>
+  <div class="kutu ipucu"><span class="et">Günlük hayattan</span><p>Gündüz 7 °C, gece −4 °C ölçülürse sıcaklık farkı <span class="m">7 − (−4) = 11</span> °C'dir. Sayı doğrusunda −4 ile 7 arasında gerçekten 11 birim vardır. "İki değer arasındaki fark = büyük − küçük" diye düşün.</p></div>
+
+  <h3>Çarpma ve bölme: işaret kuralı</h3>
+  <div class="ikili">
+    <table class="tam">
+      <tr><th>Çarpma / Bölme</th><th>Sonucun işareti</th></tr>
+      <tr><td>(+) · (+) &nbsp; (+) : (+)</td><td><b class="ok">+</b></td></tr>
+      <tr><td>(−) · (−) &nbsp; (−) : (−)</td><td><b class="ok">+</b></td></tr>
+      <tr><td>(+) · (−) &nbsp; (+) : (−)</td><td><b class="kirmizi">−</b></td></tr>
+      <tr><td>(−) · (+) &nbsp; (−) : (+)</td><td><b class="kirmizi">−</b></td></tr>
+    </table>
+    <div class="kutu formul" style="margin-top:2.5mm"><span class="et">Kısaca</span><p><b>Aynı işaretler → artı, farklı işaretler → eksi.</b></p><p>Önce mutlak değerleri çarp/böl, sonra işareti koy. Birden çok çarpanda <b>negatif çarpan sayısı çift ise +, tek ise −</b> olur.</p></div>
+  </div>
+  <p>Neden <span class="m">(−3) · 4 = −12</span>? Çünkü <span class="m">4 · (−3) = (−3) + (−3) + (−3) + (−3) = −12</span>: her gün 3 °C düşen sıcaklık 4 günde 12 °C düşer. 0'a bölme <b>tanımsızdır</b>; ama <span class="m">0 : (−5) = 0</span>.</p>
+
+  <h3>Tekrarlı çarpım (üslü ifade)</h3>
+  <p>Aynı tam sayıyı kendisiyle tekrar tekrar çarpmayı kısaca üslü ifade ile yazarız:</p>
+  <div class="blok">(−2) · (−2) · (−2) · (−2) · (−2) = (−2)<sup>5</sup> = −32</div>
+  <p>Burada <b>taban</b> −2, <b>üs</b> 5'tir. Üs, tabanın kaç kez çarpıldığını söyler.</p>
+  <div class="ikili">
+    <div class="kutu formul"><span class="et">Negatif tabanın işareti</span>
+      <ul><li>Üs <b>çift</b> ise sonuç <b>pozitif</b>: <span class="m">(−3)<sup>4</sup> = 81</span></li>
+      <li>Üs <b>tek</b> ise sonuç <b>negatif</b>: <span class="m">(−3)<sup>3</sup> = −27</span></li>
+      <li><span class="m">(−1)<sup>çift</sup> = 1</span>, <span class="m">(−1)<sup>tek</sup> = −1</span></li></ul>
+    </div>
+    <div class="kutu hata"><span class="et">Sık yapılan hata: parantez</span>
+      <p><span class="m">(−3)<sup>4</sup> = (−3)·(−3)·(−3)·(−3) = 81</span></p>
+      <p><span class="m">−3<sup>4</sup> = −(3·3·3·3) = −81</span></p>
+      <p>Parantez yoksa üs <b>yalnızca 3'e</b> aittir; eksi dışarıda kalır.</p>
+    </div>
+  </div>
+
+  <h3>İşlem önceliği</h3>
+  <div class="kutu formul"><span class="et">Sıra</span>
+    <p><b>1.</b> Parantez içi &nbsp; → &nbsp; <b>2.</b> Üslü ifadeler &nbsp; → &nbsp; <b>3.</b> Çarpma ve bölme (soldan sağa) &nbsp; → &nbsp; <b>4.</b> Toplama ve çıkarma (soldan sağa)</p>
+  </div>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Temel işlemler</span></div>
+      <p>Aşağıdaki işlemleri yapınız.</p>
+      <div class="alt-soru"><b class="h">a)</b> <span class="m">(−8) + 5</span> &nbsp;&nbsp; <b class="h">b)</b> <span class="m">(−6) − 9</span> &nbsp;&nbsp; <b class="h">c)</b> <span class="m">12 − (−7)</span> &nbsp;&nbsp; <b class="h">d)</b> <span class="m">(−4) · 6</span> &nbsp;&nbsp; <b class="h">e)</b> <span class="m">(−63) : (−9)</span> &nbsp;&nbsp; <b class="h">f)</b> <span class="m">(−2) · 3 · (−5)</span></div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Farklı işaret: 8 − 5 = 3, büyüğün işareti (−) → −3. &nbsp; b) <span class="m">(−6) + (−9) = −15</span>. &nbsp; c) <span class="m">12 + 7 = 19</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>d) Farklı işaret → −24. &nbsp; e) Aynı işaret → +7. &nbsp; f) İki negatif çarpan (çift) → + ; <span class="m">2·3·5 = 30</span>.</div></div>
+      <span class="cevap">a) −3 · b) −15 · c) 19 · d) −24 · e) 7 · f) 30</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Üslü ifadeler</span></div>
+      <p>Aşağıdaki ifadelerin değerlerini bulunuz.</p>
+      <div class="alt-soru"><b class="h">a)</b> <span class="m">(−3)<sup>4</sup></span> &nbsp;&nbsp; <b class="h">b)</b> <span class="m">−3<sup>4</sup></span> &nbsp;&nbsp; <b class="h">c)</b> <span class="m">(−2)<sup>5</sup></span> &nbsp;&nbsp; <b class="h">d)</b> <span class="m">(−1)<sup>15</sup> + (−1)<sup>20</sup></span></div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Çift üs → <span class="m">3<sup>4</sup> = 81</span>. &nbsp; b) Parantez yok → <span class="m">−81</span>. &nbsp; c) Tek üs → sonuç negatif: <span class="m">2<sup>5</sup> = 32</span> olduğundan <span class="m">(−2)<sup>5</sup> = −32</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>d) <span class="m">(−1)<sup>15</sup> = −1</span> (tek üs), <span class="m">(−1)<sup>20</sup> = 1</span> (çift üs); toplam <span class="m">−1 + 1 = 0</span>.</div></div>
+      <span class="cevap">a) 81 · b) −81 · c) −32 · d) 0</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">İşlem önceliği</span></div>
+      <div class="alt-soru"><b class="h">a)</b> <span class="m">(−20) : (−4) + 3 · (−2)<sup>3</sup></span> &nbsp;&nbsp;&nbsp; <b class="h">b)</b> <span class="m">(−2)<sup>2</sup> − 3 · (−5) + 12 : (−6)</span></div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Önce üs: <span class="m">(−2)<sup>3</sup> = −8</span>. Sonra çarpma/bölme: <span class="m">(−20):(−4) = 5</span>, <span class="m">3·(−8) = −24</span>. Son: <span class="m">5 + (−24) = −19</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) Üs: <span class="m">(−2)<sup>2</sup> = 4</span>. Çarpma/bölme: <span class="m">−3·(−5) = +15</span>, <span class="m">12:(−6) = −2</span>. Son: <span class="m">4 + 15 − 2 = 17</span>.</div></div>
+      <span class="cevap">a) −19 · b) 17</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Deniz seviyesi</span></div>
+      <div class="ikili">
+        <div>
+          <p>Deniz seviyesinin 120 m altındaki bir denizaltı önce 45 m yükseliyor, ardından 30 m alçalıyor. Bu sırada bir martı deniz seviyesinin 18 m üstünde uçmaktadır.</p>
+          <div class="alt-soru"><b class="h">a)</b> Denizaltının ilk konumunu tam sayı ile yazınız.</div>
+          <div class="alt-soru"><b class="h">b)</b> Denizaltının son konumunu işlemlerinizi göstererek bulunuz.</div>
+          <div class="alt-soru"><b class="h">c)</b> Son durumda martı ile denizaltı arasındaki dikey uzaklık kaç metredir?</div>
+        </div>
+        <div class="sekil"><svg viewBox="0 0 230 215" width="230" font-family="Inter" font-size="11">
+          <rect x="0" y="56" width="230" height="159" fill="#eaf2fb"/>
+          <line x1="0" y1="56" x2="230" y2="56" stroke="#2563a8" stroke-width="1.5" stroke-dasharray="5 3"/>
+          <text x="226" y="51" text-anchor="end" fill="#2563a8">deniz seviyesi</text>
+          <line x1="70" y1="10" x2="70" y2="208" stroke="#1d2a24" stroke-width="1.4"/>
+          <path d="M70,6 l-4,8 h8z" fill="#1d2a24"/>
+          <line x1="64" y1="34.4" x2="76" y2="34.4" stroke="#1d2a24"/><text x="58" y="38" text-anchor="end">+18</text>
+          <line x1="64" y1="56" x2="76" y2="56" stroke="#1d2a24"/><text x="58" y="60" text-anchor="end">0</text>
+          <line x1="64" y1="146" x2="76" y2="146" stroke="#1d2a24"/><text x="58" y="150" text-anchor="end">−75</text>
+          <line x1="64" y1="182" x2="76" y2="182" stroke="#1d2a24"/><text x="58" y="186" text-anchor="end">−105</text>
+          <line x1="64" y1="200" x2="76" y2="200" stroke="#1d2a24"/><text x="58" y="204" text-anchor="end">−120</text>
+          <path d="M100,34 q6,-7 12,0 q6,-7 12,0" fill="none" stroke="#1d2a24" stroke-width="1.6"/><text x="132" y="38">martı</text>
+          <ellipse cx="112" cy="200" rx="16" ry="6" fill="#178a4e"/><text x="134" y="204">başlangıç</text>
+          <path d="M112,193 V152" stroke="#178a4e" stroke-width="1.5"/><path d="M112,148 l-4,7 h8z" fill="#178a4e"/><text x="118" y="176" fill="#178a4e">+45</text>
+          <path d="M150,146 V176" stroke="#b93a32" stroke-width="1.5"/><path d="M150,181 l-4,-7 h8z" fill="#b93a32"/><text x="156" y="166" fill="#b93a32">−30</text>
+          <ellipse cx="112" cy="182" rx="12" ry="4.5" fill="none" stroke="#b93a32" stroke-width="1.5"/><text x="190" y="186" fill="#b93a32">son</text>
+        </svg></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Deniz seviyesinin altı negatiftir: ilk konum <b>−120</b>.</div></div>
+      <div class="adim"><span class="n">2</span><div>Yükselmek +, alçalmak −: <span class="m">(−120) + 45 + (−30) = −75 + (−30) = −105</span>. Son konum deniz seviyesinin 105 m altıdır.</div></div>
+      <div class="adim"><span class="n">3</span><div>Dikey uzaklık = üstteki − alttaki: <span class="m">18 − (−105) = 18 + 105 = 123</span> m. (Kontrol: martı 18 m yukarıda, denizaltı 105 m aşağıda; <span class="m">18 + 105 = 123</span>.)</div></div>
+      <span class="cevap">a) −120 · b) −105 · c) 123 m</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 5</span><span class="tur">Yazılı tarzı · Borç–alacak</span></div>
+      <p>Elif'in banka hesabında 350 TL vardır. Hesabından 4 ay boyunca her ay 120 TL'lik bir abonelik ücreti otomatik olarak ödeniyor. Daha sonra Elif hesabına 3 kez 75'er TL yatırıyor.</p>
+      <div class="alt-soru"><b class="h">a)</b> 4 ay sonunda hesabın durumunu bulunuz. Sonucun ne anlama geldiğini açıklayınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Hesabın son durumunu tek bir işlem ifadesi yazarak bulunuz.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Ödemeler (gider) negatiftir: <span class="m">4 · (−120) = −480</span>. Hesap: <span class="m">350 + (−480) = −130</span>. Hesap <b>130 TL eksiye</b> düşmüştür; yani Elif bankaya 130 TL borçludur.</div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m">350 + 4·(−120) + 3·75</span> → önce çarpmalar: <span class="m">350 − 480 + 225 = 95</span>.</div></div>
+      <span class="cevap">a) −130 TL (130 TL borç) · b) 95 TL</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== KONU 3 ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">3</div><div class="ad"><h2>Rasyonel Sayılar ve Sayı Doğrusu</h2><div class="kod">MAT.7.1.1 · Rasyonel sayıyı tanıma, doğal–tam–rasyonel sayı ilişkisi, sayı doğrusunda gösterim</div></div></div>
+
+  <h3>Tam sayılar yetmediğinde</h3>
+  <p>Termometre −1,5 °C gösterebilir; bir kek tarifi <span class="fr"><span>3</span><span>4</span></span> su bardağı süt isteyebilir; bir dalgıç deniz seviyesinin 2,5 m altında olabilir. Bu sayılar iki tam sayının <b>arasında</b> kalır. Tam sayıları ve bu "aradaki" sayıları birlikte anlatan kümeye <b>rasyonel sayılar</b> denir.</p>
+  <div class="kutu tanim"><span class="et">Tanım</span>
+    <p><span class="v">a</span> ve <span class="v">b</span> tam sayı ve <span class="m"><span class="v">b</span> ≠ 0</span> olmak üzere <span class="fr"><span><span class="v">a</span></span><span><span class="v">b</span></span></span> biçiminde yazılabilen sayılara <b>rasyonel sayı</b> denir. Rasyonel sayılar kümesi <b>ℚ</b> ile gösterilir.</p>
+    <p>Örnekler: <span class="fr"><span>3</span><span>5</span></span>, &nbsp; −<span class="fr"><span>7</span><span>4</span></span>, &nbsp; 2,5 = <span class="fr"><span>5</span><span>2</span></span>, &nbsp; −6 = −<span class="fr"><span>6</span><span>1</span></span>, &nbsp; 0 = <span class="fr"><span>0</span><span>9</span></span></p>
+  </div>
+  <div class="ikili">
+    <div>
+      <div class="kutu formul"><span class="et">Kümeler iç içedir</span>
+        <ul><li><b>Doğal sayılar</b> ℕ = {0, 1, 2, 3, …}</li>
+        <li><b>Tam sayılar</b> ℤ: doğal sayılar + negatif tam sayılar</li>
+        <li><b>Rasyonel sayılar</b> ℚ: tüm tam sayılar + kesirli sayılar</li></ul>
+        <p>Her doğal sayı bir tam sayıdır, her tam sayı bir rasyonel sayıdır: <span class="m">ℕ ⊂ ℤ ⊂ ℚ</span>. Tersi doğru değildir: −<span class="fr"><span>2</span><span>3</span></span> rasyoneldir ama tam sayı değildir.</p>
+      </div>
+    </div>
+    <div class="sekil"><svg viewBox="0 0 280 170" width="280" font-family="Inter" font-size="12">
+      <ellipse cx="140" cy="85" rx="136" ry="80" fill="#f1edfa" stroke="#6b4bb3" stroke-width="1.5"/>
+      <ellipse cx="120" cy="96" rx="92" ry="58" fill="#eaf2fb" stroke="#2563a8" stroke-width="1.5"/>
+      <ellipse cx="102" cy="106" rx="48" ry="34" fill="#e8f6ee" stroke="#178a4e" stroke-width="1.5"/>
+      <text x="236" y="44" fill="#6b4bb3" font-weight="700" font-size="15">ℚ</text>
+      <text x="192" y="76" fill="#2563a8" font-weight="700" font-size="15">ℤ</text>
+      <text x="128" y="90" fill="#178a4e" font-weight="700" font-size="15">ℕ</text>
+      <text x="80" y="108">0 · 1 · 7</text><text x="90" y="126">25</text>
+      <text x="168" y="118">−3</text><text x="168" y="140">−10</text><text x="58" y="84">−1</text>
+      <text x="226" y="100">−2/3</text><text x="228" y="126">2,5</text><text x="96" y="34">0,75</text><text x="34" y="138">7/4</text>
+    </svg></div>
+  </div>
+
+  <h3>Negatif rasyonel sayının yazılışı ve denklik</h3>
+  <p>Eksi işareti payda, paydada ya da kesrin önünde olabilir; üçü de aynı sayıdır:</p>
+  <div class="blok">−<span class="fr"><span>3</span><span>4</span></span> = <span class="fr"><span>−3</span><span>4</span></span> = <span class="fr"><span>3</span><span>−4</span></span></div>
+  <p>Bir rasyonel sayının payı ve paydası aynı sayıyla (0 hariç) çarpılır ya da bölünürse değeri değişmez. Böyle sayılara <b>denk rasyonel sayılar</b> denir: <span class="m">−<span class="fr"><span>3</span><span>4</span></span> = −<span class="fr"><span>9</span><span>12</span></span> = <span class="fr"><span>15</span><span>−20</span></span></span>.</p>
+  <div class="kutu hata"><span class="et">Sık yapılan hata: negatif tam sayılı kesir</span>
+    <p><span class="m">−2<span class="fr"><span>1</span><span>3</span></span></span> sayısı "<b>eksi</b> (2 tam 1 bölü 3)" demektir: <span class="m">−2<span class="fr"><span>1</span><span>3</span></span> = −<span class="fr"><span>7</span><span>3</span></span></span>. Bunu <span class="m">−2 + <span class="fr"><span>1</span><span>3</span></span></span> diye okumak yanlıştır; çünkü <span class="m">−2 + <span class="fr"><span>1</span><span>3</span></span> = −<span class="fr"><span>5</span><span>3</span></span></span> olur, bu başka bir sayıdır.</p>
+  </div>
+
+  <h3>Rasyonel sayıları sayı doğrusunda gösterme</h3>
+  <div class="kutu formul"><span class="et">Adımlar</span>
+    <p><b>1.</b> Sayının hangi iki tam sayı arasında olduğunu bul (bileşik kesri tam sayılı kesre çevir). &nbsp; <b>2.</b> O birimi <b>payda kadar</b> eş parçaya böl. &nbsp; <b>3.</b> Negatifse 0'dan <b>sola</b>, pozitifse <b>sağa</b> doğru pay kadar parça say.</p>
+  </div>
+  <p>Örneğin <span class="m">−<span class="fr"><span>7</span><span>4</span></span> = −1<span class="fr"><span>3</span><span>4</span></span></span>: −1 ile −2 arasındadır. Her birimi 4 eş parçaya böleriz, 0'dan sola 7 parça sayarız. <span class="m"><span class="fr"><span>5</span><span>4</span></span> = 1<span class="fr"><span>1</span><span>4</span></span></span> ise 1 ile 2 arasında, 0'dan sağa 5. parçadadır.</p>
+  <div class="sekil"><svg viewBox="0 0 440 62" width="440" font-family="Inter" font-size="12"><line x1="6" y1="30" x2="434" y2="30" stroke="#1d2a24" stroke-width="1.4"/><path d="M434,30 l-7,-4 v8z M6,30 l7,-4 v8z" fill="#1d2a24"/><line x1="24.0" y1="24" x2="24.0" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="48.5" y1="26.5" x2="48.5" y2="33.5" stroke="#1d2a24" stroke-width="1"/><line x1="73.0" y1="26.5" x2="73.0" y2="33.5" stroke="#1d2a24" stroke-width="1"/><line x1="97.5" y1="26.5" x2="97.5" y2="33.5" stroke="#1d2a24" stroke-width="1"/><text x="24.0" y="50" text-anchor="middle" fill="#1d2a24">−2</text><line x1="122.0" y1="24" x2="122.0" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="146.5" y1="26.5" x2="146.5" y2="33.5" stroke="#1d2a24" stroke-width="1"/><line x1="171.0" y1="26.5" x2="171.0" y2="33.5" stroke="#1d2a24" stroke-width="1"/><line x1="195.5" y1="26.5" x2="195.5" y2="33.5" stroke="#1d2a24" stroke-width="1"/><text x="122.0" y="50" text-anchor="middle" fill="#1d2a24">−1</text><line x1="220.0" y1="24" x2="220.0" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="244.5" y1="26.5" x2="244.5" y2="33.5" stroke="#1d2a24" stroke-width="1"/><line x1="269.0" y1="26.5" x2="269.0" y2="33.5" stroke="#1d2a24" stroke-width="1"/><line x1="293.5" y1="26.5" x2="293.5" y2="33.5" stroke="#1d2a24" stroke-width="1"/><text x="220.0" y="50" text-anchor="middle" fill="#1d2a24">0</text><line x1="318.0" y1="24" x2="318.0" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="342.5" y1="26.5" x2="342.5" y2="33.5" stroke="#1d2a24" stroke-width="1"/><line x1="367.0" y1="26.5" x2="367.0" y2="33.5" stroke="#1d2a24" stroke-width="1"/><line x1="391.5" y1="26.5" x2="391.5" y2="33.5" stroke="#1d2a24" stroke-width="1"/><text x="318.0" y="50" text-anchor="middle" fill="#1d2a24">1</text><line x1="416.0" y1="24" x2="416.0" y2="36" stroke="#1d2a24" stroke-width="1.3"/><text x="416.0" y="50" text-anchor="middle" fill="#1d2a24">2</text><circle cx="48.5" cy="30" r="4.2" fill="#b93a32"/><text x="48.5" y="19" text-anchor="middle" fill="#b93a32" font-weight="700">−7/4</text><circle cx="171.0" cy="30" r="4.2" fill="#2563a8"/><text x="171.0" y="19" text-anchor="middle" fill="#2563a8" font-weight="700">−1/2</text><circle cx="293.5" cy="30" r="4.2" fill="#178a4e"/><text x="293.5" y="19" text-anchor="middle" fill="#178a4e" font-weight="700">3/4</text><circle cx="342.5" cy="30" r="4.2" fill="#178a4e"/><text x="342.5" y="19" text-anchor="middle" fill="#178a4e" font-weight="700">5/4</text></svg></div>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Sayı kümelerini yorumlama</span></div>
+      <p>Aşağıdaki sayıların hangi kümelere ait olduğunu tabloda "✓" ile işaretleyiniz.</p>
+    </div>
+    <div class="cozum">
+      <table class="tam">
+        <tr><th>Sayı</th><td>6</td><td>−4</td><td>0</td><td>−<span class="fr"><span>2</span><span>3</span></span></td><td>2,5</td><td><span class="fr"><span>12</span><span>4</span></span></td><td><span class="fr"><span>−9</span><span>3</span></span></td></tr>
+        <tr><th>Doğal sayı</th><td>✓</td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td></tr>
+        <tr><th>Tam sayı</th><td>✓</td><td>✓</td><td>✓</td><td></td><td></td><td>✓</td><td>✓</td></tr>
+        <tr><th>Rasyonel sayı</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      </table>
+      <div class="adim"><span class="n">1</span><div>Tuzak: <span class="m"><span class="fr"><span>12</span><span>4</span></span> = 3</span> bir doğal sayıdır; <span class="m"><span class="fr"><span>−9</span><span>3</span></span> = −3</span> bir tam sayıdır. Kesir gibi görünen sayıyı önce <b>sadeleştir</b>. Listedeki her sayı rasyoneldir.</div></div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Sayı doğrusu</span></div>
+      <p>Aşağıdaki sayı doğrusunda tam sayılar arası eş parçalara ayrılmıştır. A, B ve C noktalarının gösterdiği rasyonel sayıları yazınız.</p>
+      <div class="sekil"><svg viewBox="0 0 420 62" width="420" font-family="Inter" font-size="12"><line x1="6" y1="32" x2="414" y2="32" stroke="#1d2a24" stroke-width="1.4"/><path d="M414,32 l-7,-4 v8z M6,32 l7,-4 v8z" fill="#1d2a24"/><line x1="24.0" y1="26" x2="24.0" y2="38" stroke="#1d2a24" stroke-width="1.3"/><line x1="55.0" y1="28.5" x2="55.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="86.0" y1="28.5" x2="86.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><text x="24.0" y="52" text-anchor="middle" fill="#1d2a24">−2</text><line x1="117.0" y1="26" x2="117.0" y2="38" stroke="#1d2a24" stroke-width="1.3"/><line x1="148.0" y1="28.5" x2="148.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="179.0" y1="28.5" x2="179.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><text x="117.0" y="52" text-anchor="middle" fill="#1d2a24">−1</text><line x1="210.0" y1="26" x2="210.0" y2="38" stroke="#1d2a24" stroke-width="1.3"/><line x1="241.0" y1="28.5" x2="241.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="272.0" y1="28.5" x2="272.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><text x="210.0" y="52" text-anchor="middle" fill="#1d2a24">0</text><line x1="303.0" y1="26" x2="303.0" y2="38" stroke="#1d2a24" stroke-width="1.3"/><line x1="334.0" y1="28.5" x2="334.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="365.0" y1="28.5" x2="365.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><text x="303.0" y="52" text-anchor="middle" fill="#1d2a24">1</text><line x1="396.0" y1="26" x2="396.0" y2="38" stroke="#1d2a24" stroke-width="1.3"/><text x="396.0" y="52" text-anchor="middle" fill="#1d2a24">2</text><circle cx="55.0" cy="32" r="4.2" fill="#b93a32"/><text x="55.0" y="21" text-anchor="middle" fill="#b93a32" font-weight="700">A</text><circle cx="179.0" cy="32" r="4.2" fill="#2563a8"/><text x="179.0" y="21" text-anchor="middle" fill="#2563a8" font-weight="700">B</text><circle cx="272.0" cy="32" r="4.2" fill="#178a4e"/><text x="272.0" y="21" text-anchor="middle" fill="#178a4e" font-weight="700">C</text></svg></div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Her birim <b>3</b> eş parçaya bölünmüş; bir parça <span class="fr"><span>1</span><span>3</span></span>'tür.</div></div>
+      <div class="adim"><span class="n">2</span><div>A: 0'dan sola 5 parça → <span class="m">−<span class="fr"><span>5</span><span>3</span></span> = −1<span class="fr"><span>2</span><span>3</span></span></span>. B: sola 1 parça → <span class="m">−<span class="fr"><span>1</span><span>3</span></span></span>. C: sağa 2 parça → <span class="m"><span class="fr"><span>2</span><span>3</span></span></span>.</div></div>
+      <span class="cevap">A = −5/3 · B = −1/3 · C = 2/3</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Matematiksel durum</span></div>
+      <div class="alt-soru"><b class="h">a)</b> <span class="m">−<span class="fr"><span>11</span><span>4</span></span></span> ile <span class="m"><span class="fr"><span>7</span><span>3</span></span></span> arasındaki tam sayıları yazınız. &nbsp;&nbsp; <b class="h">b)</b> <span class="m"><span class="fr"><span>−2</span><span>5</span></span> = <span class="fr"><span>6</span><span><span class="v">x</span></span></span></span> eşitliğinde <span class="v">x</span> kaçtır?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) <span class="m">−<span class="fr"><span>11</span><span>4</span></span> = −2<span class="fr"><span>3</span><span>4</span></span></span> (−3 ile −2 arasında), <span class="m"><span class="fr"><span>7</span><span>3</span></span> = 2<span class="fr"><span>1</span><span>3</span></span></span> (2 ile 3 arasında). Aradaki tam sayılar: −2, −1, 0, 1, 2.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) Pay −2'den 6'ya gitmek için −3 ile çarpılmış. Payda da −3 ile çarpılır: <span class="m"><span class="v">x</span> = 5 · (−3) = −15</span>.</div></div>
+      <span class="cevap">a) −2, −1, 0, 1, 2 (5 tane) · b) x = −15</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Sıcaklık</span></div>
+      <p>Bir kutup araştırma istasyonunda bir gün içinde ölçülen sıcaklıklar, her birimi 4 eş parçaya bölünmüş bir sıcaklık şeridinde K (sabah), L (öğle) ve M (akşam) noktalarıyla gösterilmiştir.</p>
+      <div class="sekil"><svg viewBox="0 0 420 62" width="420" font-family="Inter" font-size="12"><line x1="6" y1="32" x2="414" y2="32" stroke="#1d2a24" stroke-width="1.4"/><path d="M414,32 l-7,-4 v8z M6,32 l7,-4 v8z" fill="#1d2a24"/><line x1="24.0" y1="26" x2="24.0" y2="38" stroke="#1d2a24" stroke-width="1.3"/><line x1="47.2" y1="28.5" x2="47.2" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="70.5" y1="28.5" x2="70.5" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="93.8" y1="28.5" x2="93.8" y2="35.5" stroke="#1d2a24" stroke-width="1"/><text x="24.0" y="52" text-anchor="middle" fill="#1d2a24">−3</text><line x1="117.0" y1="26" x2="117.0" y2="38" stroke="#1d2a24" stroke-width="1.3"/><line x1="140.2" y1="28.5" x2="140.2" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="163.5" y1="28.5" x2="163.5" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="186.8" y1="28.5" x2="186.8" y2="35.5" stroke="#1d2a24" stroke-width="1"/><text x="117.0" y="52" text-anchor="middle" fill="#1d2a24">−2</text><line x1="210.0" y1="26" x2="210.0" y2="38" stroke="#1d2a24" stroke-width="1.3"/><line x1="233.2" y1="28.5" x2="233.2" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="256.5" y1="28.5" x2="256.5" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="279.8" y1="28.5" x2="279.8" y2="35.5" stroke="#1d2a24" stroke-width="1"/><text x="210.0" y="52" text-anchor="middle" fill="#1d2a24">−1</text><line x1="303.0" y1="26" x2="303.0" y2="38" stroke="#1d2a24" stroke-width="1.3"/><line x1="326.2" y1="28.5" x2="326.2" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="349.5" y1="28.5" x2="349.5" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="372.8" y1="28.5" x2="372.8" y2="35.5" stroke="#1d2a24" stroke-width="1"/><text x="303.0" y="52" text-anchor="middle" fill="#1d2a24">0</text><line x1="396.0" y1="26" x2="396.0" y2="38" stroke="#1d2a24" stroke-width="1.3"/><text x="396.0" y="52" text-anchor="middle" fill="#1d2a24">1</text><circle cx="47.2" cy="32" r="4.2" fill="#2563a8"/><text x="47.2" y="21" text-anchor="middle" fill="#2563a8" font-weight="700">K</text><circle cx="256.5" cy="32" r="4.2" fill="#178a4e"/><text x="256.5" y="21" text-anchor="middle" fill="#178a4e" font-weight="700">L</text><circle cx="372.8" cy="32" r="4.2" fill="#b93a32"/><text x="372.8" y="21" text-anchor="middle" fill="#b93a32" font-weight="700">M</text></svg></div>
+      <div class="alt-soru"><b class="h">a)</b> K, L ve M noktalarının gösterdiği sıcaklıkları en sade rasyonel sayı olarak yazınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Günün en soğuk anı hangisidir? Gerekçesiyle açıklayınız.</div>
+      <div class="alt-soru"><b class="h">c)</b> M ile K noktaları arasında kaç eş parça vardır? Buna göre sabah ile akşam arasındaki sıcaklık farkını bulunuz.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Bir parça <span class="fr"><span>1</span><span>4</span></span> °C. K: 0'dan sola 11 parça → <span class="m">−<span class="fr"><span>11</span><span>4</span></span></span> °C. L: sola 2 parça → <span class="m">−<span class="fr"><span>2</span><span>4</span></span> = −<span class="fr"><span>1</span><span>2</span></span></span> °C. M: sağa 3 parça → <span class="m"><span class="fr"><span>3</span><span>4</span></span></span> °C.</div></div>
+      <div class="adim"><span class="n">2</span><div>Sayı doğrusunda en solda olan en küçüktür: K. En soğuk an sabahtır.</div></div>
+      <div class="adim"><span class="n">3</span><div>K'den M'ye <span class="m">11 + 3 = 14</span> parça vardır: fark <span class="m"><span class="fr"><span>14</span><span>4</span></span> = <span class="fr"><span>7</span><span>2</span></span> = 3,5</span> °C.</div></div>
+      <span class="cevap">a) K = −11/4, L = −1/2, M = 3/4 · b) Sabah (K) · c) 14 parça, 7/2 °C</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== KONU 4 ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">4</div><div class="ad"><h2>Rasyonel Sayıların Ondalık Gösterimi</h2><div class="kod">MAT.7.1.2 · Gerçek yaşam durumlarında rasyonel sayıların ondalık gösterimlerini yansıtabilme</div></div></div>
+
+  <h3>Kesir mi, ondalık mı?</h3>
+  <p>Markette peynir paketinde "0,375 kg", tarifte "<span class="fr"><span>3</span><span>8</span></span> kg" yazabilir; ikisi aynı miktardır. Her rasyonel sayının bir <b>ondalık gösterimi</b> vardır. Bulmanın iki yolu var:</p>
+  <div class="ikili">
+    <div class="kutu formul"><span class="et">Yol 1: Paydayı 10, 100, 1000 yap</span>
+      <p><span class="m"><span class="fr"><span>7</span><span>20</span></span> = <span class="fr"><span>35</span><span>100</span></span> = 0,35</span></p>
+      <p><span class="m">−<span class="fr"><span>9</span><span>25</span></span> = −<span class="fr"><span>36</span><span>100</span></span> = −0,36</span></p>
+      <p>Payda 10'un kuvvetine genişletilebiliyorsa en hızlı yoldur.</p>
+    </div>
+    <div class="kutu formul"><span class="et">Yol 2: Payı paydaya böl</span>
+      <p><span class="m"><span class="fr"><span>3</span><span>8</span></span></span>: 3 : 8 = 0,375</p>
+      <p>3,000'ı 8'e bölersin: 30 → 3 (kalan 6), 60 → 7 (kalan 4), 40 → 5 (kalan 0). Kalan 0 olunca bölme biter.</p>
+    </div>
+  </div>
+
+  <h3>Sınırlı (sonlu) ve devirli ondalık gösterim</h3>
+  <p><span class="m"><span class="fr"><span>2</span><span>3</span></span></span> için bölme yapalım: 20 → 6 (kalan 2), 20 → 6 (kalan 2), … Kalan hep 2 olduğundan 6 rakamı <b>sonsuza kadar tekrar eder</b>: 0,666… Tekrar eden kısma <b>devreden</b> denir ve üstüne çizgi çekilir:</p>
+  <div class="blok"><span class="fr"><span>2</span><span>3</span></span> = 0,<span style="text-decoration:overline">6</span> &nbsp;&nbsp;&nbsp; <span class="fr"><span>5</span><span>6</span></span> = 0,8<span style="text-decoration:overline">3</span> &nbsp;&nbsp;&nbsp; <span class="fr"><span>4</span><span>11</span></span> = 0,<span style="text-decoration:overline">36</span> &nbsp;&nbsp;&nbsp; −<span class="fr"><span>1</span><span>3</span></span> = −0,<span style="text-decoration:overline">3</span></div>
+  <div class="kutu tanim"><span class="et">Tanım ve kural</span>
+    <p>Virgülden sonra sınırlı sayıda basamağı olan gösterime <b>sınırlı (sonlu) ondalık gösterim</b>, bir ya da birkaç basamağı sonsuza kadar aynı sırayla tekrar eden gösterime <b>devirli ondalık gösterim</b> denir.</p>
+    <p><b>Nasıl anlarım?</b> Kesri önce <b>en sade</b> hâline getir, sonra paydayı asal çarpanlarına ayır:</p>
+    <ul><li>Paydada yalnızca <b>2</b> ve/veya <b>5</b> varsa → <b>sınırlı</b>: <span class="m"><span class="fr"><span>3</span><span>8</span></span></span> (8 = 2·2·2), <span class="m"><span class="fr"><span>7</span><span>20</span></span></span> (20 = 2·2·5)</li>
+    <li>Paydada 2 ve 5'ten başka bir asal (3, 7, 11, …) varsa → <b>devirli</b>: <span class="m"><span class="fr"><span>5</span><span>6</span></span></span> (6 = 2·3), <span class="m"><span class="fr"><span>4</span><span>11</span></span></span></li></ul>
+  </div>
+  <div class="kutu dikkat"><span class="et">Dikkat: önce sadeleştir</span>
+    <p><span class="m"><span class="fr"><span>21</span><span>28</span></span></span>'in paydası 28 = 2·2·7, içinde 7 var; ama kesir sadeleşir: <span class="m"><span class="fr"><span>21</span><span>28</span></span> = <span class="fr"><span>3</span><span>4</span></span> = 0,75</span> sınırlıdır. Sadeleştirmeden karar verme!</p>
+  </div>
+
+  <h3>Ondalık gösterimden kesre</h3>
+  <p>Sınırlı ondalık gösterimde virgülden sonraki basamak sayısı kadar 0'ı paydaya yaz, sonra sadeleştir:</p>
+  <div class="blok">0,45 = <span class="fr"><span>45</span><span>100</span></span> = <span class="fr"><span>9</span><span>20</span></span> &nbsp;&nbsp;&nbsp; −2,8 = −<span class="fr"><span>28</span><span>10</span></span> = −<span class="fr"><span>14</span><span>5</span></span> &nbsp;&nbsp;&nbsp; 1,125 = <span class="fr"><span>1125</span><span>1000</span></span> = <span class="fr"><span>9</span><span>8</span></span></div>
+  <div class="kutu ipucu"><span class="et">Bilgi: basit devirli sayılar</span>
+    <p>Devreden kısım virgülden hemen sonra başlıyorsa: <span class="m">0,<span style="text-decoration:overline">4</span> = <span class="fr"><span>4</span><span>9</span></span></span>, <span class="m">0,<span style="text-decoration:overline">36</span> = <span class="fr"><span>36</span><span>99</span></span> = <span class="fr"><span>4</span><span>11</span></span></span>. Kısa yol: <span class="m"><span class="fr"><span>1</span><span>9</span></span> = 0,<span style="text-decoration:overline">1</span></span> olduğunu hatırla; <span class="m"><span class="fr"><span>4</span><span>9</span></span></span> bunun 4 katıdır.</p>
+  </div>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Kesir → ondalık</span></div>
+      <p>Aşağıdaki rasyonel sayıların ondalık gösterimlerini yazınız; sınırlı mı devirli mi olduğunu belirtiniz.</p>
+    </div>
+    <div class="cozum">
+      <table class="tam">
+        <tr><th>Sayı</th><th>Sade hâli / payda</th><th>İşlem</th><th>Ondalık gösterim</th><th>Tür</th></tr>
+        <tr><td><span class="fr"><span>3</span><span>5</span></span></td><td>5</td><td><span class="fr"><span>6</span><span>10</span></span></td><td>0,6</td><td>Sınırlı</td></tr>
+        <tr><td><span class="fr"><span>7</span><span>40</span></span></td><td>40 = 2·2·2·5</td><td><span class="fr"><span>175</span><span>1000</span></span></td><td>0,175</td><td>Sınırlı</td></tr>
+        <tr><td>−<span class="fr"><span>3</span><span>16</span></span></td><td>16 = 2·2·2·2</td><td>3 : 16</td><td>−0,1875</td><td>Sınırlı</td></tr>
+        <tr><td><span class="fr"><span>5</span><span>12</span></span></td><td>12 = 2·2·3</td><td>5 : 12</td><td>0,41<span style="text-decoration:overline">6</span></td><td>Devirli</td></tr>
+        <tr><td><span class="fr"><span>21</span><span>28</span></span></td><td><span class="fr"><span>3</span><span>4</span></span>, 4 = 2·2</td><td><span class="fr"><span>75</span><span>100</span></span></td><td>0,75</td><td>Sınırlı</td></tr>
+      </table>
+      <div class="adim"><span class="n">1</span><div><span class="m"><span class="fr"><span>5</span><span>12</span></span></span> bölmesi: 50 → 4 (kalan 2), 20 → 1 (kalan 8), 80 → 6 (kalan 8), 80 → 6 … Kalan 8 tekrar ettiği için 6 devreder.</div></div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Ondalık → kesir · Gerçek yaşam</span></div>
+      <p>Bir hava durumu uygulaması sıcaklıkları ondalık gösterimle veriyor: Sabah −2,25 °C, öğle 1,75 °C, gece −0,6 °C. Bu sıcaklıkları en sade kesir biçiminde yazınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><span class="m">−2,25 = −<span class="fr"><span>225</span><span>100</span></span> = −<span class="fr"><span>9</span><span>4</span></span></span> (25 ile sadeleşti) &nbsp;·&nbsp; <span class="m">1,75 = <span class="fr"><span>175</span><span>100</span></span> = <span class="fr"><span>7</span><span>4</span></span></span> &nbsp;·&nbsp; <span class="m">−0,6 = −<span class="fr"><span>6</span><span>10</span></span> = −<span class="fr"><span>3</span><span>5</span></span></span></div></div>
+      <span class="cevap">−9/4 °C · 7/4 °C · −3/5 °C</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Devirli gösterimde basamak</span></div>
+      <p><span class="m"><span class="fr"><span>4</span><span>7</span></span></span> sayısının ondalık gösteriminde virgülden sonraki 25. basamakta hangi rakam vardır?</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>4 : 7 bölmesi: <span class="m"><span class="fr"><span>4</span><span>7</span></span> = 0,571428 571428 … = 0,<span style="text-decoration:overline">571428</span></span>. Devreden blok <b>6</b> basamaklıdır.</div></div>
+      <div class="adim"><span class="n">2</span><div>25'i 6'ya böl: <span class="m">25 = 6·4 + 1</span>. 4 tam blok biter, kalan 1 → bloğun <b>1.</b> rakamı: 5.</div></div>
+      <span class="cevap">5</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Gerçek yaşam</span></div>
+      <p>Defne bir kek tarifinde <span class="fr"><span>3</span><span>4</span></span> su bardağı süt, <span class="fr"><span>2</span><span>3</span></span> su bardağı yağ ve <span class="fr"><span>5</span><span>8</span></span> su bardağı şeker kullanacaktır. Mutfak terazisi miktarları ondalık gösterimle göstermektedir.</p>
+      <div class="alt-soru"><b class="h">a)</b> Her bir miktarın ondalık gösterimini işlemlerinizi göstererek yazınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Hangi miktarın ondalık gösterimi devirlidir? Paydanın asal çarpanlarını kullanarak açıklayınız.</div>
+      <div class="alt-soru"><b class="h">c)</b> Terazi ekranında yağ miktarı tam olarak gösterilebilir mi? Neden?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><span class="m"><span class="fr"><span>3</span><span>4</span></span> = <span class="fr"><span>75</span><span>100</span></span> = 0,75</span> &nbsp;·&nbsp; <span class="m"><span class="fr"><span>5</span><span>8</span></span> = <span class="fr"><span>625</span><span>1000</span></span> = 0,625</span> &nbsp;·&nbsp; <span class="m">2 : 3 = 0,666… = 0,<span style="text-decoration:overline">6</span></span></div></div>
+      <div class="adim"><span class="n">2</span><div>4 = 2·2 ve 8 = 2·2·2 paydalarında yalnızca 2 var → sınırlı. 3 paydasında 2 ve 5 dışında bir asal (3) var → <span class="fr"><span>2</span><span>3</span></span> devirli.</div></div>
+      <div class="adim"><span class="n">3</span><div>Hayır. 0,<span style="text-decoration:overline">6</span>'nın basamakları sonsuza kadar sürer; ekranın basamak sayısı sınırlı olduğundan terazi yalnızca yaklaşık bir değer (ör. 0,67) gösterebilir.</div></div>
+      <span class="cevap">a) 0,75 · 0,<span style="text-decoration:overline">6</span> · 0,625 · b) 2/3 · c) Hayır, yalnızca yaklaşık değer gösterir</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== KONU 5 ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">5</div><div class="ad"><h2>Rasyonel Sayıları Karşılaştırma ve Sıralama</h2><div class="kod">MAT.7.1.3 · Rasyonel sayıların karşılaştırma ve sıralama ilişkilerini yorumlayabilme</div></div></div>
+
+  <h3>Temel fikir: sayı doğrusu</h3>
+  <p>Tam sayılarda olduğu gibi, rasyonel sayılarda da <b>sayı doğrusunda sağda olan büyüktür</b>. Önce işaretlere bak, sonra gerekiyorsa aşağıdaki yöntemlerden birini kullan.</p>
+  <div class="kutu formul"><span class="et">Önce işarete bak</span>
+    <p><b>Pozitif &gt; 0 &gt; Negatif.</b> Örneğin <span class="m"><span class="fr"><span>1</span><span>100</span></span> &gt; −<span class="fr"><span>99</span><span>2</span></span></span>; hiçbir hesap gerekmez. İki negatiften <b>mutlak değeri büyük olan küçüktür</b>: <span class="m">|−<span class="fr"><span>3</span><span>4</span></span>| &gt; |−<span class="fr"><span>1</span><span>2</span></span>|</span> olduğundan <span class="m">−<span class="fr"><span>3</span><span>4</span></span> &lt; −<span class="fr"><span>1</span><span>2</span></span></span>.</p>
+  </div>
+
+  <h3>Karşılaştırma yöntemleri</h3>
+  <table class="tam sol">
+    <tr><th style="width:26%">Yöntem</th><th>Nasıl?</th><th style="width:30%">Örnek</th></tr>
+    <tr><td><b>1. Paydaları eşitle</b></td><td>Paydalar eşitse payı büyük olan büyüktür.</td><td><span class="fr"><span>3</span><span>5</span></span> ? <span class="fr"><span>4</span><span>7</span></span> → <span class="fr"><span>21</span><span>35</span></span> &gt; <span class="fr"><span>20</span><span>35</span></span></td></tr>
+    <tr><td><b>2. Payları eşitle</b></td><td>Paylar eşit ve pozitifse paydası <b>küçük</b> olan büyüktür (pasta daha az kişiye bölünür).</td><td><span class="fr"><span>2</span><span>5</span></span> ? <span class="fr"><span>4</span><span>9</span></span> → <span class="fr"><span>4</span><span>10</span></span> &lt; <span class="fr"><span>4</span><span>9</span></span></td></tr>
+    <tr><td><b>3. Ondalığa çevir</b></td><td>Hepsini ondalık yap, basamak basamak karşılaştır.</td><td>−<span class="fr"><span>7</span><span>8</span></span> = −0,875 &gt; −0,9</td></tr>
+    <tr><td><b>4. Bütüne / yarıma göre</b></td><td>Hangisi 1'e ya da <span class="fr"><span>1</span><span>2</span></span>'ye daha yakın, ona bak.</td><td><span class="fr"><span>5</span><span>6</span></span> eksik <span class="fr"><span>1</span><span>6</span></span>, <span class="fr"><span>7</span><span>8</span></span> eksik <span class="fr"><span>1</span><span>8</span></span> → <span class="fr"><span>7</span><span>8</span></span> büyük</td></tr>
+  </table>
+  <div class="sekil"><svg viewBox="0 0 440 62" width="440" font-family="Inter" font-size="12"><line x1="6" y1="32" x2="434" y2="32" stroke="#1d2a24" stroke-width="1.4"/><path d="M434,32 l-7,-4 v8z M6,32 l7,-4 v8z" fill="#1d2a24"/><line x1="24.0" y1="26" x2="24.0" y2="38" stroke="#1d2a24" stroke-width="1.3"/><line x1="73.0" y1="28.5" x2="73.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="122.0" y1="28.5" x2="122.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="171.0" y1="28.5" x2="171.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><text x="24.0" y="52" text-anchor="middle" fill="#1d2a24">−1</text><line x1="220.0" y1="26" x2="220.0" y2="38" stroke="#1d2a24" stroke-width="1.3"/><line x1="269.0" y1="28.5" x2="269.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="318.0" y1="28.5" x2="318.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><line x1="367.0" y1="28.5" x2="367.0" y2="35.5" stroke="#1d2a24" stroke-width="1"/><text x="220.0" y="52" text-anchor="middle" fill="#1d2a24">0</text><line x1="416.0" y1="26" x2="416.0" y2="38" stroke="#1d2a24" stroke-width="1.3"/><text x="416.0" y="52" text-anchor="middle" fill="#1d2a24">1</text><circle cx="48.5" cy="32" r="4.2" fill="#b93a32"/><text x="48.5" y="21" text-anchor="middle" fill="#b93a32" font-weight="700">−7/8</text><circle cx="89.3" cy="32" r="4.2" fill="#2563a8"/><text x="89.3" y="21" text-anchor="middle" fill="#2563a8" font-weight="700">−2/3</text><circle cx="332.0" cy="32" r="4.2" fill="#178a4e"/><text x="332.0" y="53" text-anchor="middle" fill="#178a4e" font-weight="700">4/7</text><circle cx="337.6" cy="32" r="4.2" fill="#178a4e"/><text x="337.6" y="21" text-anchor="middle" fill="#178a4e" font-weight="700">3/5</text></svg></div>
+  <div class="kutu hata"><span class="et">Sık yapılan hata: negatiflerde yön ters döner</span>
+    <p><span class="m"><span class="fr"><span>2</span><span>3</span></span> &lt; <span class="fr"><span>3</span><span>4</span></span></span> doğrudur; ama negatiflerde <span class="m">−<span class="fr"><span>2</span><span>3</span></span> &gt; −<span class="fr"><span>3</span><span>4</span></span></span> olur. Çünkü <span class="m">−<span class="fr"><span>2</span><span>3</span></span> = −<span class="fr"><span>8</span><span>12</span></span></span>, <span class="m">−<span class="fr"><span>3</span><span>4</span></span> = −<span class="fr"><span>9</span><span>12</span></span></span>; −8 °C, −9 °C'den sıcaktır. Ondalıkta da: <span class="m">−0,7 &gt; −0,75</span> (0,75 daha "uzun" görünüyor diye büyük sanma).</p>
+  </div>
+  <div class="kutu ipucu"><span class="et">Yoğunluk özelliği</span>
+    <p>İki farklı rasyonel sayı arasında <b>sonsuz tane</b> rasyonel sayı vardır. Bulmak için kesirleri genişlet: <span class="m"><span class="fr"><span>1</span><span>3</span></span></span> ile <span class="m"><span class="fr"><span>1</span><span>2</span></span></span> → <span class="m"><span class="fr"><span>8</span><span>24</span></span></span> ile <span class="m"><span class="fr"><span>12</span><span>24</span></span></span> → arada <span class="m"><span class="fr"><span>9</span><span>24</span></span>, <span class="fr"><span>10</span><span>24</span></span>, <span class="fr"><span>11</span><span>24</span></span></span> … (Tam sayılar arasında böyle bir özellik yoktur: 2 ile 3 arasında tam sayı yok.)</p>
+  </div>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">İkili karşılaştırma</span></div>
+      <p>Boşluklara &lt;, &gt; ya da = sembollerinden uygun olanı yazınız. &nbsp; <b class="h">a)</b> <span class="m"><span class="fr"><span>3</span><span>5</span></span> … <span class="fr"><span>4</span><span>7</span></span></span> &nbsp; <b class="h">b)</b> <span class="m">−<span class="fr"><span>2</span><span>3</span></span> … −<span class="fr"><span>3</span><span>4</span></span></span> &nbsp; <b class="h">c)</b> <span class="m">−<span class="fr"><span>7</span><span>8</span></span> … −0,9</span> &nbsp; <b class="h">d)</b> <span class="m">−0,4 … <span class="fr"><span>−6</span><span>15</span></span></span></p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) <span class="m"><span class="fr"><span>21</span><span>35</span></span> &gt; <span class="fr"><span>20</span><span>35</span></span></span>. &nbsp; b) <span class="m">−<span class="fr"><span>8</span><span>12</span></span> &gt; −<span class="fr"><span>9</span><span>12</span></span></span>. &nbsp; c) <span class="m">−0,875 &gt; −0,900</span> (sıfıra daha yakın). &nbsp; d) <span class="m"><span class="fr"><span>−6</span><span>15</span></span> = −<span class="fr"><span>2</span><span>5</span></span> = −0,4</span>.</div></div>
+      <span class="cevap">a) &gt; · b) &gt; · c) &gt; · d) =</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Sıralama</span></div>
+      <p>Aşağıdaki sayıları küçükten büyüğe sıralayınız: <span class="m">−<span class="fr"><span>3</span><span>4</span></span>, &nbsp; 0,7, &nbsp; −0,8, &nbsp; <span class="fr"><span>2</span><span>3</span></span>, &nbsp; −<span class="fr"><span>5</span><span>6</span></span></span></p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Pozitifler: <span class="m"><span class="fr"><span>2</span><span>3</span></span> = 0,<span style="text-decoration:overline">6</span></span> ve 0,7 → <span class="m"><span class="fr"><span>2</span><span>3</span></span> &lt; 0,7</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>Negatifler: <span class="m">−<span class="fr"><span>3</span><span>4</span></span> = −0,75</span>, −0,8, <span class="m">−<span class="fr"><span>5</span><span>6</span></span> = −0,8<span style="text-decoration:overline">3</span></span>. Mutlak değerce en büyük olan en küçüktür: <span class="m">−0,8<span style="text-decoration:overline">3</span> &lt; −0,8 &lt; −0,75</span>.</div></div>
+      <span class="cevap">−5/6 &lt; −0,8 &lt; −3/4 &lt; 2/3 &lt; 0,7</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Payları eşitleme</span></div>
+      <p><span class="m"><span class="fr"><span>4</span><span>9</span></span>, &nbsp; <span class="fr"><span>2</span><span>5</span></span>, &nbsp; <span class="fr"><span>8</span><span>17</span></span></span> sayılarını büyükten küçüğe sıralayınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Paydaları eşitlemek zor (9·5·17); payları 8 yapmak kolay: <span class="m"><span class="fr"><span>4</span><span>9</span></span> = <span class="fr"><span>8</span><span>18</span></span></span>, <span class="m"><span class="fr"><span>2</span><span>5</span></span> = <span class="fr"><span>8</span><span>20</span></span></span>, <span class="m"><span class="fr"><span>8</span><span>17</span></span></span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>Paylar eşit, pozitif: paydası küçük olan büyük → <span class="m"><span class="fr"><span>8</span><span>17</span></span> &gt; <span class="fr"><span>8</span><span>18</span></span> &gt; <span class="fr"><span>8</span><span>20</span></span></span>.</div></div>
+      <span class="cevap">8/17 &gt; 4/9 &gt; 2/5</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Gerçek yaşam</span></div>
+      <p>Bir dağ istasyonunda dört gün boyunca öğlen ölçülen sıcaklıklar şöyledir: Pazartesi <span class="m">−1,4</span> °C, Salı <span class="m">−<span class="fr"><span>3</span><span>2</span></span></span> °C, Çarşamba <span class="m">−<span class="fr"><span>4</span><span>3</span></span></span> °C, Perşembe <span class="m">−1,35</span> °C.</p>
+      <div class="alt-soru"><b class="h">a)</b> Sıcaklıkları en soğuktan en sıcağa doğru sıralayınız. İşlemlerinizi gösteriniz.</div>
+      <div class="alt-soru"><b class="h">b)</b> Hangi gün en sıcaktır? Sayı doğrusunu kullanarak açıklayınız.</div>
+      <div class="alt-soru"><b class="h">c)</b> Salı ile Pazartesi sıcaklıkları arasında kalan bir rasyonel sayı yazınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Ondalığa çevir: <span class="m">−<span class="fr"><span>3</span><span>2</span></span> = −1,5</span>, <span class="m">−<span class="fr"><span>4</span><span>3</span></span> = −1,<span style="text-decoration:overline">3</span> = −1,333…</span>. Hepsi −2 ile −1 arasında.</div></div>
+      <div class="adim"><span class="n">2</span><div>Mutlak değerler: 1,5 &gt; 1,4 &gt; 1,35 &gt; 1,333… → <span class="m">−1,5 &lt; −1,4 &lt; −1,35 &lt; −1,<span style="text-decoration:overline">3</span></span>.</div></div>
+      <div class="sekil"><svg viewBox="0 0 540 66" width="540" font-family="Inter" font-size="12"><line x1="6" y1="28" x2="534" y2="28" stroke="#1d2a24" stroke-width="1.4"/><path d="M534,28 l-7,-4 v8z M6,28 l7,-4 v8z" fill="#1d2a24"/><line x1="24.0" y1="22" x2="24.0" y2="34" stroke="#1d2a24" stroke-width="1.3"/><line x1="48.6" y1="24.5" x2="48.6" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="73.2" y1="24.5" x2="73.2" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="97.8" y1="24.5" x2="97.8" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="122.4" y1="24.5" x2="122.4" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="147.0" y1="24.5" x2="147.0" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="171.6" y1="24.5" x2="171.6" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="196.2" y1="24.5" x2="196.2" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="220.8" y1="24.5" x2="220.8" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="245.4" y1="24.5" x2="245.4" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="270.0" y1="24.5" x2="270.0" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="294.6" y1="24.5" x2="294.6" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="319.2" y1="24.5" x2="319.2" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="343.8" y1="24.5" x2="343.8" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="368.4" y1="24.5" x2="368.4" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="393.0" y1="24.5" x2="393.0" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="417.6" y1="24.5" x2="417.6" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="442.2" y1="24.5" x2="442.2" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="466.8" y1="24.5" x2="466.8" y2="31.5" stroke="#1d2a24" stroke-width="1"/><line x1="491.4" y1="24.5" x2="491.4" y2="31.5" stroke="#1d2a24" stroke-width="1"/><text x="24.0" y="48" text-anchor="middle" fill="#1d2a24">−2</text><line x1="516.0" y1="22" x2="516.0" y2="34" stroke="#1d2a24" stroke-width="1.3"/><text x="516.0" y="48" text-anchor="middle" fill="#1d2a24">−1</text><circle cx="270.0" cy="28" r="4.2" fill="#2563a8"/><text x="270.0" y="17" text-anchor="middle" fill="#2563a8" font-weight="700">Sa</text><circle cx="319.2" cy="28" r="4.2" fill="#178a4e"/><text x="319.2" y="17" text-anchor="middle" fill="#178a4e" font-weight="700">Pt</text><circle cx="343.8" cy="28" r="4.2" fill="#b93a32"/><text x="343.8" y="49" text-anchor="middle" fill="#b93a32" font-weight="700">Pe</text><circle cx="352.0" cy="28" r="4.2" fill="#1d2a24"/><text x="352.0" y="17" text-anchor="middle" fill="#1d2a24" font-weight="700">Ça</text></svg></div>
+      <div class="adim"><span class="n">3</span><div>b) −1'e (sağa) en yakın olan −<span class="fr"><span>4</span><span>3</span></span>'tür: en sıcak gün Çarşamba. &nbsp; c) −1,5 ile −1,4 arasında örneğin <span class="m">−1,45</span> vardır (−1,42; −1,49 da olur).</div></div>
+      <span class="cevap">a) −3/2 &lt; −1,4 &lt; −1,35 &lt; −4/3 · b) Çarşamba · c) −1,45 (örnek)</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== KONU 6 ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">6</div><div class="ad"><h2>Rasyonel Sayılarla İşlemler ve Problemler</h2><div class="kod">MAT.7.1.4 · Rasyonel sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme</div></div></div>
+
+  <p>İyi haber: Rasyonel sayılarla işlem yaparken yeni bir işaret kuralı öğrenmeyeceksin. <b>Tam sayılardaki işaret kuralları aynen geçerlidir</b>; kesir kuralları da 6. sınıftan bildiğin gibidir.</p>
+
+  <h3>Toplama ve çıkarma</h3>
+  <div class="kutu formul"><span class="et">Kural</span>
+    <p><b>Paydaları eşitle → payları tam sayı kurallarıyla topla/çıkar → paydayı aynen yaz → sadeleştir.</b></p>
+    <div class="blok">−<span class="fr"><span>2</span><span>3</span></span> + <span class="fr"><span>5</span><span>6</span></span> = −<span class="fr"><span>4</span><span>6</span></span> + <span class="fr"><span>5</span><span>6</span></span> = <span class="fr"><span>1</span><span>6</span></span> &nbsp;&nbsp;&nbsp;&nbsp; −<span class="fr"><span>3</span><span>2</span></span> − <span class="fr"><span>2</span><span>3</span></span> = −<span class="fr"><span>9</span><span>6</span></span> − <span class="fr"><span>4</span><span>6</span></span> = −<span class="fr"><span>13</span><span>6</span></span></div>
+  </div>
+  <h3>Çarpma ve bölme</h3>
+  <div class="ikili">
+    <div class="kutu formul"><span class="et">Çarpma</span>
+      <p>Pay ile pay, payda ile payda çarpılır. <b>Önce çapraz sadeleştir</b>, iş kolaylaşır:</p>
+      <div class="blok">−<span class="fr"><span>4</span><span>9</span></span> · <span class="fr"><span>3</span><span>8</span></span> = −<span class="fr"><span>1·1</span><span>3·2</span></span> = −<span class="fr"><span>1</span><span>6</span></span></div>
+    </div>
+    <div class="kutu formul"><span class="et">Bölme</span>
+      <p>Birinci aynen yazılır, ikinci <b>ters çevrilip</b> çarpılır:</p>
+      <div class="blok">(−<span class="fr"><span>5</span><span>6</span></span>) : (−<span class="fr"><span>10</span><span>9</span></span>) = (−<span class="fr"><span>5</span><span>6</span></span>) · (−<span class="fr"><span>9</span><span>10</span></span>) = <span class="fr"><span>3</span><span>4</span></span></div>
+    </div>
+  </div>
+  <h3>Ondalık gösterimlerle işlemler</h3>
+  <p>Toplama/çıkarmada <b>virgüller alt alta</b> gelir; çarpmada virgüller yok sayılıp çarpılır, sonra toplam basamak sayısı kadar virgül konur; bölmede bölen tam sayı olana kadar iki sayının virgülü aynı miktarda kaydırılır.</p>
+  <div class="blok">−2,4 + 3,75 = 1,35 &nbsp;&nbsp;&nbsp; (−0,6) · 1,5 = −0,90 &nbsp;&nbsp;&nbsp; 4,2 : (−0,7) = 42 : (−7) = −6</div>
+  <div class="kutu dikkat"><span class="et">Kesrin kesri (bir çokluğun kesri)</span>
+    <p>"1200 TL'nin <span class="fr"><span>3</span><span>4</span></span>'ü" demek <span class="m">1200 · <span class="fr"><span>3</span><span>4</span></span> = 900</span> demektir: önce paydaya böl (300), sonra payla çarp (900). "<b>Kalanın</b> <span class="fr"><span>2</span><span>5</span></span>'i" denirse önce kalanı bul, kesri <b>kalana</b> uygula!</p>
+  </div>
+  <div class="kutu hata"><span class="et">Sık yapılan hatalar</span>
+    <ul><li>Toplamada payları ve paydaları ayrı ayrı toplamak: <span class="m"><span class="fr"><span>1</span><span>2</span></span> + <span class="fr"><span>1</span><span>3</span></span> ≠ <span class="fr"><span>2</span><span>5</span></span></span> (doğrusu <span class="m"><span class="fr"><span>5</span><span>6</span></span></span>).</li>
+    <li>Bölmede birinci kesri ters çevirmek. Ters çevrilen <b>her zaman ikinci</b> sayıdır.</li>
+    <li>İşlem önceliğini unutmak: <span class="m"><span class="fr"><span>1</span><span>2</span></span> − <span class="fr"><span>3</span><span>4</span></span> · (−<span class="fr"><span>2</span><span>3</span></span>)</span> işleminde önce çarpma yapılır.</li></ul>
+  </div>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Dört işlem</span></div>
+      <p>İşlemleri yapınız. &nbsp; <b class="h">a)</b> <span class="m"><span class="fr"><span>3</span><span>4</span></span> + <span class="fr"><span>1</span><span>6</span></span></span> &nbsp; <b class="h">b)</b> <span class="m"><span class="fr"><span>9</span><span>4</span></span> : (−<span class="fr"><span>3</span><span>2</span></span>)</span> &nbsp; <b class="h">c)</b> <span class="m">(−0,6) · 1,5</span> &nbsp; <b class="h">d)</b> <span class="m">4,2 : (−0,7)</span></p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Payda 12: <span class="m"><span class="fr"><span>9</span><span>12</span></span> + <span class="fr"><span>2</span><span>12</span></span> = <span class="fr"><span>11</span><span>12</span></span></span>. &nbsp; b) <span class="m"><span class="fr"><span>9</span><span>4</span></span> · (−<span class="fr"><span>2</span><span>3</span></span>) = −<span class="fr"><span>18</span><span>12</span></span> = −<span class="fr"><span>3</span><span>2</span></span></span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>c) <span class="m">6 · 15 = 90</span>, 2 basamak → 0,90; farklı işaret → −0,9. &nbsp; d) <span class="m">42 : (−7) = −6</span>.</div></div>
+      <span class="cevap">a) 11/12 · b) −3/2 · c) −0,9 · d) −6</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">İşlem önceliği</span></div>
+      <div class="alt-soru"><b class="h">a)</b> <span class="m"><span class="fr"><span>1</span><span>2</span></span> − <span class="fr"><span>3</span><span>4</span></span> · (−<span class="fr"><span>2</span><span>3</span></span>) + 1</span> &nbsp;&nbsp;&nbsp;&nbsp; <b class="h">b)</b> <span class="m">(<span class="fr"><span>2</span><span>3</span></span> − <span class="fr"><span>1</span><span>2</span></span>) : (−<span class="fr"><span>1</span><span>4</span></span>)</span></div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Önce çarpma: <span class="m"><span class="fr"><span>3</span><span>4</span></span> · (−<span class="fr"><span>2</span><span>3</span></span>) = −<span class="fr"><span>1</span><span>2</span></span></span>. Sonra: <span class="m"><span class="fr"><span>1</span><span>2</span></span> − (−<span class="fr"><span>1</span><span>2</span></span>) + 1 = <span class="fr"><span>1</span><span>2</span></span> + <span class="fr"><span>1</span><span>2</span></span> + 1 = 2</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) Parantez: <span class="m"><span class="fr"><span>4</span><span>6</span></span> − <span class="fr"><span>3</span><span>6</span></span> = <span class="fr"><span>1</span><span>6</span></span></span>. Bölme: <span class="m"><span class="fr"><span>1</span><span>6</span></span> · (−4) = −<span class="fr"><span>4</span><span>6</span></span> = −<span class="fr"><span>2</span><span>3</span></span></span>.</div></div>
+      <span class="cevap">a) 2 · b) −2/3</span>
+    </div>
+  </div>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Bölme problemi</span></div>
+      <p>Okul kantininde 6,75 litre ayran, her biri 0,375 litrelik bardaklara eşit olarak dolduruluyor. Bardakların <span class="fr"><span>2</span><span>3</span></span>'ü sabah, kalanı öğle arasında satılıyor.</p>
+      <div class="alt-soru"><b class="h">a)</b> Kaç bardak ayran elde edilir? &nbsp;&nbsp; <b class="h">b)</b> Öğle arasında kaç bardak satılmıştır?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) <span class="m">6,75 : 0,375</span> → virgülleri 3 basamak kaydır: <span class="m">6750 : 375 = 18</span> bardak. (Kesirle: <span class="m"><span class="fr"><span>27</span><span>4</span></span> : <span class="fr"><span>3</span><span>8</span></span> = <span class="fr"><span>27</span><span>4</span></span> · <span class="fr"><span>8</span><span>3</span></span> = 18</span>.)</div></div>
+      <div class="adim"><span class="n">2</span><div>b) Sabah: <span class="m">18 · <span class="fr"><span>2</span><span>3</span></span> = 12</span> bardak. Öğle: <span class="m">18 − 12 = 6</span> bardak.</div></div>
+      <span class="cevap">a) 18 bardak · b) 6 bardak</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Bütçe</span></div>
+      <p>Kerem'in 1200 TL harçlığı vardır. Kerem paranın <span class="fr"><span>1</span><span>4</span></span>'ünü kitaba, kalan paranın <span class="fr"><span>2</span><span>5</span></span>'ini de sinema bileti ve yiyeceğe harcıyor.</p>
+      <div class="alt-soru"><b class="h">a)</b> Kerem kitaba kaç TL harcamıştır?</div>
+      <div class="alt-soru"><b class="h">b)</b> Sinema ve yiyeceğe kaç TL harcamıştır? İşlemlerinizi gösteriniz.</div>
+      <div class="alt-soru"><b class="h">c)</b> Kerem'e kalan para, başlangıçtaki paranın kaçta kaçıdır? Kesir ve ondalık gösterimle yazınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="sekil"><svg viewBox="0 0 440 66" width="440" font-family="Inter" font-size="11">
+        <rect x="10" y="12" width="105" height="26" fill="#2563a8" opacity=".85"/><text x="62" y="29" text-anchor="middle" fill="#fff" font-weight="700">Kitap 300</text>
+        <rect x="115" y="12" width="126" height="26" fill="#b93a32" opacity=".85"/><text x="178" y="29" text-anchor="middle" fill="#fff" font-weight="700">Sinema 360</text>
+        <rect x="241" y="12" width="189" height="26" fill="#178a4e" opacity=".85"/><text x="335" y="29" text-anchor="middle" fill="#fff" font-weight="700">Kalan 540</text>
+        <rect x="10" y="12" width="420" height="26" fill="none" stroke="#1d2a24" stroke-width="1.2"/>
+        <path d="M115,46 v6 H430 v-6" fill="none" stroke="#1d2a24"/><text x="272" y="63" text-anchor="middle">ilk harcamadan sonra kalan: 900 TL</text>
+      </svg></div>
+      <div class="adim"><span class="n">1</span><div>a) <span class="m">1200 · <span class="fr"><span>1</span><span>4</span></span> = 300</span> TL. Kalan: <span class="m">1200 − 300 = 900</span> TL.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) Kesir <b>kalana</b> uygulanır: <span class="m">900 · <span class="fr"><span>2</span><span>5</span></span> = 180 · 2 = 360</span> TL. Kalan: <span class="m">900 − 360 = 540</span> TL.</div></div>
+      <div class="adim"><span class="n">3</span><div>c) <span class="m"><span class="fr"><span>540</span><span>1200</span></span> = <span class="fr"><span>54</span><span>120</span></span> = <span class="fr"><span>9</span><span>20</span></span> = <span class="fr"><span>45</span><span>100</span></span> = 0,45</span></div></div>
+      <span class="cevap">a) 300 TL · b) 360 TL · c) 9/20 = 0,45</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 5</span><span class="tur">Yazılı tarzı · Sıcaklık ve derinlik</span></div>
+      <div class="alt-soru"><b class="h">a)</b> Hava sıcaklığının −2,5 °C olduğu bir akşam, sıcaklık her saat 0,75 °C düşüyor. 4 saat sonra sıcaklık kaç °C olur?</div>
+      <div class="alt-soru"><b class="h">b)</b> Deniz seviyesinin 18,75 m altındaki bir dalgıç, dakikada 2,5 m hızla yüzeye doğru çıkıyor. 5 dakika sonra dalgıç hangi konumdadır? Yüzeye kaç dakikada ulaşır?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Toplam düşüş: <span class="m">4 · (−0,75) = −3</span>. Sıcaklık: <span class="m">−2,5 + (−3) = −5,5</span> °C.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) 5 dakikada <span class="m">5 · 2,5 = 12,5</span> m yükselir: <span class="m">−18,75 + 12,5 = −6,25</span> m. Yüzeye çıkmak için 18,75 m yol: <span class="m">18,75 : 2,5 = 187,5 : 25 = 7,5</span> dakika.</div></div>
+      <span class="cevap">a) −5,5 °C · b) −6,25 m; 7,5 dakika</span>
+    </div>
+  </div>
+
+</section>
+
+<!-- ===================== ÖZET ===================== -->
+<section class="ozet">
+  <div class="konu-bas"><div class="no">★</div><div class="ad"><h2>Yazılı Öncesi Hızlı Tekrar</h2><div class="kod">Tüm konuların özeti</div></div></div>
+  <div class="ozet-grid" style="font-size:9.3pt;line-height:1.42">
+    <div class="kutu tanim"><span class="et">1 · Tam sayılar ve mutlak değer</span>
+      <ul><li>ℤ = {…, −2, −1, 0, 1, 2, …}; 0 işaretsizdir.</li>
+      <li>Sağdaki büyüktür; negatiflerde sıfıra yakın olan büyüktür.</li>
+      <li>|<span class="v">a</span>| = sıfıra uzaklık, asla negatif değil. |<span class="v">x</span>| = 5 → <span class="v">x</span> = ±5.</li></ul></div>
+    <div class="kutu formul"><span class="et">2 · Tam sayılarla işlemler</span>
+      <ul><li>Aynı işaret: topla, işareti koru. Farklı: çıkar, büyüğün işareti.</li>
+      <li><span class="v">a</span> − <span class="v">b</span> = <span class="v">a</span> + (−<span class="v">b</span>)</li>
+      <li>Çarpma/bölme: aynı işaret +, farklı işaret −.</li>
+      <li>(−<span class="v">a</span>)<sup>çift</sup> = +, (−<span class="v">a</span>)<sup>tek</sup> = −; −3<sup>2</sup> = −9 ama (−3)<sup>2</sup> = 9.</li>
+      <li>Öncelik: parantez → üs → çarpma/bölme → toplama/çıkarma.</li></ul></div>
+    <div class="kutu tanim"><span class="et">3 · Rasyonel sayılar</span>
+      <ul><li><span class="fr"><span>a</span><span>b</span></span> (<span class="v">a</span>, <span class="v">b</span> ∈ ℤ, <span class="v">b</span> ≠ 0) biçimindeki sayılar; ℕ ⊂ ℤ ⊂ ℚ.</li>
+      <li>−<span class="fr"><span>3</span><span>4</span></span> = <span class="fr"><span>−3</span><span>4</span></span> = <span class="fr"><span>3</span><span>−4</span></span>; −2<span class="fr"><span>1</span><span>3</span></span> = −<span class="fr"><span>7</span><span>3</span></span>.</li>
+      <li>Sayı doğrusu: birimi payda kadar böl, pay kadar say.</li></ul></div>
+    <div class="kutu formul"><span class="et">4 · Ondalık gösterim</span>
+      <ul><li>Payı paydaya böl ya da paydayı 10, 100, 1000 yap.</li>
+      <li>Sade kesrin paydasında yalnız 2 ve 5 → sınırlı; başka asal → devirli.</li>
+      <li>0,<span style="text-decoration:overline">6</span> = <span class="fr"><span>2</span><span>3</span></span>, 0,8<span style="text-decoration:overline">3</span> = <span class="fr"><span>5</span><span>6</span></span>; 0,45 = <span class="fr"><span>9</span><span>20</span></span>.</li></ul></div>
+    <div class="kutu ipucu"><span class="et">5 · Karşılaştırma ve sıralama</span>
+      <ul><li>Pozitif &gt; 0 &gt; negatif.</li>
+      <li>Paydaları eşitle, payları eşitle, ondalığa çevir ya da 1'e/yarıma bak.</li>
+      <li>Negatiflerde yön ters: −<span class="fr"><span>2</span><span>3</span></span> &gt; −<span class="fr"><span>3</span><span>4</span></span>.</li>
+      <li>İki rasyonel arasında sonsuz rasyonel vardır.</li></ul></div>
+    <div class="kutu formul"><span class="et">6 · İşlemler ve problemler</span>
+      <ul><li>±: payda eşitle. ×: pay·pay, payda·payda. ÷: ikinciyi ters çevir, çarp.</li>
+      <li>Çokluğun kesri: <span class="m">1200 · <span class="fr"><span>3</span><span>4</span></span> = 900</span>.</li>
+      <li>"Kalanın" kesri sorulursa önce kalanı bul.</li>
+      <li>Fark = büyük − küçük: 7 − (−4) = 11.</li></ul></div>
+  </div>
+  <div class="kutu hata" style="margin-top:3mm"><span class="et">Yazılıda en sık yapılan hatalar</span>
+    <table class="tam sol" style="margin:1mm 0 0;font-size:8.8pt"><tr><th>Yanlış</th><th>Doğru</th><th>Yanlış</th><th>Doğru</th></tr><tr><td>−9 &gt; −2 ("9 büyük olduğu için")</td><td>−9 &lt; −2 (−9 sıfırdan daha uzakta, solda)</td><td>|−7| = −7</td><td>|−7| = 7</td></tr><tr><td>−3<sup>4</sup> = 81</td><td>−3<sup>4</sup> = −81; (−3)<sup>4</sup> = 81</td><td>5 − (−3) = 2</td><td>5 − (−3) = 5 + 3 = 8</td></tr><tr><td>−2<span class="fr"><span>1</span><span>3</span></span> = −2 + <span class="fr"><span>1</span><span>3</span></span></td><td>−2<span class="fr"><span>1</span><span>3</span></span> = −<span class="fr"><span>7</span><span>3</span></span></td><td><span class="fr"><span>21</span><span>28</span></span> devirlidir (28'de 7 var)</td><td>Önce sadeleştir: <span class="fr"><span>3</span><span>4</span></span> = 0,75 sınırlı</td></tr><tr><td><span class="fr"><span>1</span><span>2</span></span> + <span class="fr"><span>1</span><span>3</span></span> = <span class="fr"><span>2</span><span>5</span></span></td><td><span class="fr"><span>3</span><span>6</span></span> + <span class="fr"><span>2</span><span>6</span></span> = <span class="fr"><span>5</span><span>6</span></span></td><td>2 + 3 · (−4) = −20</td><td>Önce çarpma: 2 + (−12) = −10</td></tr></table>
+  </div>
+</section>
+
+<!-- ===================== DENEME ===================== -->
+<section class="deneme">
+  <div class="deneme-ust"><div><h2>Deneme Yazılısı</h2><div class="bilgi">7. Sınıf Matematik · 1. Dönem 1. Ortak Yazılı · Süre: 40 dk · 100 puan</div></div><div class="bilgi">Senaryo tarzı: açık uçlu<br>İşlemlerinizi gösteriniz.</div>
+    <div class="kim"><span>Adı Soyadı:</span><span>Sınıfı / No:</span><span>Puan:</span></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">1.</span> Bir köyde beş gün boyunca ölçülen en düşük hava sıcaklıkları: Pazartesi −3 °C, Salı 2 °C, Çarşamba −5 °C, Perşembe 0 °C, Cuma −1 °C.
+    <div class="sekil"><svg viewBox="0 0 430 46" width="430" font-family="Inter" font-size="12"><line x1="6" y1="16" x2="424" y2="16" stroke="#1d2a24" stroke-width="1.4"/><path d="M424,16 l-7,-4 v8z M6,16 l7,-4 v8z" fill="#1d2a24"/><line x1="24.0" y1="10" x2="24.0" y2="22" stroke="#1d2a24" stroke-width="1.3"/><line x1="66.4" y1="10" x2="66.4" y2="22" stroke="#1d2a24" stroke-width="1.3"/><line x1="108.9" y1="10" x2="108.9" y2="22" stroke="#1d2a24" stroke-width="1.3"/><line x1="151.3" y1="10" x2="151.3" y2="22" stroke="#1d2a24" stroke-width="1.3"/><line x1="193.8" y1="10" x2="193.8" y2="22" stroke="#1d2a24" stroke-width="1.3"/><line x1="236.2" y1="10" x2="236.2" y2="22" stroke="#1d2a24" stroke-width="1.3"/><line x1="278.7" y1="10" x2="278.7" y2="22" stroke="#1d2a24" stroke-width="1.3"/><line x1="321.1" y1="10" x2="321.1" y2="22" stroke="#1d2a24" stroke-width="1.3"/><line x1="363.6" y1="10" x2="363.6" y2="22" stroke="#1d2a24" stroke-width="1.3"/><line x1="406.0" y1="10" x2="406.0" y2="22" stroke="#1d2a24" stroke-width="1.3"/></svg></div>
+    <div class="alt-soru"><b class="h">a)</b> Sıcaklıkları yukarıdaki sayı doğrusunda gösteriniz (tam sayıları da yazınız). <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Sıcaklıkları küçükten büyüğe sıralayınız. <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Sıcaklığı 0 °C'ye en uzak olan gün hangisidir? Mutlak değer kullanarak açıklayınız. <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">d)</b> En sıcak gün ile en soğuk gün arasındaki sıcaklık farkı kaç °C'dir? <span class="puan">3 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">2.</span> Aşağıdaki işlemleri işlem önceliğine dikkat ederek yapınız.
+    <div class="alt-soru"><b class="h">a)</b> <span class="m">(−9) + 14 − (−6)</span> <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> <span class="m">(−2)<sup>3</sup> · (−1)<sup>7</sup> − (−3)<sup>2</sup></span> <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> <span class="m">(−36) : (−4) + 5 · (−3)</span> <span class="puan">4 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">3.</span> Mert'in banka hesabında 400 TL vardır. Hesabından 6 ay boyunca her ay 90 TL fatura otomatik olarak ödeniyor. Ardından Mert hesabına 2 kez 150'şer TL yatırıyor.
+    <div class="alt-soru"><b class="h">a)</b> Hesabın son durumunu veren işlemi tam sayılarla tek bir ifade olarak yazınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> 6 ay sonunda hesabın durumu nedir? Sonucu yorumlayınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Hesabın son durumu kaç TL'dir? <span class="puan">4 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">4.</span> Aşağıdaki sayı doğrusunda tam sayılar arası eş parçalara ayrılmıştır.
+    <div class="sekil"><svg viewBox="0 0 400 60" width="400" font-family="Inter" font-size="12"><line x1="6" y1="30" x2="394" y2="30" stroke="#1d2a24" stroke-width="1.4"/><path d="M394,30 l-7,-4 v8z M6,30 l7,-4 v8z" fill="#1d2a24"/><line x1="24.0" y1="24" x2="24.0" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="53.3" y1="26.5" x2="53.3" y2="33.5" stroke="#1d2a24" stroke-width="1"/><line x1="82.7" y1="26.5" x2="82.7" y2="33.5" stroke="#1d2a24" stroke-width="1"/><text x="24.0" y="50" text-anchor="middle" fill="#1d2a24">−2</text><line x1="112.0" y1="24" x2="112.0" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="141.3" y1="26.5" x2="141.3" y2="33.5" stroke="#1d2a24" stroke-width="1"/><line x1="170.7" y1="26.5" x2="170.7" y2="33.5" stroke="#1d2a24" stroke-width="1"/><text x="112.0" y="50" text-anchor="middle" fill="#1d2a24">−1</text><line x1="200.0" y1="24" x2="200.0" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="229.3" y1="26.5" x2="229.3" y2="33.5" stroke="#1d2a24" stroke-width="1"/><line x1="258.7" y1="26.5" x2="258.7" y2="33.5" stroke="#1d2a24" stroke-width="1"/><text x="200.0" y="50" text-anchor="middle" fill="#1d2a24">0</text><line x1="288.0" y1="24" x2="288.0" y2="36" stroke="#1d2a24" stroke-width="1.3"/><line x1="317.3" y1="26.5" x2="317.3" y2="33.5" stroke="#1d2a24" stroke-width="1"/><line x1="346.7" y1="26.5" x2="346.7" y2="33.5" stroke="#1d2a24" stroke-width="1"/><text x="288.0" y="50" text-anchor="middle" fill="#1d2a24">1</text><line x1="376.0" y1="24" x2="376.0" y2="36" stroke="#1d2a24" stroke-width="1.3"/><text x="376.0" y="50" text-anchor="middle" fill="#1d2a24">2</text><circle cx="82.7" cy="30" r="4.2" fill="#b93a32"/><text x="82.7" y="19" text-anchor="middle" fill="#b93a32" font-weight="700">A</text><circle cx="229.3" cy="30" r="4.2" fill="#2563a8"/><text x="229.3" y="19" text-anchor="middle" fill="#2563a8" font-weight="700">B</text><circle cx="346.7" cy="30" r="4.2" fill="#178a4e"/><text x="346.7" y="19" text-anchor="middle" fill="#178a4e" font-weight="700">C</text></svg></div>
+    <div class="alt-soru"><b class="h">a)</b> A, B ve C noktalarına karşılık gelen rasyonel sayıları yazınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> A ile C noktaları arasındaki uzaklık kaç birimdir? <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> A ile C arasında kalan tam sayıları yazınız. <span class="puan">3 p</span></div>
+    <div class="bosluk k"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">5.</span> Bir eczacı üç farklı şurup için günlük dozları litre cinsinden kesirle not etmiştir: <span class="fr"><span>7</span><span>8</span></span> L, <span class="fr"><span>5</span><span>12</span></span> L ve <span class="fr"><span>9</span><span>24</span></span> L. Eczanenin dijital ölçü kabı ise ondalık gösterim kullanmaktadır.
+    <div class="alt-soru"><b class="h">a)</b> Üç dozun ondalık gösterimlerini işlemlerinizi göstererek yazınız. <span class="puan">6 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Hangisinin ondalık gösterimi devirlidir? Paydanın asal çarpanlarıyla açıklayınız. <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Ölçü kabında görülen 0,35 L ve −2,25 °C değerlerini en sade kesir olarak yazınız. <span class="puan">3 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">6.</span> Bir buz pistinde dört farklı noktada ölçülen buz sıcaklıkları (°C): <span class="m">−0,6 &nbsp;;&nbsp; −<span class="fr"><span>2</span><span>3</span></span> &nbsp;;&nbsp; −<span class="fr"><span>5</span><span>8</span></span> &nbsp;;&nbsp; −0,65</span>
+    <div class="alt-soru"><b class="h">a)</b> Sıcaklıkları küçükten büyüğe sıralayınız. Yönteminizi gösteriniz. <span class="puan">6 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> En sıcak nokta hangisidir? <span class="puan">2 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> <span class="m"><span class="fr"><span>1</span><span>4</span></span></span> ile <span class="m"><span class="fr"><span>1</span><span>3</span></span></span> arasında bulunan bir rasyonel sayı yazınız. Nasıl bulduğunuzu açıklayınız. <span class="puan">4 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">7.</span> Aşağıdaki işlemleri yapınız. Sonuçları en sade biçimde yazınız.
+    <div class="alt-soru"><b class="h">a)</b> <span class="m"><span class="fr"><span>3</span><span>4</span></span> + <span class="fr"><span>5</span><span>6</span></span></span> <span class="puan">3 p</span> &nbsp;&nbsp;&nbsp; <b class="h">b)</b> <span class="m">(−<span class="fr"><span>2</span><span>5</span></span>) · <span class="fr"><span>15</span><span>8</span></span></span> <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> <span class="m">(<span class="fr"><span>1</span><span>2</span></span> − <span class="fr"><span>4</span><span>3</span></span>) : (−<span class="fr"><span>5</span><span>6</span></span>)</span> <span class="puan">4 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">8.</span> Zeynep'in 2400 TL birikimi vardır. Zeynep bu paranın <span class="fr"><span>3</span><span>8</span></span>'ini yeni bir spor ayakkabıya, kalan paranın <span class="fr"><span>2</span><span>5</span></span>'ini de kitaplara harcıyor.
+    <div class="alt-soru"><b class="h">a)</b> Spor ayakkabıya kaç TL harcamıştır? <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Kitaplara kaç TL harcamıştır? <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Kalan para, birikimin kaçta kaçıdır? Kesir ve ondalık gösterimle yazınız. <span class="puan">4 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">9.</span> Bir dondurucunun iç sıcaklığı −3,2 °C'dir. Kapak açık kaldığında sıcaklık 6,25 °C artıyor; kapak kapatıldıktan bir süre sonra ise 4,5 °C azalıyor.
+    <div class="alt-soru"><b class="h">a)</b> Dondurucunun son sıcaklığını işlemlerinizi göstererek bulunuz. <span class="puan">6 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Son sıcaklık başlangıç sıcaklığına göre kaç °C artmış ya da azalmıştır? <span class="puan">4 p</span></div>
+    <div class="bosluk"></div></div>
+</section>
+
+<!-- ===================== CEVAP ANAHTARI ===================== -->
+<section class="anahtar">
+  <div class="konu-bas"><div class="no">✓</div><div class="ad"><h2>Cevap Anahtarı ve Çözümler</h2><div class="kod">Deneme yazılısının adım adım çözümü ve puanlama</div></div></div>
+
+  <div class="dsoru"><span class="no">1.</span> <span class="puan">12 p</span>
+    <div class="sekil"><svg viewBox="0 0 430 54" width="430" font-family="Inter" font-size="12"><line x1="6" y1="26" x2="424" y2="26" stroke="#1d2a24" stroke-width="1.4"/><path d="M424,26 l-7,-4 v8z M6,26 l7,-4 v8z" fill="#1d2a24"/><line x1="24.0" y1="20" x2="24.0" y2="32" stroke="#1d2a24" stroke-width="1.3"/><text x="24.0" y="46" text-anchor="middle" fill="#1d2a24">−6</text><line x1="66.4" y1="20" x2="66.4" y2="32" stroke="#1d2a24" stroke-width="1.3"/><text x="66.4" y="46" text-anchor="middle" fill="#1d2a24">−5</text><line x1="108.9" y1="20" x2="108.9" y2="32" stroke="#1d2a24" stroke-width="1.3"/><text x="108.9" y="46" text-anchor="middle" fill="#1d2a24">−4</text><line x1="151.3" y1="20" x2="151.3" y2="32" stroke="#1d2a24" stroke-width="1.3"/><text x="151.3" y="46" text-anchor="middle" fill="#1d2a24">−3</text><line x1="193.8" y1="20" x2="193.8" y2="32" stroke="#1d2a24" stroke-width="1.3"/><text x="193.8" y="46" text-anchor="middle" fill="#1d2a24">−2</text><line x1="236.2" y1="20" x2="236.2" y2="32" stroke="#1d2a24" stroke-width="1.3"/><text x="236.2" y="46" text-anchor="middle" fill="#1d2a24">−1</text><line x1="278.7" y1="20" x2="278.7" y2="32" stroke="#1d2a24" stroke-width="1.3"/><text x="278.7" y="46" text-anchor="middle" fill="#1d2a24">0</text><line x1="321.1" y1="20" x2="321.1" y2="32" stroke="#1d2a24" stroke-width="1.3"/><text x="321.1" y="46" text-anchor="middle" fill="#1d2a24">1</text><line x1="363.6" y1="20" x2="363.6" y2="32" stroke="#1d2a24" stroke-width="1.3"/><text x="363.6" y="46" text-anchor="middle" fill="#1d2a24">2</text><line x1="406.0" y1="20" x2="406.0" y2="32" stroke="#1d2a24" stroke-width="1.3"/><text x="406.0" y="46" text-anchor="middle" fill="#1d2a24">3</text><circle cx="66.4" cy="26" r="4.2" fill="#2563a8"/><text x="66.4" y="15" text-anchor="middle" fill="#2563a8" font-weight="700">Ça</text><circle cx="151.3" cy="26" r="4.2" fill="#178a4e"/><text x="151.3" y="15" text-anchor="middle" fill="#178a4e" font-weight="700">Pt</text><circle cx="236.2" cy="26" r="4.2" fill="#178a4e"/><text x="236.2" y="15" text-anchor="middle" fill="#178a4e" font-weight="700">Cu</text><circle cx="278.7" cy="26" r="4.2" fill="#1d2a24"/><text x="278.7" y="15" text-anchor="middle" fill="#1d2a24" font-weight="700">Pe</text><circle cx="363.6" cy="26" r="4.2" fill="#b93a32"/><text x="363.6" y="15" text-anchor="middle" fill="#b93a32" font-weight="700">Sa</text></svg></div>
+    <div class="adim"><span class="n">a</span><div>Noktalar yukarıdaki gibi işaretlenir. <b>3 p</b> &nbsp;&nbsp; <b>b)</b> <span class="m">−5 &lt; −3 &lt; −1 &lt; 0 &lt; 2</span> <b>3 p</b></div></div>
+    <div class="adim"><span class="n">c</span><div>|−3| = 3, |2| = 2, |−5| = 5, |0| = 0, |−1| = 1. En büyüğü 5 → <b>Çarşamba</b>. <b>3 p</b></div></div>
+    <div class="adim"><span class="n">d</span><div>En sıcak 2 °C (Salı), en soğuk −5 °C (Çarşamba): <span class="m">2 − (−5) = 2 + 5 = 7</span> °C. <b>3 p</b> <span class="cevap" style="margin:0 0 0 1.5mm">b) −5, −3, −1, 0, 2 · c) Çarşamba · d) 7 °C</span></div></div>
+  </div>
+
+  <div class="dsoru"><span class="no">2.</span> <span class="puan">12 p</span>
+    <div class="adim"><span class="n">a</span><div><span class="m">(−9) + 14 = 5</span>; <span class="m">5 − (−6) = 5 + 6 = 11</span> <b>4 p</b></div></div>
+    <div class="adim"><span class="n">b</span><div>Üsler: <span class="m">(−2)<sup>3</sup> = −8</span>, <span class="m">(−1)<sup>7</sup> = −1</span>, <span class="m">(−3)<sup>2</sup> = 9</span>. Çarpma: <span class="m">(−8)·(−1) = 8</span>. Sonuç: <span class="m">8 − 9 = −1</span> <b>4 p</b> (üsler 2 p, sonuç 2 p)</div></div>
+    <div class="adim"><span class="n">c</span><div><span class="m">(−36):(−4) = 9</span>, <span class="m">5·(−3) = −15</span>; <span class="m">9 + (−15) = −6</span> <b>4 p</b> <span class="cevap" style="margin:0 0 0 1.5mm">a) 11 · b) −1 · c) −6</span></div></div>
+  </div>
+
+  <div class="dsoru"><span class="no">3.</span> <span class="puan">12 p</span>
+    <div class="adim"><span class="n">a</span><div><span class="m">400 + 6 · (−90) + 2 · 150</span> <b>4 p</b></div></div>
+    <div class="adim"><span class="n">b</span><div><span class="m">400 + (−540) = −140</span> TL. Hesap 140 TL eksidedir; Mert bankaya 140 TL borçludur. <b>4 p</b> (işlem 2 p, yorum 2 p)</div></div>
+    <div class="adim"><span class="n">c</span><div><span class="m">−140 + 2·150 = −140 + 300 = 160</span> TL <b>4 p</b> &nbsp; <span class="cevap" style="margin:0">b) −140 TL · c) 160 TL</span></div></div>
+  </div>
+
+  <div class="dsoru"><span class="no">4.</span> <span class="puan">10 p</span>
+    <div class="adim"><span class="n">a</span><div>Bir birim 3 eş parça, bir parça <span class="fr"><span>1</span><span>3</span></span>. A: sola 4 parça → <span class="m">−<span class="fr"><span>4</span><span>3</span></span></span>; B: sağa 1 parça → <span class="m"><span class="fr"><span>1</span><span>3</span></span></span>; C: sağa 5 parça → <span class="m"><span class="fr"><span>5</span><span>3</span></span></span>. <b>4 p</b></div></div>
+    <div class="adim"><span class="n">b</span><div>A'dan C'ye <span class="m">4 + 5 = 9</span> parça: <span class="m"><span class="fr"><span>9</span><span>3</span></span> = 3</span> birim. (ya da <span class="m"><span class="fr"><span>5</span><span>3</span></span> − (−<span class="fr"><span>4</span><span>3</span></span>) = <span class="fr"><span>9</span><span>3</span></span> = 3</span>) <b>3 p</b></div></div>
+    <div class="adim"><span class="n">c</span><div><span class="m">−<span class="fr"><span>4</span><span>3</span></span> = −1<span class="fr"><span>1</span><span>3</span></span></span>, <span class="m"><span class="fr"><span>5</span><span>3</span></span> = 1<span class="fr"><span>2</span><span>3</span></span></span> → arada −1, 0, 1. <b>3 p</b> <span class="cevap" style="margin:0 0 0 1.5mm">a) A = −4/3, B = 1/3, C = 5/3 · b) 3 birim · c) −1, 0, 1</span></div></div>
+  </div>
+
+  <div class="dsoru"><span class="no">5.</span> <span class="puan">12 p</span>
+    <div class="adim"><span class="n">a</span><div><span class="m"><span class="fr"><span>7</span><span>8</span></span> = <span class="fr"><span>875</span><span>1000</span></span> = 0,875</span> &nbsp;·&nbsp; <span class="m">5 : 12 = 0,41666… = 0,41<span style="text-decoration:overline">6</span></span> &nbsp;·&nbsp; <span class="m"><span class="fr"><span>9</span><span>24</span></span> = <span class="fr"><span>3</span><span>8</span></span> = 0,375</span> <b>6 p</b> (her biri 2 p)</div></div>
+    <div class="adim"><span class="n">b</span><div>8 = 2·2·2 → sınırlı. 12 = 2·2·3; 3 çarpanı olduğundan <b><span class="fr"><span>5</span><span>12</span></span> devirli</b>. (<span class="fr"><span>9</span><span>24</span></span> = <span class="fr"><span>3</span><span>8</span></span> sınırlıdır.) <b>3 p</b></div></div>
+    <div class="adim"><span class="n">c</span><div><span class="m">0,35 = <span class="fr"><span>35</span><span>100</span></span> = <span class="fr"><span>7</span><span>20</span></span></span> &nbsp;·&nbsp; <span class="m">−2,25 = −<span class="fr"><span>225</span><span>100</span></span> = −<span class="fr"><span>9</span><span>4</span></span></span> <b>3 p</b> <span class="cevap" style="margin:0 0 0 1.5mm">a) 0,875 · 0,41<span style="text-decoration:overline">6</span> · 0,375 · b) 5/12 · c) 7/20 ve −9/4</span></div></div>
+  </div>
+
+  <div class="dsoru"><span class="no">6.</span> <span class="puan">12 p</span>
+    <div class="adim"><span class="n">a</span><div>Ondalığa çevir: <span class="m">−<span class="fr"><span>2</span><span>3</span></span> = −0,666…</span>, <span class="m">−<span class="fr"><span>5</span><span>8</span></span> = −0,625</span>. Mutlak değeri büyük olan küçüktür: <span class="m">−<span class="fr"><span>2</span><span>3</span></span> &lt; −0,65 &lt; −<span class="fr"><span>5</span><span>8</span></span> &lt; −0,6</span> <b>6 p</b></div></div>
+    <div class="adim"><span class="n">b</span><div>En büyük sayı −0,6 → bu nokta en sıcaktır. <b>2 p</b></div></div>
+    <div class="adim"><span class="n">c</span><div>Genişlet: <span class="m"><span class="fr"><span>1</span><span>4</span></span> = <span class="fr"><span>6</span><span>24</span></span></span>, <span class="m"><span class="fr"><span>1</span><span>3</span></span> = <span class="fr"><span>8</span><span>24</span></span></span>. Arada <span class="m"><span class="fr"><span>7</span><span>24</span></span></span> vardır. (0,3 gibi başka doğru cevaplar da kabul edilir.) <b>4 p</b> <span class="cevap" style="margin:0 0 0 1.5mm">a) −2/3 &lt; −0,65 &lt; −5/8 &lt; −0,6 · b) −0,6 °C · c) 7/24 (örnek)</span></div></div>
+  </div>
+
+  <div class="dsoru"><span class="no">7.</span> <span class="puan">10 p</span>
+    <div class="adim"><span class="n">a</span><div><span class="m"><span class="fr"><span>9</span><span>12</span></span> + <span class="fr"><span>10</span><span>12</span></span> = <span class="fr"><span>19</span><span>12</span></span> = 1<span class="fr"><span>7</span><span>12</span></span></span> <b>3 p</b></div></div>
+    <div class="adim"><span class="n">b</span><div>Sadeleştir: 15 ile 5 → 3 ve 1; 2 ile 8 → 1 ve 4: <span class="m">−<span class="fr"><span>1·3</span><span>1·4</span></span> = −<span class="fr"><span>3</span><span>4</span></span></span> <b>3 p</b></div></div>
+    <div class="adim"><span class="n">c</span><div>Parantez: <span class="m"><span class="fr"><span>3</span><span>6</span></span> − <span class="fr"><span>8</span><span>6</span></span> = −<span class="fr"><span>5</span><span>6</span></span></span>. Bölme: <span class="m">(−<span class="fr"><span>5</span><span>6</span></span>) : (−<span class="fr"><span>5</span><span>6</span></span>) = 1</span> <b>4 p</b> <span class="cevap" style="margin:0 0 0 1.5mm">a) 19/12 · b) −3/4 · c) 1</span></div></div>
+  </div>
+
+  <div class="dsoru"><span class="no">8.</span> <span class="puan">10 p</span>
+    <div class="adim"><span class="n">a</span><div><span class="m">2400 · <span class="fr"><span>3</span><span>8</span></span> = 300 · 3 = 900</span> TL. Kalan: <span class="m">2400 − 900 = 1500</span> TL. <b>3 p</b></div></div>
+    <div class="adim"><span class="n">b</span><div><span class="m">1500 · <span class="fr"><span>2</span><span>5</span></span> = 300 · 2 = 600</span> TL. <b>3 p</b></div></div>
+    <div class="adim"><span class="n">c</span><div>Kalan: <span class="m">1500 − 600 = 900</span> TL. <span class="m"><span class="fr"><span>900</span><span>2400</span></span> = <span class="fr"><span>3</span><span>8</span></span> = 0,375</span> <b>4 p</b> <span class="cevap" style="margin:0 0 0 1.5mm">a) 900 TL · b) 600 TL · c) 3/8 = 0,375</span></div></div>
+  </div>
+
+  <div class="dsoru"><span class="no">9.</span> <span class="puan">10 p</span>
+    <div class="adim"><span class="n">a</span><div>Artış +, azalış −: <span class="m">−3,2 + 6,25 = 3,05</span>; <span class="m">3,05 − 4,5 = −1,45</span> °C <b>6 p</b></div></div>
+    <div class="adim"><span class="n">b</span><div>Değişim = son − ilk: <span class="m">−1,45 − (−3,2) = −1,45 + 3,2 = 1,75</span>. Sıcaklık başlangıca göre <b>1,75 °C artmıştır</b>. (Kontrol: <span class="m">6,25 − 4,5 = 1,75</span>) <b>4 p</b> <span class="cevap" style="margin:0 0 0 1.5mm">a) −1,45 °C · b) 1,75 °C artmıştır</span></div></div>
+  </div>
+  <p class="not-sat">Puanlama notu: Sonuç yanlış olsa bile doğru yöntem ve işlem basamakları için kısmi puan verilir. Bu deneme MEB 2026-2027 konu-soru dağılım tablosundaki öğrenme çıktılarına göre özgün olarak hazırlanmıştır; resmî sınav sorusu değildir.</p>
+</section>

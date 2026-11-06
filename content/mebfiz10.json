@@ -1,0 +1,56 @@
+{
+ "sinif": 10,
+ "ders": "FİZİK",
+ "ders_dosya": "Fizik",
+ "ikon": "Φ",
+ "ders_alt": "MEB ÖRNEK SORULARI VE ÇÖZÜMLERİ",
+ "alt": "1. Dönem 1. Yazılı · Yazılıya Hazırlanıyorum",
+ "dosya_ad": "10-Sinif-Fizik-MEB-Ornek-Sorular-ve-Cozumleri",
+ "ust": "10. SINIF FİZİK · MEB ÖRNEK SORULARI VE ÇÖZÜMLERİ",
+ "baslik": "10. Sınıf Fizik MEB Örnek Soruları ve Çözümleri",
+ "kapak_alt": "Sorular: MEB Ortaöğretim Genel Müdürlüğü, Yazılıya Hazırlanıyorum (1. Dönem - 1. Yazılı, 2026-2027). Çözümler: OYSS Yazılı Koçum.",
+ "kutular": [
+  [
+   "MEB'in soruları",
+   "Bakanlığın 2026-2027 örnek soruları, eksiksiz."
+  ],
+  [
+   "Adım adım çözüm",
+   "Her adımın nedeni, yön ve birim."
+  ],
+  [
+   "Puanlama",
+   "MEB puanlamasına göre neyi yazarsan kaç puan."
+  ]
+ ],
+ "konular": [
+  {
+   "ad": "Soru 1 · Ağaçlar ve sabit hızlı araç",
+   "kod": "FİZ.10.1.1"
+  },
+  {
+   "ad": "Soru 2 · Yetişme: K ve L dronları",
+   "kod": "FİZ.10.1.1"
+  },
+  {
+   "ad": "Soru 3 · S–T–R: yavaşlayan ve hızlanan araç",
+   "kod": "FİZ.10.1.2"
+  },
+  {
+   "ad": "Soru 4 · Tramvay deneme sürüşleri",
+   "kod": "FİZ.10.1.2"
+  },
+  {
+   "ad": "Soru 5 · Düşüş kulesi",
+   "kod": "FİZ.10.1.2"
+  },
+  {
+   "ad": "Soru 6–7 · Motosiklet-otomobil, devrilen ağaç ve fren",
+   "kod": "FİZ.10.1.3"
+  },
+  {
+   "ad": "Kullanılan formüller",
+   "kod": ""
+  }
+ ]
+}

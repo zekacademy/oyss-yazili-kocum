@@ -1,0 +1,823 @@
+<!-- ================= KONU 1 ================= -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">1</div><div class="ad"><h2>İki Nicel Değişkenli Veri ve Serpme Diyagramı</h2><div class="kod">MAT.11.1.1 · İki nicel değişkenli veri ile çalışabilme ve ilişkililiğe dayalı karar verebilme</div></div></div>
+
+  <p>Bir dondurmacı düşün: sıcak günlerde daha çok dondurma sattığını <b>hisseder</b>. Ama “hissetmek” yetmez; bunu <b>veriyle</b> göstermek ister. Her gün öğle sıcaklığını ve satılan dondurma sayısını not eder. Böylece her gün için <b>iki sayı</b> elde eder. İşte bu bölümde, iki sayısal değişken arasında bir ilişki olup olmadığını nasıl araştıracağını, verileri nasıl çizeceğini ve ilişkiyi nasıl yorumlayacağını sıfırdan öğreneceksin.</p>
+
+  <h3>Nicel değişken ve ölçü birimi</h3>
+  <div class="kutu tanim"><span class="et">Tanım</span>
+    <p><b>Değişken:</b> Kişiden kişiye, günden güne değişebilen özellik.<br>
+    <b>Nicel (sayısal) değişken:</b> Ölçülerek ya da sayılarak elde edilen, sayı ile ifade edilen değişkendir. Bir <b>ölçü birimi</b> vardır: boy (cm), süre (dakika), sıcaklık (°C), kitap sayısı (adet)...<br>
+    <b>Nitel (kategorik) değişken:</b> Sayı değil, kategori bildirir: göz rengi, en sevilen ders, ulaşım türü...</p>
+  </div>
+  <table class="tam sol">
+    <tr><th>Değişken</th><th>Türü</th><th>Ölçü birimi / nasıl elde edilir?</th></tr>
+    <tr><td>Günlük ekran süresi</td><td>Nicel</td><td>dakika · telefonun ekran süresi raporundan</td></tr>
+    <tr><td>Bir haftada koşulan mesafe</td><td>Nicel</td><td>km · akıllı saat veya uygulama kaydı</td></tr>
+    <tr><td>Deneme sınavı net sayısı</td><td>Nicel</td><td>net · sınav sonuç belgesinden</td></tr>
+    <tr><td>Tuttuğu takım</td><td>Nitel</td><td>Birimi yok (kategori)</td></tr>
+  </table>
+
+  <h3>İyi bir araştırma sorusu nasıl yazılır?</h3>
+  <p>İki nicel değişken arasındaki ilişkiyi araştırmak için soru genelde şu kalıpla yazılır:</p>
+  <div class="blok">“[Grup]’taki [birimlerin] [1. nicel değişken] ile [2. nicel değişken] arasında bir ilişki var mıdır?”</div>
+  <div class="kutu formul"><span class="et">Araştırma sorusu ölçütleri</span>
+    <ul>
+      <li><b>Amaç açık</b> olmalı: neyi merak ettiğin anlaşılmalı.</li>
+      <li><b>İlgilenilen grup (evren) belli</b> olmalı: “gençler” değil, “Konya’daki bir lisenin 11. sınıf öğrencileri”.</li>
+      <li><b>İki değişken açıkça görülmeli</b> ve ikisi de <b>nicel</b> olmalı.</li>
+      <li><b>Değişkenlik</b> olmalı: herkesin aynı cevabı verdiği bir şey araştırılmaz.</li>
+      <li><b>Veri toplanarak cevaplanabilmeli</b> ve grup ulaşılabilir (araştırmaya imkân veren) büyüklükte olmalı.</li>
+    </ul>
+  </div>
+  <div class="kutu hata"><span class="et">Sık yapılan hata</span>
+    <p>“Öğrenciler günde kaç saat uyur?” bir araştırma sorusudur ama <b>tek değişkenlidir</b>; ilişki sormaz. “Öğrencilerin en sevdiği spor ile boyu arasında ilişki var mı?” sorusunda ise “en sevdiği spor” <b>nitel</b>dir, bu konuya uygun değildir.</p>
+  </div>
+
+  <h3>Serpme diyagramı (saçılım grafiği)</h3>
+  <p>İki nicel değişkenin verisini göstermek için <b>serpme diyagramı</b> kullanılır. Her birey (her gün, her öğrenci...) koordinat düzleminde <b>bir nokta</b> olur: yatay eksende 1. değişken, dikey eksende 2. değişken.</p>
+  <div class="kutu formul"><span class="et">Serpme diyagramı çizme adımları</span>
+    <ul>
+      <li>Eksenlere <b>değişkenin adını ve birimini</b> yaz (ör. “Öğle sıcaklığı (°C)”).</li>
+      <li>Her eksende <b>eşit aralıklı</b> bir ölçek seç; verinin en küçük ve en büyük değerini kapsasın. Eksen 0’dan başlamak zorunda değildir.</li>
+      <li>Her veri çiftini (<span class="v">x</span>, <span class="v">y</span>) bir nokta olarak işaretle. <b>Noktaları birleştirme!</b></li>
+    </ul>
+  </div>
+
+  <h3>Ortalama çizgileri ve dört bölge</h3>
+  <p>Noktaların genel eğilimini sayıyla ifade etmek için önce iki değişkenin <b>aritmetik ortalamasını</b> buluruz:</p>
+  <div class="blok"><span class="v">x̄</span> = <span class="fr"><span><span class="v">x</span> değerlerinin toplamı</span><span>veri sayısı</span></span> &nbsp;&nbsp;&nbsp; <span class="v">ȳ</span> = <span class="fr"><span><span class="v">y</span> değerlerinin toplamı</span><span>veri sayısı</span></span></div>
+  <p><span class="v">x</span> = <span class="v">x̄</span> noktasından <b>dikey</b>, <span class="v">y</span> = <span class="v">ȳ</span> noktasından <b>yatay</b> bir çizgi çizilir. Bu iki <b>ortalama çizgisi</b> diyagramı dört bölgeye ayırır: <b>sağ üst, sol üst, sol alt, sağ alt</b>.</p>
+  <div class="ikili">
+    <div>
+      <ul>
+        <li><b>Sağ üst</b>: iki değişken de ortalamanın üstünde.</li>
+        <li><b>Sol alt</b>: iki değişken de ortalamanın altında.</li>
+        <li>Bu iki bölge “<b>birlikte artma</b>” yönünü destekler.</li>
+        <li><b>Sol üst</b> ve <b>sağ alt</b>: biri ortalamanın üstünde, diğeri altında; “<b>biri artarken diğeri azalır</b>” yönünü destekler.</li>
+      </ul>
+    </div>
+    <div class="kutu formul" style="margin-top:0"><span class="et">Bölgelere göre sayım oranı (BSO)</span>
+      <div class="blok" style="font-size:.98em">BSO = <span class="fr"><span>(sağ üst + sol alt) − (sol üst + sağ alt)</span><span>toplam nokta sayısı</span></span></div>
+      <p style="font-size:.92em">Ortalama çizgisinin <b>tam üzerindeki</b> noktalar hiçbir bölgeye sayılmaz, ama paydadaki toplam nokta sayısına dahildir.</p>
+    </div>
+  </div>
+
+  <h3>İlişkinin yönü ve gücü</h3>
+  <div class="sekil"><div style="display:flex;gap:6mm;justify-content:center"><svg viewBox="0 0 150 118" width="150" xmlns="http://www.w3.org/2000/svg"><rect x="12" y="8" width="130" height="84" fill="#f4fbf7" stroke="#d5e2da"/><line x1="12" y1="92" x2="142" y2="92" stroke="#1d2a24" stroke-width="1.2"/><line x1="12" y1="8" x2="12" y2="92" stroke="#1d2a24" stroke-width="1.2"/><circle cx="22.4" cy="81.9" r="2.8" fill="#178a4e"/><circle cx="38.0" cy="73.5" r="2.8" fill="#178a4e"/><circle cx="51.0" cy="68.5" r="2.8" fill="#178a4e"/><circle cx="66.6" cy="54.2" r="2.8" fill="#178a4e"/><circle cx="77.0" cy="50.0" r="2.8" fill="#178a4e"/><circle cx="90.0" cy="43.3" r="2.8" fill="#178a4e"/><circle cx="105.6" cy="33.2" r="2.8" fill="#178a4e"/><circle cx="118.6" cy="24.8" r="2.8" fill="#178a4e"/><circle cx="131.6" cy="16.4" r="2.8" fill="#178a4e"/><text x="77.0" y="110" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24" font-weight="700">Pozitif · güçlü</text></svg><svg viewBox="0 0 150 118" width="150" xmlns="http://www.w3.org/2000/svg"><rect x="12" y="8" width="130" height="84" fill="#f4fbf7" stroke="#d5e2da"/><line x1="12" y1="92" x2="142" y2="92" stroke="#1d2a24" stroke-width="1.2"/><line x1="12" y1="8" x2="12" y2="92" stroke="#1d2a24" stroke-width="1.2"/><circle cx="22.4" cy="33.2" r="2.8" fill="#178a4e"/><circle cx="38.0" cy="20.6" r="2.8" fill="#178a4e"/><circle cx="51.0" cy="45.8" r="2.8" fill="#178a4e"/><circle cx="66.6" cy="31.5" r="2.8" fill="#178a4e"/><circle cx="77.0" cy="54.2" r="2.8" fill="#178a4e"/><circle cx="90.0" cy="41.6" r="2.8" fill="#178a4e"/><circle cx="105.6" cy="65.1" r="2.8" fill="#178a4e"/><circle cx="118.6" cy="51.7" r="2.8" fill="#178a4e"/><circle cx="131.6" cy="73.5" r="2.8" fill="#178a4e"/><text x="77.0" y="110" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24" font-weight="700">Negatif · orta</text></svg><svg viewBox="0 0 150 118" width="150" xmlns="http://www.w3.org/2000/svg"><rect x="12" y="8" width="130" height="84" fill="#f4fbf7" stroke="#d5e2da"/><line x1="12" y1="92" x2="142" y2="92" stroke="#1d2a24" stroke-width="1.2"/><line x1="12" y1="8" x2="12" y2="92" stroke="#1d2a24" stroke-width="1.2"/><circle cx="25.0" cy="50.0" r="2.8" fill="#178a4e"/><circle cx="38.0" cy="79.4" r="2.8" fill="#178a4e"/><circle cx="51.0" cy="24.8" r="2.8" fill="#178a4e"/><circle cx="64.0" cy="62.6" r="2.8" fill="#178a4e"/><circle cx="77.0" cy="37.4" r="2.8" fill="#178a4e"/><circle cx="90.0" cy="75.2" r="2.8" fill="#178a4e"/><circle cx="103.0" cy="20.6" r="2.8" fill="#178a4e"/><circle cx="116.0" cy="54.2" r="2.8" fill="#178a4e"/><circle cx="129.0" cy="66.8" r="2.8" fill="#178a4e"/><text x="77.0" y="110" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24" font-weight="700">İlişki yok</text></svg></div></div>
+  <table class="tam sol">
+    <tr><th>Gözlem</th><th>Yorum</th></tr>
+    <tr><td>Noktalar soldan sağa <b>yükselen</b> bir eğilim gösterir; BSO <b>pozitif</b>.</td><td><b>Pozitif yönlü</b> ilişki: biri artarken diğeri de artma eğiliminde.</td></tr>
+    <tr><td>Noktalar soldan sağa <b>alçalan</b> bir eğilim gösterir; BSO <b>negatif</b>.</td><td><b>Negatif yönlü</b> ilişki: biri artarken diğeri azalma eğiliminde.</td></tr>
+    <tr><td>Noktalar bir doğrunun çevresinde <b>dar bir şeritte</b> toplanır; |BSO| 1’e yakın.</td><td><b>Güçlü</b> ilişki.</td></tr>
+    <tr><td>Noktalar geniş bir alana <b>dağınık</b>; BSO 0’a yakın.</td><td><b>Zayıf</b> ilişki ya da <b>ilişki yok</b>.</td></tr>
+  </table>
+  <div class="kutu ipucu"><span class="et">Pratik rehber</span>
+    <p>BSO −1 ile 1 arasındadır. Yaklaşık olarak: |BSO| &lt; 0,3 ise <b>zayıf</b>, 0,3 ≤ |BSO| &lt; 0,7 ise <b>orta</b>, |BSO| ≥ 0,7 ise <b>güçlü</b> denebilir. BSO kaba bir ölçüdür; yorum yaparken mutlaka <b>diyagramın görünüşüne</b> de bak (noktalar dar bir şeritte mi, dağınık mı?).</p>
+  </div>
+  <div class="kutu dikkat"><span class="et">Dikkat</span>
+    <p>Yön ≠ güç. “Negatif ilişki” zayıf ilişki demek <b>değildir</b>; −0,9 gibi bir değer çok güçlü bir negatif ilişkiyi gösterir. İşaret yönü, büyüklük gücü anlatır.</p>
+  </div>
+
+  <h3>Çözümlü örnekler</h3>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Araştırma sorusu · Ölçütler</span></div>
+      <p>Bir okulun bilim kulübünde üç araştırma sorusu öneriliyor:</p>
+      <div class="alt-soru"><b class="h">(I)</b> İnsanların sevdiği müzik türü ile ders başarısı arasında ilişki var mıdır?</div>
+      <div class="alt-soru"><b class="h">(II)</b> Okulumuzdaki 11. sınıf öğrencilerinin günlük ekran süreleri (dakika) ile haftalık spor süreleri (saat) arasında ilişki var mıdır?</div>
+      <div class="alt-soru"><b class="h">(III)</b> Gençler kaç saat uyur?</div>
+      <p>Hangi soru ölçütlerin tamamını sağlar? Sağlamayanların eksiklerini belirtip düzeltiniz.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>(II)</b>: grup belli (okuldaki 11. sınıflar), iki değişken açık ve ikisi de nicel, birimleri var, veri toplanabilir. <span class="ok">Tüm ölçütleri sağlar.</span></div></div>
+      <div class="adim"><span class="n">2</span><div><b>(I)</b>: “insanlar” grubu belirsiz ve ulaşılamayacak kadar büyük; “müzik türü” <b>nitel</b>; “ders başarısı” nasıl ölçüleceği belirsiz. Düzeltme: “Okulumuzdaki 10. sınıf öğrencilerinin günde müzik dinleme süreleri (dakika) ile 1. dönem matematik puanları arasında ilişki var mıdır?”</div></div>
+      <div class="adim"><span class="n">3</span><div><b>(III)</b>: tek değişken var (ilişki sorulmuyor), grup belirsiz. Düzeltme: “Okulumuzdaki 9. sınıf öğrencilerinin günlük uyku süreleri (saat) ile sabah ilk derse geç kalma sayıları (bir aydaki) arasında ilişki var mıdır?”</div></div>
+      <span class="cevap">Yalnızca (II) uygundur; (I) ve (III) yukarıdaki gibi düzeltilir.</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Değişken · Birim · Ölçme yolu</span></div>
+      <p>“Bir pazar yerindeki domates tezgâhlarında domatesin kilogram fiyatı ile tezgâhın bir günde sattığı domates miktarı arasında ilişki var mıdır?” sorusundaki değişkenleri, türlerini, birimlerini ve nasıl ölçüleceklerini yazınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>1. değişken: <b>domatesin kilogram fiyatı</b> → nicel, birimi <b>TL/kg</b>. Her tezgâhın etiketinden aynı saatte okunur.</div></div>
+      <div class="adim"><span class="n">2</span><div>2. değişken: <b>bir günde satılan domates</b> → nicel, birimi <b>kg</b>. Gün başında ve sonunda tezgâhtaki domates tartılır, fark alınır (ya da satıcının tartı kayıtları kullanılır).</div></div>
+      <div class="adim"><span class="n">3</span><div>Grup: o pazar yerindeki domates tezgâhları. Her tezgâh, serpme diyagramında bir nokta olacaktır.</div></div>
+      <span class="cevap">Fiyat (TL/kg) ve satış miktarı (kg): iki nicel değişken</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Gerçek yaşam</span></div>
+      <p>Okulun bahar şenliğindeki limonata standında 10 gün boyunca öğle sıcaklığı ve o gün satılan limonata sayısı kaydedilmiştir.</p>
+      <table class="tam">
+        <tr><th>Gün</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
+        <tr><th>Sıcaklık (°C)</th><td>18</td><td>19</td><td>21</td><td>22</td><td>24</td><td>26</td><td>28</td><td>29</td><td>31</td><td>32</td></tr>
+        <tr><th>Limonata (bardak)</th><td>24</td><td>30</td><td>26</td><td>44</td><td>34</td><td>36</td><td>48</td><td>42</td><td>56</td><td>60</td></tr>
+      </table>
+      <div class="alt-soru"><b class="h">a)</b> Verilerin serpme diyagramını çiziniz.</div>
+      <div class="alt-soru"><b class="h">b)</b> Ortalama çizgilerini çizip her bölgedeki nokta sayısını ve BSO değerini bulunuz.</div>
+      <div class="alt-soru"><b class="h">c)</b> İlişkinin yönünü ve gücünü yorumlayınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="ikili">
+        <div>
+          <div class="adim"><span class="n">1</span><div>Ortalamalar:<br><span class="m"><span class="v">x̄</span> = <span class="fr"><span>250</span><span>10</span></span> = 25 °C</span><br><span class="m"><span class="v">ȳ</span> = <span class="fr"><span>400</span><span>10</span></span> = 40 bardak</span></div></div>
+          <div class="adim"><span class="n">2</span><div>Bölgeler (<span class="v">x</span> &gt; 25, <span class="v">y</span> &gt; 40 ise sağ üst...):<br>
+            Sağ üst: (28, 48), (29, 42), (31, 56), (32, 60) → <b>4</b><br>
+            Sol alt: (18, 24), (19, 30), (21, 26), (24, 34) → <b>4</b><br>
+            Sol üst: (22, 44) → <b>1</b> · Sağ alt: (26, 36) → <b>1</b></div></div>
+        </div>
+        <div class="sekil"><svg viewBox="0 0 340 225" width="340" xmlns="http://www.w3.org/2000/svg"><line x1="50.0" y1="14" x2="50.0" y2="185" stroke="#e1e9e4" stroke-width="0.8"/><text x="50.0" y="199" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">16</text><line x1="80.7" y1="14" x2="80.7" y2="185" stroke="#e1e9e4" stroke-width="0.8"/><text x="80.7" y="199" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">18</text><line x1="111.3" y1="14" x2="111.3" y2="185" stroke="#e1e9e4" stroke-width="0.8"/><text x="111.3" y="199" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">20</text><line x1="142.0" y1="14" x2="142.0" y2="185" stroke="#e1e9e4" stroke-width="0.8"/><text x="142.0" y="199" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">22</text><line x1="172.7" y1="14" x2="172.7" y2="185" stroke="#e1e9e4" stroke-width="0.8"/><text x="172.7" y="199" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">24</text><line x1="203.3" y1="14" x2="203.3" y2="185" stroke="#e1e9e4" stroke-width="0.8"/><text x="203.3" y="199" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">26</text><line x1="234.0" y1="14" x2="234.0" y2="185" stroke="#e1e9e4" stroke-width="0.8"/><text x="234.0" y="199" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">28</text><line x1="264.7" y1="14" x2="264.7" y2="185" stroke="#e1e9e4" stroke-width="0.8"/><text x="264.7" y="199" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">30</text><line x1="295.3" y1="14" x2="295.3" y2="185" stroke="#e1e9e4" stroke-width="0.8"/><text x="295.3" y="199" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">32</text><line x1="326.0" y1="14" x2="326.0" y2="185" stroke="#e1e9e4" stroke-width="0.8"/><text x="326.0" y="199" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">34</text><line x1="50" y1="185.0" x2="326" y2="185.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="188.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">20</text><line x1="50" y1="166.0" x2="326" y2="166.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="169.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">25</text><line x1="50" y1="147.0" x2="326" y2="147.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="150.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">30</text><line x1="50" y1="128.0" x2="326" y2="128.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="131.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">35</text><line x1="50" y1="109.0" x2="326" y2="109.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="112.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">40</text><line x1="50" y1="90.0" x2="326" y2="90.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="93.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">45</text><line x1="50" y1="71.0" x2="326" y2="71.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="74.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">50</text><line x1="50" y1="52.0" x2="326" y2="52.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="55.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">55</text><line x1="50" y1="33.0" x2="326" y2="33.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="36.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">60</text><line x1="50" y1="14.0" x2="326" y2="14.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="17.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">65</text><line x1="50" y1="185" x2="332" y2="185" stroke="#1d2a24" stroke-width="1.3"/><line x1="50" y1="185" x2="50" y2="8" stroke="#1d2a24" stroke-width="1.3"/><text x="188.0" y="220" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600">Öğle sıcaklığı (°C)</text><text x="12" y="99.5" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600" transform="rotate(-90 12 99.5)">Satılan limonata (bardak)</text><line x1="188.0" y1="14" x2="188.0" y2="185" stroke="#2563a8" stroke-width="1.3" stroke-dasharray="5 3"/><line x1="50" y1="109.0" x2="326" y2="109.0" stroke="#2563a8" stroke-width="1.3" stroke-dasharray="5 3"/><text x="191.0" y="22" font-family="Inter" font-size="9" fill="#2563a8" font-weight="700">x̄ = 25</text><text x="324" y="105.0" font-family="Inter" font-size="9" fill="#2563a8" font-weight="700" text-anchor="end">ȳ = 40</text><text x="54" y="24" font-family="Inter" font-size="8.5" text-anchor="start" fill="#2563a8" opacity="0.8">Sol üst</text><text x="322" y="34" font-family="Inter" font-size="8.5" text-anchor="end" fill="#2563a8" opacity="0.8">Sağ üst</text><text x="54" y="180" font-family="Inter" font-size="8.5" text-anchor="start" fill="#2563a8" opacity="0.8">Sol alt</text><text x="322" y="180" font-family="Inter" font-size="8.5" text-anchor="end" fill="#2563a8" opacity="0.8">Sağ alt</text><circle cx="80.7" cy="169.8" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="96.0" cy="147.0" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="126.7" cy="162.2" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="142.0" cy="93.8" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="172.7" cy="131.8" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="203.3" cy="124.2" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="234.0" cy="78.6" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="249.3" cy="101.4" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="280.0" cy="48.2" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="295.3" cy="33.0" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/></svg></div>
+      </div>
+      <div class="adim"><span class="n">3</span><div><span class="m">BSO = <span class="fr"><span>(4 + 4) − (1 + 1)</span><span>10</span></span> = <span class="fr"><span>6</span><span>10</span></span> = 0,6</span></div></div>
+      <div class="adim"><span class="n">4</span><div>BSO pozitif ve noktalar soldan sağa yükselen bir şerit oluşturuyor: <b>pozitif yönlü</b>. 0,6 değeri ve birkaç noktanın şeritten sapması nedeniyle ilişki <b>orta-güçlü</b> düzeydedir. Bu 10 günde sıcaklığın yüksek olduğu günlerde daha çok limonata satılmıştır.</div></div>
+      <span class="cevap">b) 4, 1, 4, 1 · BSO = 0,6 · c) Pozitif yönlü, orta-güçlü ilişki</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Negatif ilişki</span></div>
+      <div class="ikili">
+        <div>
+          <p>Bir spor salonundaki 8 üyenin haftalık spor süresi (saat) ve dinlenme nabzı (atım/dk) ölçülmüştür:</p>
+          <table class="tam">
+            <tr><th>Spor</th><td>1</td><td>2</td><td>3</td><td>4</td><td>6</td><td>7</td><td>8</td><td>9</td></tr>
+            <tr><th>Nabız</th><td>80</td><td>82</td><td>74</td><td>77</td><td>70</td><td>72</td><td>64</td><td>65</td></tr>
+          </table>
+          <div class="alt-soru"><b class="h">a)</b> BSO değerini hesaplayınız.</div><div class="alt-soru"><b class="h">b)</b> İlişkinin yönünü ve gücünü yazınız.</div>
+        </div>
+        <div class="sekil"><svg viewBox="0 0 330 215" width="330" xmlns="http://www.w3.org/2000/svg"><line x1="50.0" y1="14" x2="50.0" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="50.0" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">0</text><line x1="76.6" y1="14" x2="76.6" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="76.6" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">1</text><line x1="103.2" y1="14" x2="103.2" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="103.2" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">2</text><line x1="129.8" y1="14" x2="129.8" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="129.8" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">3</text><line x1="156.4" y1="14" x2="156.4" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="156.4" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">4</text><line x1="183.0" y1="14" x2="183.0" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="183.0" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">5</text><line x1="209.6" y1="14" x2="209.6" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="209.6" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">6</text><line x1="236.2" y1="14" x2="236.2" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="236.2" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">7</text><line x1="262.8" y1="14" x2="262.8" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="262.8" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">8</text><line x1="289.4" y1="14" x2="289.4" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="289.4" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">9</text><line x1="316.0" y1="14" x2="316.0" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="316.0" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">10</text><line x1="50" y1="175.0" x2="316" y2="175.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="178.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">60</text><line x1="50" y1="142.8" x2="316" y2="142.8" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="146.3" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">65</text><line x1="50" y1="110.6" x2="316" y2="110.6" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="114.1" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">70</text><line x1="50" y1="78.4" x2="316" y2="78.4" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="81.9" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">75</text><line x1="50" y1="46.2" x2="316" y2="46.2" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="49.7" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">80</text><line x1="50" y1="14.0" x2="316" y2="14.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="17.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">85</text><line x1="50" y1="175" x2="322" y2="175" stroke="#1d2a24" stroke-width="1.3"/><line x1="50" y1="175" x2="50" y2="8" stroke="#1d2a24" stroke-width="1.3"/><text x="183.0" y="210" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600">Haftalık spor süresi (saat)</text><text x="12" y="94.5" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600" transform="rotate(-90 12 94.5)">Dinlenme nabzı (atım/dk)</text><line x1="183.0" y1="14" x2="183.0" y2="175" stroke="#2563a8" stroke-width="1.3" stroke-dasharray="5 3"/><line x1="50" y1="91.3" x2="316" y2="91.3" stroke="#2563a8" stroke-width="1.3" stroke-dasharray="5 3"/><text x="186.0" y="22" font-family="Inter" font-size="9" fill="#2563a8" font-weight="700">x̄ = 5</text><text x="314" y="87.3" font-family="Inter" font-size="9" fill="#2563a8" font-weight="700" text-anchor="end">ȳ = 73</text><text x="54" y="24" font-family="Inter" font-size="8.5" text-anchor="start" fill="#2563a8" opacity="0.8">Sol üst</text><text x="312" y="34" font-family="Inter" font-size="8.5" text-anchor="end" fill="#2563a8" opacity="0.8">Sağ üst</text><text x="54" y="170" font-family="Inter" font-size="8.5" text-anchor="start" fill="#2563a8" opacity="0.8">Sol alt</text><text x="312" y="170" font-family="Inter" font-size="8.5" text-anchor="end" fill="#2563a8" opacity="0.8">Sağ alt</text><circle cx="76.6" cy="46.2" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="103.2" cy="33.3" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="129.8" cy="84.8" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="156.4" cy="65.5" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="209.6" cy="110.6" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="236.2" cy="97.7" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="262.8" cy="149.2" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="289.4" cy="142.8" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/></svg></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><span class="m"><span class="v">x̄</span> = <span class="fr"><span>40</span><span>8</span></span> = 5 saat</span>, <span class="m"><span class="v">ȳ</span> = <span class="fr"><span>584</span><span>8</span></span> = 73 atım/dk</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>Sol üst: (1, 80), (2, 82), (3, 74), (4, 77) → 4 · Sağ alt: (6, 70), (7, 72), (8, 64), (9, 65) → 4 · Sağ üst: 0 · Sol alt: 0</div></div>
+      <div class="adim"><span class="n">3</span><div><span class="m">BSO = <span class="fr"><span>(0 + 0) − (4 + 4)</span><span>8</span></span> = −1</span></div></div>
+      <div class="adim"><span class="n">4</span><div>Tüm noktalar “biri artarken diğeri azalır” bölgelerinde; noktalar alçalan dar bir şeritte. <b>Negatif yönlü, güçlü</b> ilişki. (BSO = −1 olması noktaların tam bir doğru üzerinde olduğu anlamına gelmez; sadece hepsi sol üst-sağ alt bölgelerdedir.)</div></div>
+      <span class="cevap">a) BSO = −1 · b) Negatif yönlü, güçlü</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 5</span><span class="tur">İlişki yok durumu</span></div>
+      <div class="ikili">
+        <div>
+          <p>Bir sınıftaki 8 öğrencinin ayakkabı numarası ve matematik notu:</p>
+          <p class="m" style="white-space:normal">(36, 72), (37, 55), (38, 85), (39, 62),<br>(41, 80), (42, 66), (43, 88), (44, 52)</p>
+          <p>Ayakkabı numarası ile matematik notu arasındaki ilişkiyi BSO ile yorumlayınız.</p>
+        </div>
+        <div class="sekil"><svg viewBox="0 0 320 210" width="320" xmlns="http://www.w3.org/2000/svg"><line x1="50.0" y1="14" x2="50.0" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="50.0" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">35</text><line x1="75.6" y1="14" x2="75.6" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="75.6" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">36</text><line x1="101.2" y1="14" x2="101.2" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="101.2" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">37</text><line x1="126.8" y1="14" x2="126.8" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="126.8" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">38</text><line x1="152.4" y1="14" x2="152.4" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="152.4" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">39</text><line x1="178.0" y1="14" x2="178.0" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="178.0" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">40</text><line x1="203.6" y1="14" x2="203.6" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="203.6" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">41</text><line x1="229.2" y1="14" x2="229.2" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="229.2" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">42</text><line x1="254.8" y1="14" x2="254.8" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="254.8" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">43</text><line x1="280.4" y1="14" x2="280.4" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="280.4" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">44</text><line x1="306.0" y1="14" x2="306.0" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="306.0" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">45</text><line x1="50" y1="170.0" x2="306" y2="170.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="173.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">50</text><line x1="50" y1="150.5" x2="306" y2="150.5" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="154.0" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">55</text><line x1="50" y1="131.0" x2="306" y2="131.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="134.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">60</text><line x1="50" y1="111.5" x2="306" y2="111.5" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="115.0" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">65</text><line x1="50" y1="92.0" x2="306" y2="92.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="95.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">70</text><line x1="50" y1="72.5" x2="306" y2="72.5" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="76.0" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">75</text><line x1="50" y1="53.0" x2="306" y2="53.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="56.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">80</text><line x1="50" y1="33.5" x2="306" y2="33.5" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="37.0" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">85</text><line x1="50" y1="14.0" x2="306" y2="14.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="17.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">90</text><line x1="50" y1="170" x2="312" y2="170" stroke="#1d2a24" stroke-width="1.3"/><line x1="50" y1="170" x2="50" y2="8" stroke="#1d2a24" stroke-width="1.3"/><text x="178.0" y="205" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600">Ayakkabı numarası</text><text x="12" y="92.0" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600" transform="rotate(-90 12 92.0)">Matematik notu</text><line x1="178.0" y1="14" x2="178.0" y2="170" stroke="#2563a8" stroke-width="1.3" stroke-dasharray="5 3"/><line x1="50" y1="92.0" x2="306" y2="92.0" stroke="#2563a8" stroke-width="1.3" stroke-dasharray="5 3"/><text x="181.0" y="22" font-family="Inter" font-size="9" fill="#2563a8" font-weight="700">x̄ = 40</text><text x="304" y="88.0" font-family="Inter" font-size="9" fill="#2563a8" font-weight="700" text-anchor="end">ȳ = 70</text><text x="54" y="24" font-family="Inter" font-size="8.5" text-anchor="start" fill="#2563a8" opacity="0.8">Sol üst</text><text x="302" y="34" font-family="Inter" font-size="8.5" text-anchor="end" fill="#2563a8" opacity="0.8">Sağ üst</text><text x="54" y="165" font-family="Inter" font-size="8.5" text-anchor="start" fill="#2563a8" opacity="0.8">Sol alt</text><text x="302" y="165" font-family="Inter" font-size="8.5" text-anchor="end" fill="#2563a8" opacity="0.8">Sağ alt</text><circle cx="75.6" cy="84.2" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="101.2" cy="150.5" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="126.8" cy="33.5" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="152.4" cy="123.2" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="203.6" cy="53.0" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="229.2" cy="107.6" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="254.8" cy="21.8" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="280.4" cy="162.2" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/></svg></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><span class="m"><span class="v">x̄</span> = <span class="fr"><span>320</span><span>8</span></span> = 40</span>, <span class="m"><span class="v">ȳ</span> = <span class="fr"><span>560</span><span>8</span></span> = 70</span>.</div></div>
+      <div class="adim"><span class="n">2</span><div>Sağ üst: (41, 80), (43, 88) → 2 · Sol alt: (37, 55), (39, 62) → 2 · Sol üst: (36, 72), (38, 85) → 2 · Sağ alt: (42, 66), (44, 52) → 2</div></div>
+      <div class="adim"><span class="n">3</span><div><span class="m">BSO = <span class="fr"><span>(2 + 2) − (2 + 2)</span><span>8</span></span> = 0</span>. Noktalar dağınık, belirgin bir yükselme ya da alçalma yok.</div></div>
+      <span class="cevap">BSO = 0 · Bu veride iki değişken arasında ilişki yoktur.</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 6</span><span class="tur">Ters soru · Muhakeme</span></div>
+      <p>20 noktadan oluşan bir serpme diyagramında hiçbir nokta ortalama çizgilerinin üzerinde değildir. Sağ üst bölgede 3, sol alt bölgede 2 nokta vardır ve BSO = −0,5’tir. Sol üst bölgede, sağ alt bölgeden 3 fazla nokta olduğuna göre sol üst bölgede kaç nokta vardır?</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Sol üst + sağ alt = 20 − (3 + 2) = 15.</div></div>
+      <div class="adim"><span class="n">2</span><div>Kontrol: <span class="m">BSO = <span class="fr"><span>5 − 15</span><span>20</span></span> = <span class="fr"><span>−10</span><span>20</span></span> = −0,5</span> ✓</div></div>
+      <div class="adim"><span class="n">3</span><div>Sol üst = <span class="v">a</span>, sağ alt = <span class="v">a</span> − 3 ise <span class="m">2<span class="v">a</span> − 3 = 15 ⇒ <span class="v">a</span> = 9</span>.</div></div>
+      <span class="cevap">Sol üst bölgede 9 nokta (sağ alt 6)</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KONU 2 ================= -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">2</div><div class="ad"><h2>İlişkililiğe Dayalı Yorumları Tartışma</h2><div class="kod">MAT.11.1.2 · Başkalarının iki nicel değişkenli veriye dayalı sonuç ve yorumlarını tartışabilme</div></div></div>
+
+  <p>Haberlerde sık sık şöyle cümleler görürsün: “Çok kahve içenler daha uzun yaşıyor!”, “Çok kitap olan evlerde çocuklar daha başarılı!”. Bu yorumların hepsi bir <b>serpme diyagramından</b> ya da benzer bir veriden çıkar. Peki doğru mudurlar? Bu bölümde başkalarının yaptığı yorumlardaki <b>hataları yakalamayı</b> ve onları <b>verilere uygun biçimde yeniden yazmayı</b> öğreneceksin. Yazılıda en çok “Bu yorumu değerlendiriniz.” şeklinde karşına çıkar.</p>
+
+  <h3>1. İlişkililik nedensellik değildir</h3>
+  <div class="kutu tanim"><span class="et">Tanım</span>
+    <p>İki değişken arasında <b>ilişki (ilişkililik)</b> olması, biri değiştiğinde diğerinin de belli bir yönde değişme <b>eğiliminde</b> olması demektir. <b>Nedensellik</b> ise birinin değişmesinin diğerini <b>değiştirmesi (neden olması)</b> demektir. Serpme diyagramı yalnızca ilişkiyi gösterir; <b>neden-sonuç göstermez</b>. Nedenselliği göstermek için <b>kontrollü deney</b> gerekir (gruplar rastgele ayrılır, yalnızca bir şey değiştirilir).</p>
+  </div>
+  <div class="kutu formul"><span class="et">Üçüncü (gizli/ortak) değişken</span>
+    <p>İki değişken birlikte artıyor olabilir, çünkü <b>ikisini de etkileyen üçüncü bir değişken</b> vardır. Örnek: Yazın hem dondurma satışı hem de güneş yanığı vakaları artar. Dondurma güneş yanığına neden olmaz; ikisini de <b>hava sıcaklığı / güneşli gün sayısı</b> artırır.</p>
+  </div>
+  <div class="kutu ipucu"><span class="et">Doğru yorum kalıbı</span>
+    <p>“<i>Bu verilerde</i> [A] ile [B] arasında <i>[pozitif/negatif] yönlü, [güçlü/orta/zayıf]</i> bir ilişki vardır. <i>Ancak bu veriler</i> [A]’nın [B]’ye neden olduğunu göstermez; [C] gibi bir ortak değişken her ikisini de etkiliyor olabilir.”</p>
+  </div>
+
+  <h3>2. Aykırı değer (uç değer)</h3>
+  <p>Genel eğilimin <b>çok dışında kalan</b> bir noktaya <b>aykırı değer</b> denir. Bir ölçme hatası, yazım hatası ya da olağandışı bir durum (hastalık, kaza, büyük bir yangın...) olabilir. Tek bir aykırı değer ortalamaları kaydırır, BSO’yu ve ilişkinin görünen gücünü <b>ciddi biçimde değiştirebilir</b>.</p>
+  <div class="kutu dikkat"><span class="et">Dikkat</span>
+    <p>Aykırı değer gerekçesiz <b>silinmez</b>. Önce nedeni araştırılır; hata ise düzeltilir, olağandışı bir durumsa <b>raporda belirtilerek</b> ayrı değerlendirilir.</p>
+  </div>
+
+  <h3>3. Örneklem ve genelleme</h3>
+  <ul>
+    <li><b>Küçük ya da taraflı örneklem:</b> Bir spor salonunun 15 üyesinden elde edilen sonuç “tüm Türkiye” için genellenemez.</li>
+    <li><b>Veri aralığının dışına çıkma:</b> Veriler 18–32 °C arasında toplandıysa “45 °C’de 90 bardak satılır” diyemeyiz; o aralıkta veri yoktur.</li>
+    <li><b>Kesin dil:</b> “Kesinlikle”, “her zaman”, “olacaktır” gibi ifadeler veriyle desteklenemez; “eğilimindedir”, “bu verilerde” gibi ifadeler kullanılır.</li>
+    <li><b>Bireye uygulama:</b> İlişki bir <b>eğilimdir</b>; “Ali çok spor yapıyor, o hâlde nabzı kesin düşüktür.” denemez.</li>
+  </ul>
+
+  <h3>Yorum değerlendirme kontrol listesi</h3>
+  <table class="tam sol">
+    <tr><th style="width:42%">Sor</th><th>Hata varsa adı</th></tr>
+    <tr><td>Yorum “neden olur, yaparsak artar/azalır” diyor mu?</td><td>Nedensellik hatası, gizli değişken</td></tr>
+    <tr><td>Genel eğilimin dışında kalan bir nokta var mı?</td><td>Aykırı değerin etkisi</td></tr>
+    <tr><td>Yorum, verinin toplandığı gruptan daha büyük bir gruba mı genelleniyor?</td><td>Örneklem / genelleme hatası</td></tr>
+    <tr><td>Verinin aralığı dışında bir tahmin mi yapılıyor?</td><td>Veri aralığı dışına çıkma</td></tr>
+    <tr><td>Yön (pozitif/negatif) ya da güç doğru okunmuş mu?</td><td>Yön/güç okuma hatası</td></tr>
+  </table>
+
+  <h3>Çözümlü örnekler</h3>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Yazılı tarzı · Nedensellik</span></div>
+      <p>Bir araştırmacı 15 ilçede <b>eczane sayısı</b> ile bir yılda yaşanan <b>trafik kazası sayısı</b> arasında güçlü, pozitif bir ilişki bulmuştur. Bir yorumcu: “Eczaneler trafik kazalarını artırıyor. Yeni eczane açılmasına izin verilmemeli.” demiştir.</p>
+      <div class="alt-soru"><b class="h">a)</b> Yorumdaki hatayı belirleyip gerekçesiyle açıklayınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Yorumu verilere uygun biçimde yeniden yazınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>Hata:</b> İlişkililik, neden-sonuç ilişkisi gibi yorumlanmıştır.</div></div>
+      <div class="adim"><span class="n">2</span><div><b>Gerekçe:</b> Nüfusu kalabalık ilçelerde hem daha çok eczane vardır hem de daha çok araç ve trafik vardır. <b>İlçe nüfusu</b> (ya da araç sayısı) iki değişkeni birlikte artıran üçüncü değişken olabilir.</div></div>
+      <div class="adim"><span class="n">3</span><div><b>Düzeltilmiş yorum:</b> “Bu 15 ilçede eczane sayısı ile yıllık trafik kazası sayısı arasında pozitif yönlü, güçlü bir ilişki vardır. Ancak bu veriler eczanelerin kazalara neden olduğunu göstermez; iki değişken de ilçe nüfusundan etkileniyor olabilir.”</div></div>
+      <span class="cevap">Nedensellik hatası · Gizli değişken: nüfus</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Yazılı tarzı · Aykırı değer</span></div>
+      <div class="ikili">
+        <div>
+          <p>Bir öğretmen 10 öğrencinin günlük okuma süresi ile okuduğunu anlama testi puanını inceliyor. 10. öğrenci (100 dk, 30 puan) testin olduğu gün <b>ateşli hastaymış</b>.</p>
+          <p class="m" style="white-space:normal;font-size:.92em">(10, 44) (20, 52) (30, 50) (40, 60) (50, 62)<br>(60, 66) (70, 72) (80, 70) (90, 84) (100, 30)</p>
+        </div>
+        <div class="sekil"><svg viewBox="0 0 340 220" width="340" xmlns="http://www.w3.org/2000/svg"><line x1="50.0" y1="14" x2="50.0" y2="180" stroke="#e1e9e4" stroke-width="0.8"/><text x="50.0" y="194" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">0</text><line x1="75.1" y1="14" x2="75.1" y2="180" stroke="#e1e9e4" stroke-width="0.8"/><text x="75.1" y="194" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">10</text><line x1="100.2" y1="14" x2="100.2" y2="180" stroke="#e1e9e4" stroke-width="0.8"/><text x="100.2" y="194" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">20</text><line x1="125.3" y1="14" x2="125.3" y2="180" stroke="#e1e9e4" stroke-width="0.8"/><text x="125.3" y="194" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">30</text><line x1="150.4" y1="14" x2="150.4" y2="180" stroke="#e1e9e4" stroke-width="0.8"/><text x="150.4" y="194" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">40</text><line x1="175.5" y1="14" x2="175.5" y2="180" stroke="#e1e9e4" stroke-width="0.8"/><text x="175.5" y="194" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">50</text><line x1="200.5" y1="14" x2="200.5" y2="180" stroke="#e1e9e4" stroke-width="0.8"/><text x="200.5" y="194" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">60</text><line x1="225.6" y1="14" x2="225.6" y2="180" stroke="#e1e9e4" stroke-width="0.8"/><text x="225.6" y="194" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">70</text><line x1="250.7" y1="14" x2="250.7" y2="180" stroke="#e1e9e4" stroke-width="0.8"/><text x="250.7" y="194" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">80</text><line x1="275.8" y1="14" x2="275.8" y2="180" stroke="#e1e9e4" stroke-width="0.8"/><text x="275.8" y="194" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">90</text><line x1="300.9" y1="14" x2="300.9" y2="180" stroke="#e1e9e4" stroke-width="0.8"/><text x="300.9" y="194" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">100</text><line x1="326.0" y1="14" x2="326.0" y2="180" stroke="#e1e9e4" stroke-width="0.8"/><text x="326.0" y="194" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">110</text><line x1="50" y1="180.0" x2="326" y2="180.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="183.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">20</text><line x1="50" y1="156.3" x2="326" y2="156.3" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="159.8" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">30</text><line x1="50" y1="132.6" x2="326" y2="132.6" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="136.1" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">40</text><line x1="50" y1="108.9" x2="326" y2="108.9" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="112.4" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">50</text><line x1="50" y1="85.1" x2="326" y2="85.1" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="88.6" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">60</text><line x1="50" y1="61.4" x2="326" y2="61.4" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="64.9" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">70</text><line x1="50" y1="37.7" x2="326" y2="37.7" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="41.2" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">80</text><line x1="50" y1="14.0" x2="326" y2="14.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="17.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">90</text><line x1="50" y1="180" x2="332" y2="180" stroke="#1d2a24" stroke-width="1.3"/><line x1="50" y1="180" x2="50" y2="8" stroke="#1d2a24" stroke-width="1.3"/><text x="188.0" y="215" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600">Günlük okuma süresi (dk)</text><text x="12" y="97.0" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600" transform="rotate(-90 12 97.0)">Okuduğunu anlama puanı</text><line x1="188.0" y1="14" x2="188.0" y2="180" stroke="#2563a8" stroke-width="1.3" stroke-dasharray="5 3"/><line x1="50" y1="87.5" x2="326" y2="87.5" stroke="#2563a8" stroke-width="1.3" stroke-dasharray="5 3"/><text x="191.0" y="22" font-family="Inter" font-size="9" fill="#2563a8" font-weight="700">x̄ = 55</text><text x="324" y="83.5" font-family="Inter" font-size="9" fill="#2563a8" font-weight="700" text-anchor="end">ȳ = 59</text><text x="54" y="24" font-family="Inter" font-size="8.5" text-anchor="start" fill="#2563a8" opacity="0.8">Sol üst</text><text x="322" y="34" font-family="Inter" font-size="8.5" text-anchor="end" fill="#2563a8" opacity="0.8">Sağ üst</text><text x="54" y="175" font-family="Inter" font-size="8.5" text-anchor="start" fill="#2563a8" opacity="0.8">Sol alt</text><text x="322" y="175" font-family="Inter" font-size="8.5" text-anchor="end" fill="#2563a8" opacity="0.8">Sağ alt</text><circle cx="75.1" cy="123.1" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="100.2" cy="104.1" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="125.3" cy="108.9" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="150.4" cy="85.1" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="175.5" cy="80.4" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="200.5" cy="70.9" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="225.6" cy="56.7" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="250.7" cy="61.4" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="275.8" cy="28.2" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="300.9" cy="156.3" r="3.7" fill="#b93a32" stroke="#fff" stroke-width="0.8"/></svg></div>
+      </div>
+      <div class="alt-soru"><b class="h">a)</b> 10 öğrencinin tamamıyla BSO değerini bulunuz.</div>
+      <div class="alt-soru"><b class="h">b)</b> 10. öğrenci çıkarıldığında BSO kaç olur? Değişimi yorumlayınız.</div>
+      <div class="alt-soru"><b class="h">c)</b> Bir öğrenci “BSO düşük, okumanın anlamayla ilgisi yok.” diyor. Değerlendiriniz.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>10 öğrenci: <span class="m"><span class="v">x̄</span> = 550 : 10 = 55</span>, <span class="m"><span class="v">ȳ</span> = 590 : 10 = 59</span>. Sağ üst: 60, 70, 80, 90 dk → 4 · Sol alt: 10, 20, 30 dk → 3 · Sol üst: 40, 50 dk → 2 · Sağ alt: 100 dk → 1.<br><span class="m">BSO = <span class="fr"><span>(4 + 3) − (2 + 1)</span><span>10</span></span> = 0,4</span></div></div>
+      <div class="adim"><span class="n">2</span><div>9 öğrenci: <span class="m"><span class="v">x̄</span> = 450 : 9 = 50</span>, <span class="m"><span class="v">ȳ</span> = 560 : 9 ≈ 62,2</span>. (50, 62) noktası dikey ortalama çizgisi üzerinde → sayılmaz. Sağ üst: 4 · Sol alt: (10, 44), (20, 52), (30, 50), (40, 60) → 4 · Sol üst: 0 · Sağ alt: 0.<br><span class="m">BSO = <span class="fr"><span>(4 + 4) − 0</span><span>9</span></span> = <span class="fr"><span>8</span><span>9</span></span> ≈ 0,89</span></div></div>
+      <div class="adim"><span class="n">3</span><div>Tek bir aykırı değer, ortalamaları kaydırıp iki noktayı bile bölge değiştirtmiş; ilişki orta görünürken aslında <b>güçlü</b>dür.</div></div>
+      <div class="adim"><span class="n">4</span><div>c) Yorum hatalıdır: düşük BSO aykırı değerden kaynaklanmaktadır. Aykırı değer nedeni (hastalık) belirtilerek ayrı tutulduğunda bu 9 öğrencide pozitif yönlü güçlü ilişki görülür.</div></div>
+      <span class="cevap">a) 0,4 · b) 8/9 ≈ 0,89 · c) Yorum aykırı değeri dikkate almıyor</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Örneklem · Veri aralığı</span></div>
+      <p>Konu 1, Örnek 3’teki limonata verisini (18–32 °C, 10 gün, bir okul şenliği) kullanan iki öğrencinin yorumu:</p>
+      <div class="alt-soru"><b class="h">Ece:</b> “Hava 45 °C olursa standda kesinlikle 90’dan fazla limonata satılır.”</div>
+      <div class="alt-soru"><b class="h">Mert:</b> “Türkiye’deki bütün büfelerde sıcaklık arttıkça limonata satışı artar.”</div>
+      <p>Her iki yorumu değerlendiriniz.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>Ece:</b> 45 °C, verinin toplandığı 18–32 °C <b>aralığının dışındadır</b>; bu aralığın dışında eğilimin süreceği bilinemez (çok sıcakta insanlar dışarı çıkmayabilir). Ayrıca “kesinlikle” ifadesi uygun değildir.</div></div>
+      <div class="adim"><span class="n">2</span><div><b>Mert:</b> Veriler <b>tek bir standdan, 10 günlük</b> küçük bir örneklemden toplanmıştır; tüm Türkiye’deki büfelere <b>genellenemez</b>.</div></div>
+      <div class="adim"><span class="n">3</span><div>Uygun yorum: “Bu standda, 18–32 °C arasındaki 10 günde sıcaklık ile limonata satışı arasında pozitif yönlü ilişki vardır.”</div></div>
+      <span class="cevap">Ece: veri aralığı dışına çıkma · Mert: aşırı genelleme</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Hatalı yorumu bul ve düzelt</span></div>
+      <p>Konu 1, Örnek 4’teki spor süresi–nabız verisi (8 üye, BSO = −1) için yapılan yorumları değerlendiriniz.</p>
+      <table class="tam sol">
+        <tr><th style="width:52%">Yorum</th><th>Değerlendirme</th></tr>
+        <tr><td>(1) “BSO negatif çıktığı için iki değişken arasındaki ilişki zayıftır.”</td><td><span class="kirmizi">Hatalı.</span> İşaret yönü gösterir. −1, negatif yönlü <b>güçlü</b> ilişkidir.</td></tr>
+        <tr><td>(2) “Bu 8 üyede spor süresi arttıkça dinlenme nabzı azalma eğilimindedir.”</td><td><span class="ok">Uygun.</span> Grup ve eğilim doğru ifade edilmiş.</td></tr>
+        <tr><td>(3) “Selin haftada 9 saat spor yapıyor, nabzı kesinlikle 65’in altındadır.”</td><td><span class="kirmizi">Hatalı.</span> İlişki bir eğilimdir; tek bir kişi için kesin sonuç çıkarılamaz.</td></tr>
+        <tr><td>(4) “Herkes spora başlarsa Türkiye’de kalp hastalıkları biter.”</td><td><span class="kirmizi">Hatalı.</span> 8 kişilik örneklem genellenemez; nedensellik ve kesin dil var.</td></tr>
+      </table>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Her yorumda kontrol listesini uyguladık: yön/güç, bireye uygulama, genelleme ve nedensellik.</div></div>
+      <span class="cevap">Yalnız (2) uygundur.</span>
+    </div>
+  </div>
+
+</section>
+
+<!-- ================= KONU 3 ================= -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">3</div><div class="ad"><h2>Dörtgenlerde Açı, Kenar, Köşegen ve Simetri</h2><div class="kod">MAT.11.2.1 · Üçgen özelliklerinden dörtgenlerin açı, kenar, köşegen ve simetri özelliklerine muhakeme</div></div></div>
+
+  <p>Dörtgenler hakkında bildiğimiz hemen her şeyin arkasında bir <b>üçgen</b> vardır. Bir köşegen çizdiğinde dörtgen iki üçgene ayrılır; iki köşegen çizdiğinde dört üçgen oluşur. Bu bölümdeki her özelliği ezberlemek yerine <b>üçgenlerden yola çıkarak</b> nedenini göreceğiz. Yazılıda da senden sık sık “gerekçelendiriniz” istenecek.</p>
+
+  <h3>İç açılar toplamı</h3>
+  <div class="ikili">
+    <div>
+      <p>ABCD dörtgeninde [AC] köşegenini çiz. Dörtgen, ABC ve ACD üçgenlerine ayrılır. Her üçgenin iç açıları toplamı 180° olduğundan:</p>
+      <div class="kutu formul"><span class="et">Kural</span>
+        <p>Dörtgenin iç açıları toplamı <b>2 · 180° = 360°</b>’dir. Dış açılar toplamı da <b>360°</b>’dir.</p>
+      </div>
+      <p style="font-size:.92em">Genelleme: <span class="v">n</span> kenarlı çokgenin iç açıları toplamı <span class="m">(<span class="v">n</span> − 2) · 180°</span>.</p>
+    </div>
+    <div class="sekil"><svg viewBox="0 0 300 185" width="300" xmlns="http://www.w3.org/2000/svg"><polygon points="30.0,150.0 225.0,165.0 270.0,45.0 95.0,25.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><line x1="30.0" y1="150.0" x2="270.0" y2="45.0" stroke="#2563a8" stroke-width="1.3" stroke-dasharray="5 3"/><text x="19.9" y="158.5" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="232.8" y="176.9" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="280.0" y="44.7" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="87.9" y="20.8" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><path d="M38.3,134.0 A18,18 0 0 1 47.9,151.4" fill="none" stroke="#178a4e" stroke-width="1.4"/><path d="M207.1,163.6 A18,18 0 0 1 231.3,148.1" fill="none" stroke="#178a4e" stroke-width="1.4"/><path d="M263.7,61.9 A18,18 0 0 1 252.1,43.0" fill="none" stroke="#178a4e" stroke-width="1.4"/><path d="M112.9,27.0 A18,18 0 0 1 86.7,41.0" fill="none" stroke="#178a4e" stroke-width="1.4"/><text x="175.0" y="132.0" font-family="Inter" font-size="10" fill="#2563a8" text-anchor="middle" font-weight="600">1. üçgen</text><text x="131.7" y="71.3" font-family="Inter" font-size="10" fill="#2563a8" text-anchor="middle" font-weight="600">2. üçgen</text></svg></div>
+  </div>
+
+  <h3>Özel dörtgenler</h3>
+  <div class="sekil"><svg viewBox="0 0 390 230" width="390" xmlns="http://www.w3.org/2000/svg"><polygon points="15.0,85.0 115.0,85.0 90.0,25.0 40.0,25.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.5" stroke-linejoin="round"/><line x1="15.0" y1="85.0" x2="90.0" y2="25.0" stroke="#2563a8" stroke-width="1" stroke-dasharray="4 3"/><line x1="115.0" y1="85.0" x2="40.0" y2="25.0" stroke="#2563a8" stroke-width="1" stroke-dasharray="4 3"/><text x="65.0" y="103.0" font-family="Inter" font-size="10.5" fill="#1d2a24" text-anchor="middle" font-weight="700">İkizkenar yamuk</text><polygon points="140.0,85.0 225.0,85.0 250.0,25.0 165.0,25.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.5" stroke-linejoin="round"/><line x1="140.0" y1="85.0" x2="250.0" y2="25.0" stroke="#2563a8" stroke-width="1" stroke-dasharray="4 3"/><line x1="225.0" y1="85.0" x2="165.0" y2="25.0" stroke="#2563a8" stroke-width="1" stroke-dasharray="4 3"/><text x="195.0" y="103.0" font-family="Inter" font-size="10.5" fill="#1d2a24" text-anchor="middle" font-weight="700">Paralelkenar</text><polygon points="275.0,85.0 375.0,85.0 375.0,25.0 275.0,25.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.5" stroke-linejoin="round"/><line x1="275.0" y1="85.0" x2="375.0" y2="25.0" stroke="#2563a8" stroke-width="1" stroke-dasharray="4 3"/><line x1="375.0" y1="85.0" x2="275.0" y2="25.0" stroke="#2563a8" stroke-width="1" stroke-dasharray="4 3"/><text x="325.0" y="103.0" font-family="Inter" font-size="10.5" fill="#1d2a24" text-anchor="middle" font-weight="700">Dikdörtgen</text><polygon points="65.0,120.0 110.0,160.0 65.0,200.0 20.0,160.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.5" stroke-linejoin="round"/><line x1="65.0" y1="120.0" x2="65.0" y2="200.0" stroke="#2563a8" stroke-width="1" stroke-dasharray="4 3"/><line x1="110.0" y1="160.0" x2="20.0" y2="160.0" stroke="#2563a8" stroke-width="1" stroke-dasharray="4 3"/><text x="65.0" y="218.0" font-family="Inter" font-size="10.5" fill="#1d2a24" text-anchor="middle" font-weight="700">Eşkenar dörtgen</text><polygon points="155.0,195.0 225.0,195.0 225.0,125.0 155.0,125.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.5" stroke-linejoin="round"/><line x1="155.0" y1="195.0" x2="225.0" y2="125.0" stroke="#2563a8" stroke-width="1" stroke-dasharray="4 3"/><line x1="225.0" y1="195.0" x2="155.0" y2="125.0" stroke="#2563a8" stroke-width="1" stroke-dasharray="4 3"/><text x="195.0" y="218.0" font-family="Inter" font-size="10.5" fill="#1d2a24" text-anchor="middle" font-weight="700">Kare</text><polygon points="325.0,120.0 360.0,145.0 325.0,202.0 290.0,145.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.5" stroke-linejoin="round"/><line x1="325.0" y1="120.0" x2="325.0" y2="202.0" stroke="#2563a8" stroke-width="1" stroke-dasharray="4 3"/><line x1="360.0" y1="145.0" x2="290.0" y2="145.0" stroke="#2563a8" stroke-width="1" stroke-dasharray="4 3"/><text x="325.0" y="218.0" font-family="Inter" font-size="10.5" fill="#1d2a24" text-anchor="middle" font-weight="700">Deltoit</text></svg></div>
+  <table class="tam sol" style="font-size:9pt">
+    <tr><th>Dörtgen</th><th>Kenar ve açı</th><th>Köşegenler</th><th>Simetri ekseni</th></tr>
+    <tr><td><b>Yamuk</b></td><td>En az bir çift karşılıklı kenar paralel; aynı yan kenardaki iki açı bütünler</td><td>Genel bir özellik yok</td><td>Genelde yok</td></tr>
+    <tr><td><b>İkizkenar yamuk</b></td><td>Yan kenarlar eş; taban açıları eş</td><td>Eşit uzunlukta</td><td>1 (tabanların orta noktalarından geçen)</td></tr>
+    <tr><td><b>Paralelkenar</b></td><td>Karşılıklı kenarlar paralel ve eş; karşı açılar eş, ardışık açılar bütünler</td><td>Birbirini ortalar</td><td>Genelde yok</td></tr>
+    <tr><td><b>Dikdörtgen</b></td><td>Tüm açılar 90°</td><td>Birbirini ortalar ve eşit</td><td>2 (kenar orta dikmeleri)</td></tr>
+    <tr><td><b>Eşkenar dörtgen</b></td><td>Tüm kenarlar eş</td><td>Birbirini dik ortalar; açıortaydır</td><td>2 (köşegenler)</td></tr>
+    <tr><td><b>Kare</b></td><td>Tüm kenarlar eş, tüm açılar 90°</td><td>Eşit, birbirini dik ortalar</td><td>4</td></tr>
+    <tr><td><b>Deltoit</b></td><td>İki çift komşu kenar eş</td><td>Dik; yalnız biri diğerini ortalar</td><td>1 (eş kenarların birleştiği köşegen)</td></tr>
+  </table>
+  <div class="kutu ipucu"><span class="et">Aile ilişkisi</span>
+    <p>Kare hem dikdörtgen hem eşkenar dörtgendir. Dikdörtgen ve eşkenar dörtgen birer paralelkenardır. Paralelkenar bir yamuktur (en az bir çift paralel kenar). Kare ve eşkenar dörtgen aynı zamanda deltoittir.</p>
+  </div>
+
+  <h4>Özelliklerin üçgenle gerekçesi (örnekler)</h4>
+  <ul>
+    <li><b>Paralelkenarda karşı açılar eş:</b> [AC] köşegeni çizilir. AB ∥ DC ve AD ∥ BC olduğundan iç ters açılar eştir; ABC ≅ CDA (A.K.A.). Buradan karşılıklı kenarlar ve karşı açılar eşittir.</li>
+    <li><b>Eşkenar dörtgende köşegenler dik:</b> Köşegenler birbirini ortalar ve AB = AD olduğundan ABD ikizkenar üçgeninde kenarortay aynı zamanda yüksekliktir.</li>
+    <li><b>İkizkenar yamukta köşegenler eşit:</b> ABC ve BAD üçgenlerinde AB ortak, BC = AD, taban açıları eş → K.A.K. ile eş üçgenler, AC = BD.</li>
+  </ul>
+
+  <h3>Kenar orta noktaları: Varignon paralelkenarı</h3>
+  <div class="ikili">
+    <div>
+      <div class="kutu formul" style="margin-top:0"><span class="et">Önerme</span>
+        <p><b>Her</b> dörtgende kenarların orta noktaları sırayla birleştirilirse oluşan KLMN dörtgeni bir <b>paralelkenardır</b>.</p>
+      </div>
+      <p><b>Neden?</b> ABC üçgeninde K ve L orta noktalar → [KL] orta taban: <span class="m">KL ∥ AC</span>, <span class="m">|KL| = <span class="fr"><span>|AC|</span><span>2</span></span></span>. ACD üçgeninde aynı şekilde <span class="m">NM ∥ AC</span>, <span class="m">|NM| = <span class="fr"><span>|AC|</span><span>2</span></span></span>. Bir çift karşılıklı kenarı paralel ve eş → <b>paralelkenar</b>.</p>
+      <p style="font-size:.92em">Ayrıca KLMN’nin alanı, ABCD’nin alanının <b>yarısıdır</b> (her köşede kesilen üçgen, ilgili büyük üçgenin dörtte biridir).</p>
+    </div>
+    <div class="sekil"><svg viewBox="0 0 320 215" width="320" xmlns="http://www.w3.org/2000/svg"><polygon points="25.0,175.0 235.0,195.0 295.0,60.0 105.0,18.0" fill="none" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><line x1="25.0" y1="175.0" x2="295.0" y2="60.0" stroke="#2563a8" stroke-width="1.2" stroke-dasharray="5 3"/><line x1="235.0" y1="195.0" x2="105.0" y2="18.0" stroke="#5b6b63" stroke-width="1" stroke-dasharray="2 3"/><polygon points="130.0,185.0 265.0,127.5 200.0,39.0 65.0,96.5" fill="rgba(23,138,78,0.10)" stroke="#178a4e" stroke-width="2" stroke-linejoin="round"/><text x="15.0" y="183.7" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="242.1" y="207.6" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="305.2" y="60.1" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="99.1" y="12.9" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><circle cx="130.0" cy="185.0" r="3" fill="#178a4e"/><text x="124.8" y="200.0" font-family="Inter" font-size="12" fill="#178a4e" text-anchor="middle" font-weight="700">K</text><circle cx="265.0" cy="127.5" r="3" fill="#178a4e"/><text x="276.9" y="133.5" font-family="Inter" font-size="12" fill="#178a4e" text-anchor="middle" font-weight="700">L</text><circle cx="200.0" cy="39.0" r="3" fill="#178a4e"/><text x="205.2" y="32.4" font-family="Inter" font-size="12" fill="#178a4e" text-anchor="middle" font-weight="700">M</text><circle cx="65.0" cy="96.5" r="3" fill="#178a4e"/><text x="53.1" y="98.9" font-family="Inter" font-size="12" fill="#178a4e" text-anchor="middle" font-weight="700">N</text></svg></div>
+  </div>
+  <table class="tam" style="font-size:9.2pt">
+    <tr><th>ABCD’nin köşegenleri</th><th>KLMN</th><th>KLMN’nin çevresi</th></tr>
+    <tr><td>Herhangi</td><td>Paralelkenar</td><td rowspan="4"><span class="m">|AC| + |BD|</span></td></tr>
+    <tr><td>Dik kesişiyor</td><td>Dikdörtgen</td></tr>
+    <tr><td>Eşit uzunlukta</td><td>Eşkenar dörtgen</td></tr>
+    <tr><td>Eşit ve dik</td><td>Kare</td></tr>
+  </table>
+  <div class="kutu formul"><span class="et">Yamukta orta taban</span>
+    <p>Yamuğun yan kenarlarının orta noktalarını birleştiren doğru parçası tabanlara paraleldir ve uzunluğu <span class="m">|orta taban| = <span class="fr"><span><span class="v">a</span> + <span class="v">c</span></span><span>2</span></span></span> (tabanların ortalaması).</p>
+  </div>
+
+  <h3>Çözümlü örnekler</h3>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">İç açılar</span></div>
+      <p>Bir dörtgenin iç açıları <span class="m">2<span class="v">x</span> + 10°</span>, <span class="m">3<span class="v">x</span> − 5°</span>, <span class="m"><span class="v">x</span> + 40°</span> ve <span class="m">2<span class="v">x</span> − 5°</span>’dir. En büyük açı kaç derecedir? Bu dörtgen bir paralelkenar olabilir mi?</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><span class="m">(2<span class="v">x</span> + 10) + (3<span class="v">x</span> − 5) + (<span class="v">x</span> + 40) + (2<span class="v">x</span> − 5) = 360 ⇒ 8<span class="v">x</span> + 40 = 360 ⇒ <span class="v">x</span> = 40</span></div></div>
+      <div class="adim"><span class="n">2</span><div>Açılar: 90°, 115°, 80°, 75° (toplam 360° ✓). En büyük açı 115°.</div></div>
+      <div class="adim"><span class="n">3</span><div>Paralelkenarda karşı açılar eşit olmalıdır; burada hiçbir iki açı eşit değil → <b>paralelkenar olamaz</b>.</div></div>
+      <span class="cevap">115° · Paralelkenar olamaz</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Muhakeme · İpucu kartları</span></div>
+      <p>Her kartta tek bir özel dörtgen türünü belirleyen ipuçları var. Dörtgeni bulup elediğin türleri belirt.</p>
+      <div class="alt-soru"><b class="h">Kart 1:</b> Köşegenleri birbirini ortalar; köşegenleri eşit uzunlukta değildir; köşegenleri dik değildir.</div>
+      <div class="alt-soru"><b class="h">Kart 2:</b> Yalnızca bir çift karşılıklı kenarı paraleldir; bir simetri ekseni vardır.</div>
+      <div class="alt-soru"><b class="h">Kart 3:</b> Köşegenleri diktir; köşegenleri birbirini ortalamaz.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Kart 1: Köşegenleri birbirini ortalayanlar: paralelkenar, dikdörtgen, eşkenar dörtgen, kare. Eşit olmadığı için dikdörtgen ve kare; dik olmadığı için eşkenar dörtgen elenir → <b>paralelkenar</b>.</div></div>
+      <div class="adim"><span class="n">2</span><div>Kart 2: Yamuk türleri (yamuk, dik yamuk, ikizkenar yamuk). Simetri ekseni olan yalnızca <b>ikizkenar yamuk</b>.</div></div>
+      <div class="adim"><span class="n">3</span><div>Kart 3: Köşegenleri dik olanlar: eşkenar dörtgen, kare, deltoit. İlk ikisinde köşegenler birbirini ortalar → <b>deltoit</b>.</div></div>
+      <span class="cevap">Paralelkenar · İkizkenar yamuk · Deltoit</span>
+    </div>
+  </div>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · İkizkenar yamuk</span></div>
+      <div class="ikili">
+        <div>
+          <p>Bir köprü korkuluğundaki ikizkenar yamuk şeklindeki panelin tabanları |DC| = 7 dm ve |AB| = 25 dm, yan kenarları 15 dm’dir.</p>
+          <div class="alt-soru"><b class="h">a)</b> Panelin yüksekliğini bulunuz.</div>
+          <div class="alt-soru"><b class="h">b)</b> [AC] köşegeninin uzunluğunu bulunuz.</div>
+          <div class="alt-soru"><b class="h">c)</b> Yan kenarların orta noktalarını birleştiren destek çubuğunun uzunluğunu bulunuz.</div>
+        </div>
+        <div class="sekil"><svg viewBox="0 0 300 185" width="300" xmlns="http://www.w3.org/2000/svg"><polygon points="25.0,155.0 275.0,155.0 185.0,35.0 115.0,35.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><line x1="115.0" y1="35.0" x2="115.0" y2="155.0" stroke="#b93a32" stroke-width="1.2" stroke-dasharray="4 3"/><line x1="185.0" y1="35.0" x2="185.0" y2="155.0" stroke="#b93a32" stroke-width="1.2" stroke-dasharray="4 3"/><polyline points="108.0,155.0 108.0,148.0 115.0,148.0" fill="none" stroke="#1d2a24" stroke-width="1.1"/><polyline points="192.0,155.0 192.0,148.0 185.0,148.0" fill="none" stroke="#1d2a24" stroke-width="1.1"/><line x1="25.0" y1="155.0" x2="185.0" y2="35.0" stroke="#2563a8" stroke-width="1.1" stroke-dasharray="5 3"/><text x="15.1" y="164.0" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="284.9" y="164.0" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="190.5" y="29.7" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="109.5" y="29.7" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><text x="150.0" y="28.9" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">7</text><text x="150.0" y="172.0" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">25</text><text x="61.2" y="92.2" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">15</text><text x="238.8" y="92.2" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">15</text><text x="122.0" y="100.0" font-family="Inter" font-size="12" fill="#b93a32" text-anchor="start" font-weight="700" font-style="italic">h</text><text x="70.0" y="150.0" font-family="Inter" font-size="10" fill="#b93a32" text-anchor="middle" font-weight="700">9</text><text x="230.0" y="150.0" font-family="Inter" font-size="10" fill="#b93a32" text-anchor="middle" font-weight="700">9</text><text x="115.0" y="168.0" font-family="Inter" font-size="10" fill="#b93a32" text-anchor="middle" font-weight="700">H</text><text x="185.0" y="168.0" font-family="Inter" font-size="10" fill="#b93a32" text-anchor="middle" font-weight="700">T</text></svg></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>D ve C’den dikmeler: ortadaki parça 7 dm, iki yandaki parça <span class="m">(25 − 7) : 2 = 9</span> dm (simetri).</div></div>
+      <div class="adim"><span class="n">2</span><div>ADH dik üçgeni: <span class="m"><span class="v">h</span><sup>2</sup> = 15<sup>2</sup> − 9<sup>2</sup> = 144 ⇒ <span class="v">h</span> = 12</span> dm.</div></div>
+      <div class="adim"><span class="n">3</span><div>ATC dik üçgeni: |AT| = 25 − 9 = 16, <span class="m">|AC|<sup>2</sup> = 16<sup>2</sup> + 12<sup>2</sup> = 400 ⇒ |AC| = 20</span> dm.</div></div>
+      <div class="adim"><span class="n">4</span><div>Orta taban <span class="m">= <span class="fr"><span>7 + 25</span><span>2</span></span> = 16</span> dm.</div></div>
+      <span class="cevap">a) 12 dm · b) 20 dm · c) 16 dm</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Paralelkenar · Açıortay</span></div>
+      <div class="ikili">
+        <div>
+          <p>ABCD paralelkenarında |AD| = 8 cm, |AB| = 13 cm ve m(DAB) = 60°’dir. A açısının açıortayı [DC]’yi E noktasında kesiyor.</p>
+          <div class="alt-soru"><b class="h">a)</b> |DE| ve |EC| uzunluklarını bulunuz.</div>
+          <div class="alt-soru"><b class="h">b)</b> m(AEC) kaç derecedir?</div>
+        </div>
+        <div class="sekil"><svg viewBox="0 0 330 180" width="330" xmlns="http://www.w3.org/2000/svg"><polygon points="30.0,155.0 225.0,155.0 285.0,51.1 90.0,51.1" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><line x1="30.0" y1="155.0" x2="210.0" y2="51.1" stroke="#178a4e" stroke-width="1.6"/><text x="19.8" y="163.4" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="233.7" y="165.9" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="295.2" y="51.1" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="81.3" y="48.6" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><text x="210.0" y="43.1" font-family="Inter" font-size="12" fill="#178a4e" text-anchor="middle" font-weight="700">E</text><circle cx="210.0" cy="51.1" r="2.6" fill="#178a4e"/><path d="M52.5,142.0 A26,26 0 0 1 56.0,155.0" fill="none" stroke="#178a4e" stroke-width="1.4"/><path d="M46.0,127.3 A32,32 0 0 1 57.7,139.0" fill="none" stroke="#178a4e" stroke-width="1.4"/><path d="M194.4,60.1 A18,18 0 0 1 192.0,51.1" fill="none" stroke="#b93a32" stroke-width="1.4"/><text x="51.3" y="101.9" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">8</text><text x="127.5" y="170.8" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">13</text><text x="150.0" y="43.1" font-family="Inter" font-size="11" fill="#b93a32" text-anchor="middle" font-weight="700">?</text><text x="247.5" y="43.1" font-family="Inter" font-size="11" fill="#b93a32" text-anchor="middle" font-weight="700">?</text></svg></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Açıortay: m(DAE) = m(EAB) = 30°. DC ∥ AB olduğundan iç ters açılar: m(DEA) = m(EAB) = 30°.</div></div>
+      <div class="adim"><span class="n">2</span><div>ADE üçgeninde iki açı 30° → <b>ikizkenar</b>: |DE| = |AD| = 8 cm. |DC| = |AB| = 13 olduğundan |EC| = 13 − 8 = 5 cm.</div></div>
+      <div class="adim"><span class="n">3</span><div>D, E, C doğrusal: m(AEC) = 180° − m(DEA) = 180° − 30° = 150°.</div></div>
+      <span class="cevap">a) |DE| = 8 cm, |EC| = 5 cm · b) 150°</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 5</span><span class="tur">Deltoit · Köşegen ve simetri</span></div>
+      <div class="ikili">
+        <div>
+          <p>ABCD deltoidinde |AB| = |AD| = 13 cm, |CB| = |CD| = 15 cm ve |BD| = 24 cm’dir.</p>
+          <div class="alt-soru"><b class="h">a)</b> [AC] köşegeninin uzunluğunu bulunuz.</div>
+          <div class="alt-soru"><b class="h">b)</b> Deltoidin simetri eksenini belirtip gerekçelendiriniz.</div>
+        </div>
+        <div class="sekil"><svg viewBox="0 0 250 160" width="250" xmlns="http://www.w3.org/2000/svg"><polygon points="125.0,15.0 41.0,50.0 125.0,113.0 209.0,50.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><line x1="41.0" y1="50.0" x2="209.0" y2="50.0" stroke="#2563a8" stroke-width="1.2" stroke-dasharray="5 3"/><line x1="125.0" y1="15.0" x2="125.0" y2="113.0" stroke="#2563a8" stroke-width="1.2" stroke-dasharray="5 3"/><polyline points="131.0,50.0 131.0,56.0 125.0,56.0" fill="none" stroke="#1d2a24" stroke-width="1.1"/><text x="125.0" y="8.2" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="30.0" y="53.3" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="125.0" y="128.2" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="220.0" y="53.3" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><text x="116.0" y="63.0" font-family="Inter" font-size="10" fill="#2563a8" text-anchor="middle" font-weight="700">E</text><text x="86.8" y="45.6" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">13</text><text x="163.2" y="45.6" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">13</text><text x="77.0" y="93.3" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">15</text><text x="173.0" y="93.3" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">15</text><line x1="84.7" y1="36.7" x2="81.3" y2="28.3" stroke="#1d2a24" stroke-width="1.2"/><line x1="168.7" y1="28.3" x2="165.3" y2="36.7" stroke="#1d2a24" stroke-width="1.2"/><line x1="84.3" y1="76.9" x2="78.9" y2="84.0" stroke="#1d2a24" stroke-width="1.2"/><line x1="87.1" y1="79.0" x2="81.7" y2="86.1" stroke="#1d2a24" stroke-width="1.2"/><line x1="171.1" y1="84.0" x2="165.7" y2="76.9" stroke="#1d2a24" stroke-width="1.2"/><line x1="168.3" y1="86.1" x2="162.9" y2="79.0" stroke="#1d2a24" stroke-width="1.2"/></svg></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>ABC ≅ ADC (K.K.K.: AB = AD, CB = CD, AC ortak) → [AC], A ve C açılarının açıortayıdır; ABD ikizkenar üçgeninde açıortay aynı zamanda kenarortay ve yükseklik: [AC] ⊥ [BD], |BE| = |ED| = 12.</div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m">|AE| = <span class="rt">√<span class="ri">13<sup>2</sup> − 12<sup>2</sup></span></span> = 5</span>, <span class="m">|EC| = <span class="rt">√<span class="ri">15<sup>2</sup> − 12<sup>2</sup></span></span> = 9</span> → |AC| = 14 cm.</div></div>
+      <div class="adim"><span class="n">3</span><div>Simetri ekseni <b>[AC] doğrusudur</b>: B ve D, AC’ye göre birbirinin yansımasıdır (BD ⊥ AC ve E orta nokta). [BD] simetri ekseni değildir, çünkü A ile C’yi eşleştirmez (|AE| ≠ |EC|).</div></div>
+      <span class="cevap">a) 14 cm · b) [AC] köşegeni</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 6</span><span class="tur">Yazılı tarzı · Gerçek yaşam · Orta noktalar</span></div>
+      <p>Bir belediye, köşegenleri |AC| = 14 m ve |BD| = 10 m olan dörtgen biçimli ABCD meydanının kenar orta noktalarını birleştirerek KLMN biçiminde bir çim alanı oluşturacak ve çim alanın etrafına çit çekecektir.</p>
+      <div class="alt-soru"><b class="h">a)</b> Gereken çitin uzunluğunu bulunuz.</div>
+      <div class="alt-soru"><b class="h">b)</b> Mimar, meydanın köşegenlerini birbirine dik yaparsa çim alanın hangi özel dörtgen olacağını gerekçesiyle açıklayınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Orta taban: |KL| = |NM| = 14 : 2 = 7 m, |LM| = |KN| = 10 : 2 = 5 m.</div></div>
+      <div class="adim"><span class="n">2</span><div>Çevre = 2 · (7 + 5) = 24 m (= |AC| + |BD|).</div></div>
+      <div class="adim"><span class="n">3</span><div>KL ∥ AC ve LM ∥ BD. AC ⊥ BD ise KL ⊥ LM; paralelkenarın bir açısı 90° ise tüm açıları 90° olur → <b>dikdörtgen</b>. (Kenarlar 7 ve 5 eşit olmadığından kare değildir.)</div></div>
+      <span class="cevap">a) 24 m · b) Dikdörtgen</span>
+    </div>
+  </div>
+
+</section>
+
+<!-- ================= KONU 4 ================= -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">4</div><div class="ad"><h2>Dörtgenlerde Alan Özellikleri</h2><div class="kod">MAT.11.2.1 · Üçgenlerin alan özelliklerinden dörtgenlerin alan özelliklerine muhakeme</div></div></div>
+
+  <p>Dörtgenin alanını bulmanın en sağlam yolu, onu <b>üçgenlere bölmek</b>tir. Önce üçgenle ilgili tek bir fikri iyi anla; bu bölümdeki her formül ondan çıkacak.</p>
+
+  <h3>Anahtar fikir: aynı yükseklik, tabanlarla orantılı alan</h3>
+  <div class="kutu formul"><span class="et">Kural</span>
+    <p>Üçgenin alanı <span class="m">A = <span class="fr"><span>taban · yükseklik</span><span>2</span></span></span>. Yükseklikleri <b>ortak</b> olan iki üçgenin alanları oranı, <b>tabanlarının oranına</b> eşittir. Tabanı ve yüksekliği aynı olan iki üçgenin alanları <b>eşittir</b>.</p>
+  </div>
+
+  <h3>Temel alan formülleri</h3>
+  <table class="tam sol">
+    <tr><th>Dörtgen</th><th>Alan</th><th>Gerekçe</th></tr>
+    <tr><td>Paralelkenar</td><td><span class="m">A = <span class="v">a</span> · <span class="v">h</span><sub><span class="v">a</span></sub></span></td><td>Köşegen onu iki eş üçgene ayırır: <span class="m">2 · <span class="fr"><span><span class="v">a</span> · <span class="v">h</span></span><span>2</span></span></span></td></tr>
+    <tr><td>Dikdörtgen / kare</td><td><span class="m"><span class="v">a</span> · <span class="v">b</span></span> / <span class="m"><span class="v">a</span><sup>2</sup></span></td><td>Paralelkenarın özel hâli</td></tr>
+    <tr><td>Yamuk</td><td><span class="m">A = <span class="fr"><span><span class="v">a</span> + <span class="v">c</span></span><span>2</span></span> · <span class="v">h</span></span></td><td>Bir köşegen iki üçgene ayırır: <span class="m"><span class="fr"><span><span class="v">a</span><span class="v">h</span></span><span>2</span></span> + <span class="fr"><span><span class="v">c</span><span class="v">h</span></span><span>2</span></span></span></td></tr>
+    <tr><td>Köşegenleri dik dörtgen (eşkenar dörtgen, kare, deltoit...)</td><td><span class="m">A = <span class="fr"><span><span class="v">e</span> · <span class="v">f</span></span><span>2</span></span></span></td><td>Köşegenlerden biri tabanı, diğerinin parçaları yükseklikleri olan iki üçgen</td></tr>
+  </table>
+  <div class="kutu dikkat"><span class="et">Dikkat</span>
+    <p>Paralelkenarda yükseklik, <b>tabana dik</b> uzaklıktır; eğik kenar değildir. İki farklı taban için iki farklı yükseklik vardır ama alan aynıdır: <span class="m"><span class="v">a</span> · <span class="v">h</span><sub><span class="v">a</span></sub> = <span class="v">b</span> · <span class="v">h</span><sub><span class="v">b</span></sub></span>. Paralelkenarın iki köşegeni de onu <b>alanları eşit dört üçgene</b> ayırır.</p>
+  </div>
+
+  <h3>Köşegenlerin ayırdığı dört üçgen</h3>
+  <div class="ikili">
+    <div>
+      <div class="kutu formul" style="margin-top:0"><span class="et">Önerme</span>
+        <p>Dışbükey ABCD dörtgeninde köşegenler E’de kesişsin. S<sub>1</sub> = A(ABE), S<sub>2</sub> = A(BCE), S<sub>3</sub> = A(CDE), S<sub>4</sub> = A(DAE) ise</p>
+        <div class="blok"><b>S<sub>1</sub> · S<sub>3</sub> = S<sub>2</sub> · S<sub>4</sub></b></div>
+        <p>(karşılıklı üçgenlerin alanları çarpımı eşit)</p>
+      </div>
+    </div>
+    <div class="sekil"><svg viewBox="0 0 320 205" width="320" xmlns="http://www.w3.org/2000/svg"><polygon points="25.0,120.0 150.0,195.0 300.0,95.0 120.0,18.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><line x1="25.0" y1="120.0" x2="300.0" y2="95.0" stroke="#2563a8" stroke-width="1.3"/><line x1="150.0" y1="195.0" x2="120.0" y2="18.0" stroke="#2563a8" stroke-width="1.3"/><text x="14.1" y="125.3" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="150.2" y="210.2" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="311.0" y="98.3" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="116.6" y="11.7" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><text x="145.6" y="105.9" font-family="Inter" font-size="11" fill="#2563a8" text-anchor="middle" font-weight="700">E</text><text x="103.5" y="145.6" font-family="Inter" font-size="13" fill="#178a4e" text-anchor="middle" font-weight="700">S₁</text><text x="195.2" y="137.3" font-family="Inter" font-size="13" fill="#178a4e" text-anchor="middle" font-weight="700">S₂</text><text x="185.2" y="78.3" font-family="Inter" font-size="13" fill="#178a4e" text-anchor="middle" font-weight="700">S₃</text><text x="93.5" y="86.6" font-family="Inter" font-size="13" fill="#178a4e" text-anchor="middle" font-weight="700">S₄</text></svg></div>
+  </div>
+  <div class="ikili">
+    <div>
+      <p><b>İspat.</b> ABE ve BCE üçgenlerinin tabanları [AE] ve [EC] aynı doğru (AC) üzerindedir; ikisinin de yüksekliği B’den AC’ye inen [BH] dikmesidir. Bu yüzden</p>
+      <div class="blok"><span class="fr"><span>S<sub>1</sub></span><span>S<sub>2</sub></span></span> = <span class="fr"><span>|AE|</span><span>|EC|</span></span></div>
+      <p>Aynı şekilde DAE ve CDE’nin yüksekliği D’den AC’ye inen dikmedir: <span class="m"><span class="fr"><span>S<sub>4</sub></span><span>S<sub>3</sub></span></span> = <span class="fr"><span>|AE|</span><span>|EC|</span></span></span>.</p>
+      <p>Oranlar eşit: <span class="m"><span class="fr"><span>S<sub>1</sub></span><span>S<sub>2</sub></span></span> = <span class="fr"><span>S<sub>4</sub></span><span>S<sub>3</sub></span></span> ⇒ S<sub>1</sub> · S<sub>3</sub> = S<sub>2</sub> · S<sub>4</sub></span>. ∎</p>
+    </div>
+    <div class="sekil"><svg viewBox="0 0 320 205" width="280" xmlns="http://www.w3.org/2000/svg"><polygon points="25.0,120.0 150.0,195.0 300.0,95.0 120.0,18.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><line x1="25.0" y1="120.0" x2="300.0" y2="95.0" stroke="#2563a8" stroke-width="1.3"/><line x1="150.0" y1="195.0" x2="120.0" y2="18.0" stroke="#2563a8" stroke-width="1.3"/><line x1="150.0" y1="195.0" x2="142.2" y2="109.3" stroke="#b93a32" stroke-width="1.3" stroke-dasharray="4 3"/><polyline points="148.2,108.8 148.7,114.8 142.8,115.3" fill="none" stroke="#b93a32" stroke-width="1.1"/><text x="14.1" y="125.3" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="150.2" y="210.2" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="311.0" y="98.3" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="116.6" y="11.7" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><text x="123.6" y="103.9" font-family="Inter" font-size="11" fill="#2563a8" text-anchor="middle" font-weight="700">E</text><text x="148.2" y="123.3" font-family="Inter" font-size="10" fill="#b93a32" text-anchor="middle" font-weight="700">H</text><text x="93.5" y="147.6" font-family="Inter" font-size="12" fill="#178a4e" text-anchor="middle" font-weight="700">S₁</text><text x="205.2" y="139.3" font-family="Inter" font-size="12" fill="#178a4e" text-anchor="middle" font-weight="700">S₂</text></svg></div>
+  </div>
+
+  <h3>Yamukta köşegenlerin ayırdığı alanlar</h3>
+  <div class="ikili">
+    <div>
+      <p>AB ∥ DC olan yamukta ABD ve ABC üçgenlerinin tabanı (AB) ve yüksekliği (<span class="v">h</span>) aynıdır → <span class="m">A(ABD) = A(ABC)</span>. İkisinden ortak ABE çıkarılırsa:</p>
+      <div class="kutu formul"><span class="et">Kural</span>
+        <p><b>Yan üçgenlerin alanları eşittir:</b> A(AED) = A(BEC) = <span class="v">S</span>.<br>
+        Önermeye göre <span class="m">A(DEC) · A(AEB) = <span class="v">S</span><sup>2</sup></span>.<br>
+        DEC ∼ BEA (benzer) ve benzerlik oranı <span class="m"><span class="v">k</span> = <span class="fr"><span>|DC|</span><span>|AB|</span></span></span> → <span class="m"><span class="fr"><span>A(DEC)</span><span>A(AEB)</span></span> = <span class="v">k</span><sup>2</sup></span>.</p>
+      </div>
+    </div>
+    <div class="sekil"><svg viewBox="0 0 300 185" width="260" xmlns="http://www.w3.org/2000/svg"><polygon points="25.0,165.0 275.0,165.0 190.0,35.0 90.0,35.0" fill="none" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><polygon points="25.0,165.0 275.0,165.0 90.0,35.0" fill="rgba(23,138,78,0.12)" stroke="#178a4e" stroke-width="1.4" stroke-linejoin="round"/><polygon points="25.0,165.0 275.0,165.0 190.0,35.0" fill="rgba(37,99,168,0.10)" stroke="#2563a8" stroke-width="1.4" stroke-dasharray="5 3" stroke-linejoin="round"/><text x="15.3" y="174.4" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="284.8" y="174.1" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="196.3" y="30.2" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="82.9" y="30.8" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><line x1="90.0" y1="35.0" x2="90.0" y2="165.0" stroke="#b93a32" stroke-width="1.1" stroke-dasharray="3 3"/><line x1="190.0" y1="35.0" x2="190.0" y2="165.0" stroke="#b93a32" stroke-width="1.1" stroke-dasharray="3 3"/><text x="84.0" y="105.0" font-family="Inter" font-size="11" fill="#b93a32" text-anchor="end" font-weight="700" font-style="italic">h</text><text x="196.0" y="105.0" font-family="Inter" font-size="11" fill="#b93a32" text-anchor="start" font-weight="700" font-style="italic">h</text></svg></div>
+  </div>
+  <div class="kutu ipucu"><span class="et">Kısa yol</span>
+    <p>|DC| : |AB| = 1 : 2 ise alanlar (üst : yan : yan : alt) = <b>1 : 2 : 2 : 4</b>. Genel olarak <span class="v">c</span> : <span class="v">a</span> oranında <span class="m"><span class="v">c</span><sup>2</sup> : <span class="v">ac</span> : <span class="v">ac</span> : <span class="v">a</span><sup>2</sup></span>.</p>
+  </div>
+
+  <h3>Çözümlü örnekler</h3>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Paralelkenar · İki yükseklik</span></div>
+      <div class="ikili">
+        <div><p>ABCD paralelkenarında |AB| = 15 cm, |AD| = 10 cm ve D’den [AB]’ye inen dikme |DH| = 8 cm’dir.</p>
+          <div class="alt-soru"><b class="h">a)</b> Alanı bulunuz. <b class="h">b)</b> [AD] kenarına ait yüksekliği bulunuz.</div></div>
+        <div class="sekil"><svg viewBox="0 0 345 170" width="345" xmlns="http://www.w3.org/2000/svg"><polygon points="20.0,145.0 230.0,145.0 314.0,33.0 104.0,33.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><line x1="104.0" y1="33.0" x2="104.0" y2="145.0" stroke="#b93a32" stroke-width="1.3" stroke-dasharray="4 3"/><polyline points="111.0,145.0 111.0,138.0 104.0,138.0" fill="none" stroke="#b93a32" stroke-width="1.1"/><text x="9.7" y="153.1" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="238.2" y="156.5" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="324.3" y="33.3" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="95.8" y="29.9" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><text x="52.4" y="85.6" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">10</text><text x="125.0" y="160.8" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">15</text><text x="110.0" y="95.0" font-family="Inter" font-size="12" fill="#b93a32" text-anchor="start" font-weight="700">8</text><text x="104.0" y="159.0" font-family="Inter" font-size="10" fill="#b93a32" text-anchor="middle" font-weight="700">H</text></svg></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><span class="m">A = |AB| · |DH| = 15 · 8 = 120</span> cm².</div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m">|AD| · <span class="v">h</span><sub>AD</sub> = 120 ⇒ 10 · <span class="v">h</span> = 120 ⇒ <span class="v">h</span> = 12</span> cm.</div></div>
+      <span class="cevap">a) 120 cm² · b) 12 cm</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Eşkenar dörtgen</span></div>
+      <div class="ikili">
+        <div><p>Köşegen uzunlukları 40 cm ve 30 cm olan eşkenar dörtgen biçimli bir pano için:</p>
+          <div class="alt-soru"><b class="h">a)</b> Kenar uzunluğunu, <b class="h">b)</b> alanını, <b class="h">c)</b> yüksekliğini bulunuz.</div></div>
+        <div class="sekil"><svg viewBox="0 0 250 150" width="250" xmlns="http://www.w3.org/2000/svg"><polygon points="55.0,72.0 125.0,19.5 195.0,72.0 125.0,124.5" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><line x1="55.0" y1="72.0" x2="195.0" y2="72.0" stroke="#2563a8" stroke-width="1.2" stroke-dasharray="5 3"/><line x1="125.0" y1="19.5" x2="125.0" y2="124.5" stroke="#2563a8" stroke-width="1.2" stroke-dasharray="5 3"/><polyline points="131.0,72.0 131.0,66.0 125.0,66.0" fill="none" stroke="#1d2a24" stroke-width="1.1"/><text x="44.0" y="76.2" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="125.0" y="12.7" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="206.0" y="76.2" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="125.0" y="139.7" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><text x="117.0" y="85.0" font-family="Inter" font-size="10" fill="#2563a8" text-anchor="middle" font-weight="700">O</text><text x="90.0" y="68.0" font-family="Inter" font-size="10" fill="#2563a8" text-anchor="middle" font-weight="700">20</text><text x="160.0" y="68.0" font-family="Inter" font-size="10" fill="#2563a8" text-anchor="middle" font-weight="700">20</text><text x="131.0" y="48.0" font-family="Inter" font-size="10" fill="#2563a8" text-anchor="start" font-weight="700">15</text><text x="131.0" y="103.0" font-family="Inter" font-size="10" fill="#2563a8" text-anchor="start" font-weight="700">15</text><line x1="87.3" y1="42.1" x2="92.7" y2="49.4" stroke="#1d2a24" stroke-width="1.2"/><line x1="162.7" y1="42.1" x2="157.3" y2="49.4" stroke="#1d2a24" stroke-width="1.2"/><line x1="162.7" y1="101.8" x2="157.3" y2="94.7" stroke="#1d2a24" stroke-width="1.2"/><line x1="87.3" y1="101.8" x2="92.7" y2="94.7" stroke="#1d2a24" stroke-width="1.2"/></svg></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Köşegenler birbirini dik ortalar: yarılar 20 ve 15. <span class="m"><span class="v">a</span> = <span class="rt">√<span class="ri">20<sup>2</sup> + 15<sup>2</sup></span></span> = <span class="rt">√<span class="ri">625</span></span> = 25</span> cm.</div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m">A = <span class="fr"><span>40 · 30</span><span>2</span></span> = 600</span> cm².</div></div>
+      <div class="adim"><span class="n">3</span><div>Eşkenar dörtgen bir paralelkenardır: <span class="m">25 · <span class="v">h</span> = 600 ⇒ <span class="v">h</span> = 24</span> cm.</div></div>
+      <span class="cevap">a) 25 cm · b) 600 cm² · c) 24 cm</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Köşegenlerin ayırdığı alanlar</span></div>
+      <p>Dışbükey ABCD dörtgeninde köşegenler E’de kesişiyor. A(ABE) = 12 m², A(BCE) = 18 m², A(CDE) = 21 m²’dir. Dörtgenin alanı kaç m²’dir? Ayrıca |AE| : |EC| oranını bulunuz.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><span class="m">S<sub>1</sub> · S<sub>3</sub> = S<sub>2</sub> · S<sub>4</sub> ⇒ 12 · 21 = 18 · S<sub>4</sub> ⇒ 252 = 18 · S<sub>4</sub> ⇒ S<sub>4</sub> = 14</span> m².</div></div>
+      <div class="adim"><span class="n">2</span><div>Alan = 12 + 18 + 21 + 14 = 65 m².</div></div>
+      <div class="adim"><span class="n">3</span><div>Ortak yükseklik: <span class="m"><span class="fr"><span>|AE|</span><span>|EC|</span></span> = <span class="fr"><span>S<sub>1</sub></span><span>S<sub>2</sub></span></span> = <span class="fr"><span>12</span><span>18</span></span> = <span class="fr"><span>2</span><span>3</span></span></span> (kontrol: <span class="m">14 : 21 = 2 : 3</span> ✓).</div></div>
+      <span class="cevap">65 m² · |AE| : |EC| = 2 : 3</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Gerçek yaşam · Yamuk</span></div>
+      <div class="ikili">
+        <div>
+          <p>AB ∥ DC olan yamuk biçimli bir bahçe, köşegen yollarıyla dört parsele ayrılmıştır. A(DEC) = 8 m² ve A(AEB) = 50 m²’dir.</p>
+          <div class="alt-soru"><b class="h">a)</b> Yan parsellerin (<span class="v">x</span> ve <span class="v">y</span>) alanlarını bulunuz.</div>
+          <div class="alt-soru"><b class="h">b)</b> Bahçenin toplam alanını bulunuz.</div>
+          <div class="alt-soru"><b class="h">c)</b> |DC| : |AB| oranını bulunuz.</div>
+        </div>
+        <div class="sekil"><svg viewBox="0 0 300 185" width="300" xmlns="http://www.w3.org/2000/svg"><polygon points="25.0,165.0 275.0,165.0 190.0,35.0 90.0,35.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><line x1="25.0" y1="165.0" x2="190.0" y2="35.0" stroke="#2563a8" stroke-width="1.3"/><line x1="275.0" y1="165.0" x2="90.0" y2="35.0" stroke="#2563a8" stroke-width="1.3"/><text x="15.3" y="174.4" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="284.8" y="174.1" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="196.3" y="30.2" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="82.9" y="30.8" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><text x="142.9" y="65.1" font-family="Inter" font-size="10" fill="#2563a8" text-anchor="middle" font-weight="700">E</text><text x="141.0" y="49.4" font-family="Inter" font-size="12" fill="#178a4e" text-anchor="middle" font-weight="700">8</text><text x="147.6" y="138.0" font-family="Inter" font-size="13" fill="#178a4e" text-anchor="middle" font-weight="700">50</text><text x="86.0" y="94.7" font-family="Inter" font-size="13" fill="#b93a32" text-anchor="middle" font-weight="700" font-style="italic">x</text><text x="202.6" y="94.7" font-family="Inter" font-size="13" fill="#b93a32" text-anchor="middle" font-weight="700" font-style="italic">y</text></svg></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Yamukta yan üçgenler eşit: <span class="m"><span class="v">x</span> = <span class="v">y</span></span>. Gerekçe: A(ABD) = A(ABC) (ortak taban AB, eşit yükseklik), ortak ABE çıkarılır.</div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m"><span class="v">x</span> · <span class="v">y</span> = 8 · 50 ⇒ <span class="v">x</span><sup>2</sup> = 400 ⇒ <span class="v">x</span> = 20</span> m².</div></div>
+      <div class="adim"><span class="n">3</span><div>Toplam = 8 + 50 + 20 + 20 = 98 m².</div></div>
+      <div class="adim"><span class="n">4</span><div>DEC ∼ BEA: <span class="m"><span class="v">k</span><sup>2</sup> = <span class="fr"><span>8</span><span>50</span></span> = <span class="fr"><span>4</span><span>25</span></span> ⇒ <span class="v">k</span> = <span class="fr"><span>2</span><span>5</span></span></span>.</div></div>
+      <span class="cevap">a) 20 m², 20 m² · b) 98 m² · c) 2 : 5</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 5</span><span class="tur">Yamuk · Oranla parçalama</span></div>
+      <p>Tabanları |DC| = 12 m, |AB| = 24 m ve yüksekliği 10 m olan bir yamukta köşegenler E’de kesişiyor. Köşegenlerin ayırdığı dört üçgenin alanlarını bulunuz.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Toplam alan <span class="m">= <span class="fr"><span>12 + 24</span><span>2</span></span> · 10 = 180</span> m².</div></div>
+      <div class="adim"><span class="n">2</span><div>Oran <span class="m"><span class="v">k</span> = 12 : 24 = 1 : 2</span> → üst : yan : yan : alt = 1 : 2 : 2 : 4, toplam 9 pay. 1 pay = 180 : 9 = 20.</div></div>
+      <div class="adim"><span class="n">3</span><div>A(DEC) = 20, A(AED) = A(BEC) = 40, A(AEB) = 80 m². (Kontrol: <span class="m">20 · 80 = 40 · 40</span> ✓)</div></div>
+      <span class="cevap">20, 40, 40, 80 m²</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 6</span><span class="tur">Yazılı tarzı · Muhakeme</span></div>
+      <p>Bir marangoz, ikizkenar yamuk biçimli bir dolap arkalığına çapraz iki destek çubuğu ([AC] ve [BD]) yerleştiriyor. Tabanlar |DC| = 10 cm ve |AB| = 30 cm, çubuklar birbirini dik kesiyor.</p>
+      <div class="alt-soru"><b class="h">a)</b> Arkalığın yüksekliğini bulunuz. <b class="h">b)</b> Arkalığın alanını bulunuz.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>İkizkenar yamukta köşegenler eşit ve E simetri ekseni üzerinde: |ED| = |EC|, |EA| = |EB|. Köşegenler dik → DEC ve AEB <b>ikizkenar dik üçgen</b>; tabana ait yükseklik, hipotenüsün yarısıdır.</div></div>
+      <div class="adim"><span class="n">2</span><div>E’nin DC’ye uzaklığı 10 : 2 = 5, AB’ye uzaklığı 30 : 2 = 15 → <span class="m"><span class="v">h</span> = 5 + 15 = 20</span> cm.</div></div>
+      <div class="adim"><span class="n">3</span><div><span class="m">A = <span class="fr"><span>10 + 30</span><span>2</span></span> · 20 = 400</span> cm². (Köşegenleri dik ikizkenar yamukta <span class="m">A = <span class="v">h</span><sup>2</sup></span> olur.)</div></div>
+      <span class="cevap">a) 20 cm · b) 400 cm²</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ÖZET ================= -->
+<section class="ozet">
+  <div class="konu-bas"><div class="no">★</div><div class="ad"><h2>Yazılı Öncesi Hızlı Tekrar</h2><div class="kod">Tüm konuların özeti</div></div></div>
+  <div class="ozet-grid">
+    <div class="kutu tanim"><span class="et">Araştırma sorusu</span>
+      <p>Grup belli, iki <b>nicel</b> değişken açık, birimli, ölçülebilir. Kalıp: “[Grup]’ta [X] ile [Y] arasında ilişki var mıdır?”</p></div>
+    <div class="kutu formul"><span class="et">Serpme diyagramı + BSO</span>
+      <p>Eksen adı + birim, eşit aralık, noktaları birleştirme. <span class="v">x̄</span>, <span class="v">ȳ</span> çizgileri → 4 bölge.</p>
+      <p class="m" style="white-space:normal">BSO = [(SÜ + SA) − (SolÜ + SağA)] / n</p></div>
+    <div class="kutu formul"><span class="et">Yön ve güç</span>
+      <p>İşaret → yön (+ birlikte artar, − biri artarken diğeri azalır). |BSO| ve noktaların şeridi → güç: &lt; 0,3 zayıf, 0,3–0,7 orta, ≥ 0,7 güçlü.</p></div>
+    <div class="kutu dikkat"><span class="et">Yorum tartışma</span>
+      <p>İlişki ≠ neden. Gizli değişken ara. Aykırı değer BSO’yu değiştirir. Örneklemi aşan genelleme ve veri aralığı dışı tahmin yapma. “Bu verilerde ... eğilimindedir.”</p></div>
+    <div class="kutu formul"><span class="et">Açı · kenar · köşegen</span>
+      <p>İç açılar 360°. Paralelkenar: köşegenler ortalar. Dikdörtgen: + eşit. Eşkenar dörtgen: + dik. Deltoit: dik, biri ortalar, 1 simetri ekseni. İkizkenar yamuk: köşegenler eşit, 1 eksen.</p></div>
+    <div class="kutu formul"><span class="et">Orta noktalar</span>
+      <p>Kenar orta noktaları → <b>paralelkenar</b>, çevresi |AC| + |BD|, alanı ABCD’nin yarısı. Köşegenler dik → dikdörtgen; eşit → eşkenar dörtgen. Yamuk orta tabanı (<span class="v">a</span> + <span class="v">c</span>)/2.</p></div>
+    <div class="kutu formul"><span class="et">Alan formülleri</span>
+      <p>Paralelkenar <span class="v">a</span>·<span class="v">h</span> · Yamuk (<span class="v">a</span>+<span class="v">c</span>)/2·<span class="v">h</span> · Köşegenleri dik: <span class="v">e</span>·<span class="v">f</span>/2 (eşkenar dörtgen, kare, deltoit)</p></div>
+    <div class="kutu formul"><span class="et">Köşegenlerin ayırdığı alanlar</span>
+      <p>Her dörtgen: S<sub>1</sub>·S<sub>3</sub> = S<sub>2</sub>·S<sub>4</sub>. Yamuk: yan üçgenler eşit (<span class="v">S</span>), üst·alt = <span class="v">S</span><sup>2</sup>, oran <span class="v">k</span> ⇒ alanlar oranı <span class="v">k</span><sup>2</sup>.</p></div>
+  </div>
+  <h3>Yazılıda en sık yapılan hatalar</h3>
+  <div class="kutu hata"><span class="et">Bunlara dikkat</span>
+    <ul>
+      <li>Eksenlere değişken adını ve <b>birimi</b> yazmamak; eşit aralıklı ölçek kullanmamak; noktaları çizgiyle birleştirmek.</li>
+      <li>Ortalama yerine <b>ortanca</b> ya da eksenin ortasından çizgi çekmek. Ortalamayı mutlaka hesapla.</li>
+      <li>Ortalama çizgisi üzerindeki noktayı bir bölgeye saymak ya da paydadan çıkarmak.</li>
+      <li>“Negatif = zayıf” sanmak. İşaret yön, büyüklük güç bildirir.</li>
+      <li>“İlişki var, demek ki neden oluyor” demek. Yazılıda bu yorum <b>her zaman</b> hatalı kabul edilir.</li>
+      <li>Paralelkenarda yükseklik yerine eğik kenarı kullanmak.</li>
+      <li>Yamukta yan üçgenlerin eşitliğini <b>gerekçesiz</b> kullanmak. “Ortak taban ve eşit yükseklik” cümlesini yaz.</li>
+      <li>Her paralelkenarın köşegenlerinin dik ya da eşit olduğunu sanmak.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= DENEME ================= -->
+<section class="deneme">
+  <div class="deneme-ust"><div><h2>Deneme Yazılısı</h2><div class="bilgi">11. Sınıf Matematik · 1. Dönem 1. Ortak Yazılı · Süre: 40 dk · 100 puan</div></div><div class="bilgi">Senaryo tarzı: açık uçlu</div>
+    <div class="kim"><span>Adı Soyadı:</span><span>Sınıfı / No:</span><span>Puan:</span></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">1.</span> Bir kafenin sahibi, kafeye gelen müşteri sayısının günden güne değiştiğini fark etmiş ve bu değişimin hava durumuyla ilgili ölçülebilir bir değişkenle ilişkili olup olmadığını araştırmak istemiştir.
+    <div class="alt-soru"><b class="h">a)</b> Bu duruma uygun, iki nicel değişken içeren bir araştırma sorusu yazınız. <span class="puan">5 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Sorunuzdaki iki değişkenin adını, ölçü birimini ve nasıl ölçüleceğini yazınız. <span class="puan">5 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">15 puan</span><span class="no">2.</span> Bir okul kütüphanesi, 8 öğrencinin bir dönemde okuduğu kitap sayısı ile dönem sonundaki kelime testi puanlarını kaydetmiştir.
+    <table class="tam" style="margin:2mm 0">
+      <tr><th>Öğrenci</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+      <tr><th>Kitap sayısı</th><td>1</td><td>2</td><td>3</td><td>4</td><td>6</td><td>7</td><td>8</td><td>9</td></tr>
+      <tr><th>Kelime testi puanı</th><td>48</td><td>55</td><td>52</td><td>63</td><td>58</td><td>70</td><td>74</td><td>80</td></tr>
+    </table>
+    <div class="ikili">
+      <div>
+        <div class="alt-soru"><b class="h">a)</b> Verilerin serpme diyagramını yandaki koordinat düzleminde çiziniz. <span class="puan">5 p</span></div>
+        <div class="alt-soru"><b class="h">b)</b> Ortalama çizgilerini çizerek dört bölgedeki nokta sayılarını ve bölgelere göre sayım oranını (BSO) işlemlerinizi göstererek bulunuz. İlişkinin yönünü ve gücünü yorumlayınız. <span class="puan">10 p</span></div>
+      </div>
+      <div class="sekil"><svg viewBox="0 0 330 215" width="330" xmlns="http://www.w3.org/2000/svg"><line x1="50.0" y1="14" x2="50.0" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="50.0" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">0</text><line x1="76.6" y1="14" x2="76.6" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="76.6" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">1</text><line x1="103.2" y1="14" x2="103.2" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="103.2" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">2</text><line x1="129.8" y1="14" x2="129.8" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="129.8" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">3</text><line x1="156.4" y1="14" x2="156.4" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="156.4" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">4</text><line x1="183.0" y1="14" x2="183.0" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="183.0" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">5</text><line x1="209.6" y1="14" x2="209.6" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="209.6" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">6</text><line x1="236.2" y1="14" x2="236.2" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="236.2" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">7</text><line x1="262.8" y1="14" x2="262.8" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="262.8" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">8</text><line x1="289.4" y1="14" x2="289.4" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="289.4" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">9</text><line x1="316.0" y1="14" x2="316.0" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="316.0" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">10</text><line x1="50" y1="175.0" x2="316" y2="175.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="178.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">45</text><line x1="50" y1="154.9" x2="316" y2="154.9" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="158.4" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">50</text><line x1="50" y1="134.8" x2="316" y2="134.8" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="138.2" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">55</text><line x1="50" y1="114.6" x2="316" y2="114.6" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="118.1" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">60</text><line x1="50" y1="94.5" x2="316" y2="94.5" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="98.0" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">65</text><line x1="50" y1="74.4" x2="316" y2="74.4" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="77.9" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">70</text><line x1="50" y1="54.2" x2="316" y2="54.2" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="57.8" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">75</text><line x1="50" y1="34.1" x2="316" y2="34.1" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="37.6" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">80</text><line x1="50" y1="14.0" x2="316" y2="14.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="17.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">85</text><line x1="50" y1="175" x2="322" y2="175" stroke="#1d2a24" stroke-width="1.3"/><line x1="50" y1="175" x2="50" y2="8" stroke="#1d2a24" stroke-width="1.3"/><text x="183.0" y="210" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600">Bir dönemde okunan kitap sayısı</text><text x="12" y="94.5" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600" transform="rotate(-90 12 94.5)">Kelime testi puanı</text></svg></div>
+    </div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">15 puan</span><span class="no">3.</span> Bir dağcılık kulübü, bir yaz günü öğle saatinde aynı dağın farklı yüksekliklerindeki 8 noktada hava sıcaklığını ölçmüş ve sonuçları aşağıdaki serpme diyagramında göstermiştir.
+    <div class="sekil"><svg viewBox="0 0 330 210" width="330" xmlns="http://www.w3.org/2000/svg"><line x1="50.0" y1="14" x2="50.0" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="50.0" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">0</text><line x1="79.6" y1="14" x2="79.6" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="79.6" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">0,5</text><line x1="109.1" y1="14" x2="109.1" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="109.1" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">1</text><line x1="138.7" y1="14" x2="138.7" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="138.7" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">1,5</text><line x1="168.2" y1="14" x2="168.2" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="168.2" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">2</text><line x1="197.8" y1="14" x2="197.8" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="197.8" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">2,5</text><line x1="227.3" y1="14" x2="227.3" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="227.3" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">3</text><line x1="256.9" y1="14" x2="256.9" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="256.9" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">3,5</text><line x1="286.4" y1="14" x2="286.4" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="286.4" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">4</text><line x1="316.0" y1="14" x2="316.0" y2="170" stroke="#e1e9e4" stroke-width="0.8"/><text x="316.0" y="184" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">4,5</text><line x1="50" y1="170.0" x2="316" y2="170.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="173.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">0</text><line x1="50" y1="138.8" x2="316" y2="138.8" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="142.3" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">5</text><line x1="50" y1="107.6" x2="316" y2="107.6" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="111.1" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">10</text><line x1="50" y1="76.4" x2="316" y2="76.4" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="79.9" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">15</text><line x1="50" y1="45.2" x2="316" y2="45.2" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="48.7" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">20</text><line x1="50" y1="14.0" x2="316" y2="14.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="17.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">25</text><line x1="50" y1="170" x2="322" y2="170" stroke="#1d2a24" stroke-width="1.3"/><line x1="50" y1="170" x2="50" y2="8" stroke="#1d2a24" stroke-width="1.3"/><text x="183.0" y="205" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600">Deniz seviyesinden yükseklik (km)</text><text x="12" y="92.0" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600" transform="rotate(-90 12 92.0)">Hava sıcaklığı (°C)</text><circle cx="79.6" cy="20.2" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="109.1" cy="32.7" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="138.7" cy="57.7" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="168.2" cy="51.4" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="197.8" cy="88.9" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="227.3" cy="95.1" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="256.9" cy="113.8" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="286.4" cy="151.3" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/></svg></div>
+    <div class="alt-soru"><b class="h">a)</b> Yükseklik ile hava sıcaklığı arasındaki ilişkinin yönünü ve gücünü noktaların dağılımına dayanarak yorumlayınız. <span class="puan">5 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Kulüp üyesi Arda: “Eğilim devam eder; 7 km yükseklikte sıcaklık kesinlikle −15 °C olur.” demiştir. Bu yorumu değerlendiriniz. <span class="puan">5 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Üye Nil: “Bu ölçümler dünyadaki bütün dağlar için her mevsim geçerlidir.” demiştir. Yorumdaki hatayı açıklayınız. <span class="puan">5 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">4.</span> Bir ildeki 12 mahallede yapılan incelemede, mahalledeki <b>park sayısı</b> ile <b>kafe sayısı</b> arasında pozitif yönlü, güçlü bir ilişki bulunmuştur. Bir meclis üyesi şu yorumu yapmıştır: “Parklar kafe açılmasına neden oluyor. Bir mahalleye park yaparsak orada kesinlikle yeni kafeler açılır.”
+    <div class="alt-soru"><b class="h">a)</b> Yorumdaki istatistiksel hatayı belirleyip gerekçesiyle açıklayınız. <span class="puan">5 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Yorumu verilere uygun biçimde yeniden yazınız. <span class="puan">5 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">5.</span>
+    <div class="ikili">
+      <div>Bir mimar, köşegenleri birbirine dik ve uzunlukları |AC| = 18 m, |BD| = 12 m olan ABCD dörtgeni biçimindeki bir avlunun kenar orta noktalarını (K, L, M, N) birleştirerek bir havuz tasarlamıştır.
+        <div class="alt-soru"><b class="h">a)</b> KLMN havuzunun hangi özel dörtgen olduğunu üçgende orta taban özelliğini kullanarak gerekçelendiriniz. <span class="puan">6 p</span></div>
+        <div class="alt-soru"><b class="h">b)</b> Havuzun çevresini ve alanını bulunuz. <span class="puan">6 p</span></div>
+      </div>
+      <div class="sekil"><svg viewBox="0 0 260 178" width="260" xmlns="http://www.w3.org/2000/svg"><polygon points="30.0,92.0 90.0,162.0 210.0,92.0 90.0,42.0" fill="none" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><line x1="30.0" y1="92.0" x2="210.0" y2="92.0" stroke="#2563a8" stroke-width="1.1" stroke-dasharray="5 3"/><line x1="90.0" y1="162.0" x2="90.0" y2="42.0" stroke="#2563a8" stroke-width="1.1" stroke-dasharray="5 3"/><polyline points="96.0,92.0 96.0,86.0 90.0,86.0" fill="none" stroke="#2563a8" stroke-width="1.1"/><polygon points="60.0,127.0 150.0,127.0 150.0,67.0 60.0,67.0" fill="rgba(23,138,78,0.10)" stroke="#178a4e" stroke-width="1.8" stroke-linejoin="round"/><text x="19.0" y="95.5" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="87.5" y="176.9" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="221.0" y="95.7" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="87.1" y="35.6" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><circle cx="60.0" cy="127.0" r="2.6" fill="#178a4e"/><text x="50.8" y="137.0" font-family="Inter" font-size="11" fill="#178a4e" text-anchor="middle" font-weight="700">K</text><circle cx="150.0" cy="127.0" r="2.6" fill="#178a4e"/><text x="159.2" y="137.0" font-family="Inter" font-size="11" fill="#178a4e" text-anchor="middle" font-weight="700">L</text><circle cx="150.0" cy="67.0" r="2.6" fill="#178a4e"/><text x="159.2" y="64.7" font-family="Inter" font-size="11" fill="#178a4e" text-anchor="middle" font-weight="700">M</text><circle cx="60.0" cy="67.0" r="2.6" fill="#178a4e"/><text x="50.8" y="64.7" font-family="Inter" font-size="11" fill="#178a4e" text-anchor="middle" font-weight="700">N</text></svg></div>
+    </div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">6.</span>
+    <div class="ikili">
+      <div>Bir çatı penceresi, tabanları |DC| = 9 dm ve |AB| = 21 dm, yan kenarları 10 dm olan ikizkenar yamuk biçimindedir.
+        <div class="alt-soru"><b class="h">a)</b> Pencerenin yüksekliğini ve camın alanını bulunuz. <span class="puan">6 p</span></div>
+        <div class="alt-soru"><b class="h">b)</b> Pencereye [AC] boyunca bir destek çıtası takılacaktır. Çıtanın uzunluğunu bulunuz. <span class="puan">6 p</span></div>
+      </div>
+      <div class="sekil"><svg viewBox="0 0 275 150" width="275" xmlns="http://www.w3.org/2000/svg"><polygon points="20.0,125.0 251.0,125.0 185.0,37.0 86.0,37.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><text x="9.7" y="133.1" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="261.3" y="133.1" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="193.2" y="33.9" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="77.8" y="33.9" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><text x="135.5" y="30.9" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">9</text><text x="135.5" y="141.0" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">21</text><text x="41.0" y="75.8" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">10</text><text x="230.0" y="75.8" font-family="Inter" font-size="11" fill="#1d2a24" text-anchor="middle" font-weight="600">10</text><line x1="49.4" y1="78.3" x2="56.6" y2="83.7" stroke="#1d2a24" stroke-width="1.2"/><line x1="214.4" y1="83.7" x2="221.6" y2="78.3" stroke="#1d2a24" stroke-width="1.2"/></svg></div>
+    </div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">7.</span>
+    <div class="ikili">
+      <div>Bir duvar karosu, köşegenleri 16 cm ve 12 cm olan eşkenar dörtgen biçimindedir.
+        <div class="alt-soru"><b class="h">a)</b> Karonun bir kenar uzunluğunu ve çevresini bulunuz. <span class="puan">4 p</span></div>
+        <div class="alt-soru"><b class="h">b)</b> Karonun alanını bulunuz. <span class="puan">4 p</span></div>
+        <div class="alt-soru"><b class="h">c)</b> Karonun karşılıklı iki kenarı arasındaki uzaklığı (yüksekliğini) bulunuz. <span class="puan">4 p</span></div>
+      </div>
+      <div class="sekil"><svg viewBox="0 0 220 130" width="220" xmlns="http://www.w3.org/2000/svg"><polygon points="46.0,63.0 110.0,15.0 174.0,63.0 110.0,111.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><line x1="46.0" y1="63.0" x2="174.0" y2="63.0" stroke="#2563a8" stroke-width="1.1" stroke-dasharray="5 3"/><line x1="110.0" y1="15.0" x2="110.0" y2="111.0" stroke="#2563a8" stroke-width="1.1" stroke-dasharray="5 3"/><text x="35.0" y="67.2" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="110.0" y="8.2" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="185.0" y="67.2" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="110.0" y="126.2" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><line x1="75.3" y1="35.4" x2="80.7" y2="42.6" stroke="#1d2a24" stroke-width="1.2"/><line x1="144.7" y1="35.4" x2="139.3" y2="42.6" stroke="#1d2a24" stroke-width="1.2"/><line x1="144.7" y1="90.6" x2="139.3" y2="83.4" stroke="#1d2a24" stroke-width="1.2"/><line x1="75.3" y1="90.6" x2="80.7" y2="83.4" stroke="#1d2a24" stroke-width="1.2"/><text x="80.0" y="59.0" font-family="Inter" font-size="9.5" fill="#2563a8" text-anchor="middle" font-weight="700">16 cm</text><text x="114.0" y="40.0" font-family="Inter" font-size="9.5" fill="#2563a8" text-anchor="start" font-weight="700">12 cm</text></svg></div>
+    </div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">14 puan</span><span class="no">8.</span>
+    <div class="ikili">
+      <div>AB ∥ DC olan yamuk biçimli bir sergi alanı, [AC] ve [BD] koridorlarıyla dört bölmeye ayrılmıştır. A(DEC) = 27 m² ve A(AEB) = 48 m²’dir. (Koridorların genişliği ihmal edilmiştir.)
+        <div class="alt-soru"><b class="h">a)</b> Diğer iki bölmenin alanlarını ve sergi alanının toplam alanını gerekçeleriyle bulunuz. <span class="puan">8 p</span></div>
+        <div class="alt-soru"><b class="h">b)</b> |AB| = 16 m olduğuna göre |DC| uzunluğunu ve yamuğun yüksekliğini bulunuz. <span class="puan">6 p</span></div>
+      </div>
+      <div class="sekil"><svg viewBox="0 0 275 190" width="275" xmlns="http://www.w3.org/2000/svg"><polygon points="20.0,170.0 244.0,170.0 223.0,23.0 55.0,23.0" fill="#f4fbf7" stroke="#1d2a24" stroke-width="1.7" stroke-linejoin="round"/><line x1="20.0" y1="170.0" x2="223.0" y2="23.0" stroke="#2563a8" stroke-width="1.3"/><line x1="244.0" y1="170.0" x2="55.0" y2="23.0" stroke="#2563a8" stroke-width="1.3"/><text x="10.7" y="180.1" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">A</text><text x="253.1" y="180.4" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">B</text><text x="231.4" y="20.1" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">C</text><text x="46.9" y="19.8" font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle" font-weight="700">D</text><text x="136.0" y="78.0" font-family="Inter" font-size="10" fill="#2563a8" text-anchor="middle" font-weight="700">E</text><text x="138.0" y="46.0" font-family="Inter" font-size="11" fill="#178a4e" text-anchor="middle" font-weight="700">27 m²</text><text x="133.3" y="146.0" font-family="Inter" font-size="11" fill="#178a4e" text-anchor="middle" font-weight="700">48 m²</text></svg></div>
+    </div>
+    <div class="bosluk"></div></div>
+</section>
+
+<!-- ================= CEVAP ANAHTARI ================= -->
+<section class="anahtar">
+  <div class="konu-bas"><div class="no">✓</div><div class="ad"><h2>Cevap Anahtarı ve Çözümler</h2><div class="kod">Deneme yazılısının adım adım çözümü ve puanlama</div></div></div>
+
+  <div class="dsoru"><span class="no">1.</span> <b>(10 puan)</b>
+    <div class="adim"><span class="n">a</span><div>Örnek: “Bu kafeye bir günde gelen müşteri sayısı ile o günün öğle saatindeki hava sıcaklığı (°C) arasında bir ilişki var mıdır?” İki nicel değişkeni ilişkilendiren, grubu belirli her soru doğrudur. Tek değişkenli ya da nitel değişkenli (“hava yağmurlu mu?”) sorular kabul edilmez. <b>(5 p)</b></div></div>
+    <div class="adim"><span class="n">b</span><div>Müşteri sayısı (kişi): kasa fişleri ya da kapıdaki sayaçla gün sonunda sayılır. Hava sıcaklığı (°C): her gün aynı saatte termometreyle ölçülür. Yağış miktarı (mm) gibi seçenekler de kabul edilir. <b>(Her değişken için ad+birim 1,5 p, ölçme yolu 1 p)</b></div></div>
+  </div>
+
+  <div class="dsoru"><span class="no">2.</span> <b>(15 puan)</b>
+    <div class="ikili">
+      <div>
+        <div class="adim"><span class="n">a</span><div>Eksen adları ve birimleri, eşit ölçek, 8 nokta doğru yerde. <b>(5 p)</b></div></div>
+        <div class="adim"><span class="n">b</span><div><span class="m"><span class="v">x̄</span> = 40 : 8 = 5</span> kitap, <span class="m"><span class="v">ȳ</span> = 500 : 8 = 62,5</span> puan. <b>(2 p)</b></div></div>
+        <div class="adim"><span class="n"></span><div>Sağ üst: (7, 70), (8, 74), (9, 80) → 3<br>Sol alt: (1, 48), (2, 55), (3, 52) → 3<br>Sol üst: (4, 63) → 1 · Sağ alt: (6, 58) → 1 <b>(4 p)</b></div></div>
+      </div>
+      <div class="sekil"><svg viewBox="0 0 330 215" width="330" xmlns="http://www.w3.org/2000/svg"><line x1="50.0" y1="14" x2="50.0" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="50.0" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">0</text><line x1="76.6" y1="14" x2="76.6" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="76.6" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">1</text><line x1="103.2" y1="14" x2="103.2" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="103.2" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">2</text><line x1="129.8" y1="14" x2="129.8" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="129.8" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">3</text><line x1="156.4" y1="14" x2="156.4" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="156.4" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">4</text><line x1="183.0" y1="14" x2="183.0" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="183.0" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">5</text><line x1="209.6" y1="14" x2="209.6" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="209.6" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">6</text><line x1="236.2" y1="14" x2="236.2" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="236.2" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">7</text><line x1="262.8" y1="14" x2="262.8" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="262.8" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">8</text><line x1="289.4" y1="14" x2="289.4" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="289.4" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">9</text><line x1="316.0" y1="14" x2="316.0" y2="175" stroke="#e1e9e4" stroke-width="0.8"/><text x="316.0" y="189" font-family="Inter" font-size="10" text-anchor="middle" fill="#1d2a24">10</text><line x1="50" y1="175.0" x2="316" y2="175.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="178.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">45</text><line x1="50" y1="154.9" x2="316" y2="154.9" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="158.4" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">50</text><line x1="50" y1="134.8" x2="316" y2="134.8" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="138.2" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">55</text><line x1="50" y1="114.6" x2="316" y2="114.6" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="118.1" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">60</text><line x1="50" y1="94.5" x2="316" y2="94.5" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="98.0" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">65</text><line x1="50" y1="74.4" x2="316" y2="74.4" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="77.9" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">70</text><line x1="50" y1="54.2" x2="316" y2="54.2" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="57.8" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">75</text><line x1="50" y1="34.1" x2="316" y2="34.1" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="37.6" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">80</text><line x1="50" y1="14.0" x2="316" y2="14.0" stroke="#e1e9e4" stroke-width="0.8"/><text x="44" y="17.5" font-family="Inter" font-size="10" text-anchor="end" fill="#1d2a24">85</text><line x1="50" y1="175" x2="322" y2="175" stroke="#1d2a24" stroke-width="1.3"/><line x1="50" y1="175" x2="50" y2="8" stroke="#1d2a24" stroke-width="1.3"/><text x="183.0" y="210" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600">Bir dönemde okunan kitap sayısı</text><text x="12" y="94.5" font-family="Inter" font-size="10.5" text-anchor="middle" fill="#1d2a24" font-weight="600" transform="rotate(-90 12 94.5)">Kelime testi puanı</text><line x1="183.0" y1="14" x2="183.0" y2="175" stroke="#2563a8" stroke-width="1.3" stroke-dasharray="5 3"/><line x1="50" y1="104.6" x2="316" y2="104.6" stroke="#2563a8" stroke-width="1.3" stroke-dasharray="5 3"/><text x="186.0" y="22" font-family="Inter" font-size="9" fill="#2563a8" font-weight="700">x̄ = 5</text><text x="314" y="100.6" font-family="Inter" font-size="9" fill="#2563a8" font-weight="700" text-anchor="end">ȳ = 62,5</text><text x="54" y="24" font-family="Inter" font-size="8.5" text-anchor="start" fill="#2563a8" opacity="0.8">Sol üst</text><text x="312" y="34" font-family="Inter" font-size="8.5" text-anchor="end" fill="#2563a8" opacity="0.8">Sağ üst</text><text x="54" y="170" font-family="Inter" font-size="8.5" text-anchor="start" fill="#2563a8" opacity="0.8">Sol alt</text><text x="312" y="170" font-family="Inter" font-size="8.5" text-anchor="end" fill="#2563a8" opacity="0.8">Sağ alt</text><circle cx="76.6" cy="162.9" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="103.2" cy="134.8" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="129.8" cy="146.8" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="156.4" cy="102.5" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="209.6" cy="122.7" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="236.2" cy="74.4" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="262.8" cy="58.3" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/><circle cx="289.4" cy="34.1" r="3.7" fill="#178a4e" stroke="#fff" stroke-width="0.8"/></svg></div>
+    </div>
+    <div class="adim"><span class="n"></span><div><span class="m">BSO = <span class="fr"><span>(3 + 3) − (1 + 1)</span><span>8</span></span> = <span class="fr"><span>4</span><span>8</span></span> = 0,5</span> <b>(2 p)</b>. Pozitif yönlü; BSO’ya göre orta düzeyde, noktalar yükselen bir şeritte toplandığı için orta-güçlü ilişki. Okunan kitap sayısı fazla olan öğrencilerin kelime puanı yüksek olma eğilimindedir. <b>(2 p)</b></div></div>
+    <span class="cevap">BSO = 0,5 · Pozitif yönlü, orta-güçlü ilişki</span>
+  </div>
+
+  <div class="dsoru"><span class="no">3.</span> <b>(15 puan)</b>
+    <div class="adim"><span class="n">a</span><div>Noktalar soldan sağa alçalıyor: <b>negatif yönlü</b>. Noktalar dar bir şeritte toplanmış: <b>güçlü</b>. (Kontrol: <span class="m"><span class="v">x̄</span> = 2,25</span> km, <span class="m"><span class="v">ȳ</span> = 15</span> °C; 4 nokta sol üstte, 4 nokta sağ altta → BSO = −1.) <b>(5 p)</b></div></div>
+    <div class="adim"><span class="n">b</span><div>Hatalı. Veriler 0,5–4 km arasında toplanmıştır; 7 km bu <b>aralığın dışındadır</b>, eğilimin aynı devam edeceği bilinemez. “Kesinlikle” ifadesi veriyle desteklenemez. <b>(5 p)</b></div></div>
+    <div class="adim"><span class="n">c</span><div>Hatalı. Veriler <b>tek bir dağda, tek bir yaz gününde, 8 noktadan</b> toplanmıştır; örneklem bütün dağlar ve mevsimler için genelleme yapmaya yetmez. <b>(5 p)</b></div></div>
+  </div>
+
+  <div class="dsoru"><span class="no">4.</span> <b>(10 puan)</b>
+    <div class="adim"><span class="n">a</span><div><b>Hata:</b> İlişkililik nedensellik gibi yorumlanmıştır. <b>(2 p)</b> Nüfusu kalabalık ya da büyük mahallelerde hem daha çok park hem daha çok kafe bulunur; <b>mahalle nüfusu/büyüklüğü</b> iki değişkeni birlikte etkileyen ortak değişken olabilir. “Kesinlikle” ifadesi de veriyle desteklenemez. <b>(3 p)</b></div></div>
+    <div class="adim"><span class="n">b</span><div>“Bu 12 mahallede park sayısı ile kafe sayısı arasında pozitif yönlü, güçlü bir ilişki vardır; ancak bu veriler parkların kafe açılmasına neden olduğunu göstermez.” <b>(5 p)</b></div></div>
+  </div>
+
+  <div class="dsoru"><span class="no">5.</span> <b>(12 puan)</b>
+    <div class="adim"><span class="n">a</span><div>ABC üçgeninde K, L orta noktalar → KL ∥ AC, |KL| = |AC|/2. ACD üçgeninde NM ∥ AC, |NM| = |AC|/2 → KLMN paralelkenar. <b>(3 p)</b> Benzer şekilde LM ∥ BD. AC ⊥ BD olduğundan KL ⊥ LM; açısı 90° olan paralelkenar → <b>dikdörtgen</b>. <b>(3 p)</b></div></div>
+    <div class="adim"><span class="n">b</span><div>|KL| = 18 : 2 = 9 m, |LM| = 12 : 2 = 6 m. Çevre = 2 · (9 + 6) = 30 m <b>(3 p)</b>. Alan = 9 · 6 = 54 m² <b>(3 p)</b>. (Kontrol: <span class="m">A(ABCD) = 18 · 12 : 2 = 108</span>, havuz bunun yarısı.)</div></div>
+    <span class="cevap">Dikdörtgen · Çevre 30 m · Alan 54 m²</span>
+  </div>
+
+  <div class="dsoru"><span class="no">6.</span> <b>(12 puan)</b>
+    <div class="adim"><span class="n">a</span><div>D ve C’den dikmeler: yan parçalar <span class="m">(21 − 9) : 2 = 6</span> dm. <span class="m"><span class="v">h</span> = <span class="rt">√<span class="ri">10<sup>2</sup> − 6<sup>2</sup></span></span> = 8</span> dm <b>(3 p)</b>. <span class="m">A = <span class="fr"><span>9 + 21</span><span>2</span></span> · 8 = 120</span> dm² <b>(3 p)</b>.</div></div>
+    <div class="adim"><span class="n">b</span><div>C’den AB’ye dikme ayağı T: |AT| = 21 − 6 = 15 dm. <span class="m">|AC| = <span class="rt">√<span class="ri">15<sup>2</sup> + 8<sup>2</sup></span></span> = <span class="rt">√<span class="ri">289</span></span> = 17</span> dm. <b>(6 p)</b></div></div>
+    <span class="cevap">a) 8 dm, 120 dm² · b) 17 dm</span>
+  </div>
+
+  <div class="dsoru"><span class="no">7.</span> <b>(12 puan)</b>
+    <div class="adim"><span class="n">a</span><div>Köşegenler birbirini dik ortalar: yarılar 8 ve 6. <span class="m"><span class="v">a</span> = <span class="rt">√<span class="ri">8<sup>2</sup> + 6<sup>2</sup></span></span> = 10</span> cm, çevre = 40 cm. <b>(4 p)</b></div></div>
+    <div class="adim"><span class="n">b</span><div><span class="m">A = 16 · 12 : 2 = 96</span> cm². <b>(4 p)</b></div></div>
+    <div class="adim"><span class="n">c</span><div><span class="m">10 · <span class="v">h</span> = 96 ⇒ <span class="v">h</span> = 9,6</span> cm. <b>(4 p)</b></div></div>
+    <span class="cevap">a) 10 cm, 40 cm · b) 96 cm² · c) 9,6 cm</span>
+  </div>
+
+  <div class="dsoru"><span class="no">8.</span> <b>(14 puan)</b>
+    <div class="adim"><span class="n">a</span><div>A(ABD) = A(ABC) (ortak taban AB, AB ∥ DC olduğundan eşit yükseklik); ortak ABE çıkarılınca A(AED) = A(BEC) = <span class="v">S</span>. <b>(3 p)</b> <span class="m"><span class="v">S</span> · <span class="v">S</span> = 27 · 48 = 1296 ⇒ <span class="v">S</span> = 36</span> m². <b>(3 p)</b> Toplam = 27 + 48 + 36 + 36 = 147 m². <b>(2 p)</b></div></div>
+    <div class="adim"><span class="n">b</span><div>DEC ∼ BEA: <span class="m"><span class="v">k</span><sup>2</sup> = <span class="fr"><span>27</span><span>48</span></span> = <span class="fr"><span>9</span><span>16</span></span> ⇒ <span class="v">k</span> = <span class="fr"><span>3</span><span>4</span></span></span> → <span class="m">|DC| = 16 · <span class="fr"><span>3</span><span>4</span></span> = 12</span> m. <b>(3 p)</b> <span class="m"><span class="fr"><span>12 + 16</span><span>2</span></span> · <span class="v">h</span> = 147 ⇒ 14<span class="v">h</span> = 147 ⇒ <span class="v">h</span> = 10,5</span> m. <b>(3 p)</b></div></div>
+    <span class="cevap">a) 36 m², 36 m², toplam 147 m² · b) |DC| = 12 m, h = 10,5 m</span>
+  </div>
+
+</section>

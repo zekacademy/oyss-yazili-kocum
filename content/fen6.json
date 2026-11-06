@@ -1,0 +1,36 @@
+{
+ "sinif": 6,
+ "ders": "FEN BİLİMLERİ",
+ "ders_dosya": "Fen-Bilimleri",
+ "ikon": "⚗",
+ "konular": [
+  {
+   "ad": "Güneş Sistemi'ndeki Gezegenler",
+   "kod": "FB.6.1.1"
+  },
+  {
+   "ad": "Güneş ve Ay Tutulmaları",
+   "kod": "FB.6.1.3"
+  },
+  {
+   "ad": "Bileşke Kuvvet",
+   "kod": "FB.6.2.1"
+  },
+  {
+   "ad": "Dengelenmiş ve Dengelenmemiş Kuvvetler",
+   "kod": "FB.6.2.2"
+  },
+  {
+   "ad": "Sürat ve Hız",
+   "kod": "FB.6.2.3"
+  },
+  {
+   "ad": "Eşeyli ve Eşeysiz Üreme",
+   "kod": "FB.6.3.1"
+  },
+  {
+   "ad": "Deneme Yazılısı + Cevap Anahtarı",
+   "kod": ""
+  }
+ ]
+}

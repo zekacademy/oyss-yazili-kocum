@@ -1,0 +1,53 @@
+{
+ "sinif": 11,
+ "ders_alt": "MEB ÖRNEK SORULARI VE ÇÖZÜMLERİ",
+ "alt": "1. Dönem 1. Yazılı · Yazılıya Hazırlanıyorum",
+ "dosya_ad": "11-Sinif-Matematik-MEB-Ornek-Sorular-ve-Cozumleri",
+ "ust": "11. SINIF MATEMATİK · MEB ÖRNEK SORULARI VE ÇÖZÜMLERİ",
+ "baslik": "11. Sınıf Matematik MEB Örnek Soruları ve Çözümleri",
+ "kapak_alt": "Sorular: MEB Ortaöğretim Genel Müdürlüğü, Yazılıya Hazırlanıyorum (1. Dönem - 1. Yazılı, 2026-2027). Çözümler: OYSS Yazılı Koçum.",
+ "kutular": [
+  [
+   "MEB'in soruları",
+   "Bakanlığın 2026-2027 örnek soruları, eksiksiz."
+  ],
+  [
+   "Adım adım çözüm",
+   "Her adımın nedeni ve kullanılan kural."
+  ],
+  [
+   "Puanlama",
+   "MEB puanlamasına göre neyi yazarsan kaç puan."
+  ]
+ ],
+ "konular": [
+  {
+   "ad": "Soru 1 · Araştırma sorusu ölçütleri, veri toplama",
+   "kod": "MAT.11.1.1"
+  },
+  {
+   "ad": "Soru 2 · SO₂–PM10 serpme diyagramı ve BSO",
+   "kod": "MAT.11.1.1"
+  },
+  {
+   "ad": "Soru 3 · Korelasyon, aykırı değer, nedensellik",
+   "kod": "MAT.11.1.2"
+  },
+  {
+   "ad": "Soru 4 · Vitray: özel dörtgenler",
+   "kod": "MAT.11.2.1"
+  },
+  {
+   "ad": "Soru 5 · İkizkenar yamuk kitaplık",
+   "kod": "MAT.11.2.1"
+  },
+  {
+   "ad": "Soru 6 · Akordeon çit, eşkenar dörtgen",
+   "kod": "MAT.11.2.1"
+  },
+  {
+   "ad": "Kullanılan formüller",
+   "kod": ""
+  }
+ ]
+}

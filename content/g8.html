@@ -1,0 +1,844 @@
+<!-- ===================== 1. ÇARPANLAR VE KATLAR ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">1</div><div class="ad"><h2>Çarpanlar ve Katlar</h2><div class="kod">M.8.1.1.1 · M.8.1.1.2 · M.8.1.1.3 · Çarpanlar, asal çarpanlara ayırma, EBOB – EKOK, aralarında asal sayılar</div></div></div>
+
+  <p>Bu bölüm yazılının <b>en ağırlıklı</b> kısmıdır: MEB'in tüm senaryolarında EBOB – EKOK'tan 1 ile 3 arasında soru vardır. O yüzden en baştan, hiç bilmiyormuşsun gibi başlıyoruz.</p>
+
+  <h3>Çarpan nedir?</h3>
+  <p>Sınıfına 12 sandalyeyi <b>eşit sıralar</b> hâlinde dizmek istediğini düşün. 1 sırada 12, 2 sırada 6, 3 sırada 4 sandalye… Kaç farklı dikdörtgen düzen kurabiliyorsan, o sayılar 12'nin <b>çarpanlarıdır</b>.</p>
+  <div class="ikili">
+    <div>
+      <div class="kutu tanim"><span class="et">Tanım</span><p>Bir pozitif tam sayıyı <b>kalansız bölen</b> pozitif tam sayılara o sayının <b>çarpanları</b> (bölenleri) denir. Bir sayının kendisiyle çarpılarak elde edilen sayılar ise o sayının <b>katlarıdır</b>.</p></div>
+      <p>12'nin çarpanları: <span class="m">1, 2, 3, 4, 6, 12</span><br>12'nin katları: <span class="m">12, 24, 36, 48, …</span></p>
+    </div>
+    <div class="sekil"><svg viewBox="0 0 260 150" width="260">
+      <g font-family="Inter" font-size="11" fill="#1d2a24">
+        <text x="10" y="14">2 × 6</text>
+        <g fill="#178a4e">
+          <circle cx="15" cy="28" r="5"/><circle cx="30" cy="28" r="5"/><circle cx="45" cy="28" r="5"/><circle cx="60" cy="28" r="5"/><circle cx="75" cy="28" r="5"/><circle cx="90" cy="28" r="5"/>
+          <circle cx="15" cy="43" r="5"/><circle cx="30" cy="43" r="5"/><circle cx="45" cy="43" r="5"/><circle cx="60" cy="43" r="5"/><circle cx="75" cy="43" r="5"/><circle cx="90" cy="43" r="5"/>
+        </g>
+        <text x="140" y="14">3 × 4</text>
+        <g fill="#2563a8">
+          <circle cx="145" cy="28" r="5"/><circle cx="160" cy="28" r="5"/><circle cx="175" cy="28" r="5"/><circle cx="190" cy="28" r="5"/>
+          <circle cx="145" cy="43" r="5"/><circle cx="160" cy="43" r="5"/><circle cx="175" cy="43" r="5"/><circle cx="190" cy="43" r="5"/>
+          <circle cx="145" cy="58" r="5"/><circle cx="160" cy="58" r="5"/><circle cx="175" cy="58" r="5"/><circle cx="190" cy="58" r="5"/>
+        </g>
+        <text x="10" y="88">1 × 12</text>
+        <g fill="#b93a32">
+          <circle cx="15" cy="102" r="5"/><circle cx="30" cy="102" r="5"/><circle cx="45" cy="102" r="5"/><circle cx="60" cy="102" r="5"/><circle cx="75" cy="102" r="5"/><circle cx="90" cy="102" r="5"/>
+          <circle cx="105" cy="102" r="5"/><circle cx="120" cy="102" r="5"/><circle cx="135" cy="102" r="5"/><circle cx="150" cy="102" r="5"/><circle cx="165" cy="102" r="5"/><circle cx="180" cy="102" r="5"/>
+        </g>
+        <text x="10" y="138" fill="#5b6b63">Her düzen bir çarpan çifti verir: (1,12) (2,6) (3,4)</text>
+      </g>
+    </svg></div>
+  </div>
+  <div class="kutu ipucu"><span class="et">İpucu</span><p>Çarpanları <b>çiftler hâlinde</b> ara: 1'den başla, çarpımı sayıyı veren eşini yaz. Eşler birbirine yaklaşınca dur. Böylece hiçbir çarpanı kaçırmazsın.</p></div>
+
+  <h3>Asal sayılar ve asal çarpanlara ayırma</h3>
+  <div class="kutu tanim"><span class="et">Tanım</span><p>1'den büyük olup yalnızca <b>1'e ve kendisine</b> bölünebilen sayılara <b>asal sayı</b> denir: <span class="m">2, 3, 5, 7, 11, 13, 17, 19, 23, 29, …</span><br>1 asal değildir. 2, hem en küçük hem de <b>tek çift</b> asal sayıdır.</p></div>
+  <p>Her sayı, asal sayıların çarpımı olarak <b>tek bir şekilde</b> yazılabilir. Bunu iki yolla bulursun:</p>
+  <div class="ikili">
+    <div>
+      <h4>1. yol: Çarpan ağacı</h4>
+      <div class="sekil"><svg viewBox="0 0 220 175" width="220">
+        <g font-family="Inter" font-size="13" text-anchor="middle" fill="#1d2a24">
+          <g stroke="#1d2a24" stroke-width="1.2">
+            <line x1="110" y1="22" x2="65" y2="52"/><line x1="110" y1="22" x2="155" y2="52"/>
+            <line x1="65" y1="68" x2="40" y2="98"/><line x1="65" y1="68" x2="90" y2="98"/>
+            <line x1="155" y1="68" x2="135" y2="98"/><line x1="155" y1="68" x2="175" y2="98"/>
+            <line x1="90" y1="114" x2="70" y2="144"/><line x1="90" y1="114" x2="110" y2="144"/>
+          </g>
+          <text x="110" y="17" font-weight="700">72</text>
+          <text x="65" y="64">8</text><text x="155" y="64">9</text>
+          <circle cx="40" cy="106" r="11" fill="#e8f6ee" stroke="#178a4e"/><text x="40" y="111" fill="#178a4e" font-weight="700">2</text>
+          <text x="90" y="110">4</text>
+          <circle cx="135" cy="106" r="11" fill="#e8f6ee" stroke="#178a4e"/><text x="135" y="111" fill="#178a4e" font-weight="700">3</text>
+          <circle cx="175" cy="106" r="11" fill="#e8f6ee" stroke="#178a4e"/><text x="175" y="111" fill="#178a4e" font-weight="700">3</text>
+          <circle cx="70" cy="152" r="11" fill="#e8f6ee" stroke="#178a4e"/><text x="70" y="157" fill="#178a4e" font-weight="700">2</text>
+          <circle cx="110" cy="152" r="11" fill="#e8f6ee" stroke="#178a4e"/><text x="110" y="157" fill="#178a4e" font-weight="700">2</text>
+        </g>
+      </svg></div>
+    </div>
+    <div>
+      <h4>2. yol: Bölen (asal çarpan) tablosu</h4>
+      <table class="tam" style="width:60%;margin:2mm auto">
+        <tr><td style="border-right:2px solid #1d2a24">72</td><td><b>2</b></td></tr>
+        <tr><td style="border-right:2px solid #1d2a24">36</td><td><b>2</b></td></tr>
+        <tr><td style="border-right:2px solid #1d2a24">18</td><td><b>2</b></td></tr>
+        <tr><td style="border-right:2px solid #1d2a24">9</td><td><b>3</b></td></tr>
+        <tr><td style="border-right:2px solid #1d2a24">3</td><td><b>3</b></td></tr>
+        <tr><td style="border-right:2px solid #1d2a24">1</td><td></td></tr>
+      </table>
+      <p>Sayıyı en küçük asaldan başlayarak böl, 1'e ulaşınca dur.</p>
+    </div>
+  </div>
+  <div class="kutu formul"><span class="et">Üslü yazım</span><p>İki yol da aynı sonucu verir: <span class="m">72 = 2 · 2 · 2 · 3 · 3 = <span class="ok">2<sup>3</sup> · 3<sup>2</sup></span></span><br>Asal çarpanlar: <b>2 ve 3</b> (tekrar edenler bir kez yazılır).</p></div>
+
+  <h3>EBOB ve EKOK</h3>
+  <div class="ikili">
+    <div class="kutu tanim" style="margin-top:0"><span class="et">EBOB</span><p><b>E</b>n <b>B</b>üyük <b>O</b>rtak <b>B</b>ölen: İki sayıyı da kalansız bölen sayıların <b>en büyüğü</b>.</p><p>Asal çarpanlardan <b>ortak olanları</b>, <b>küçük üsleriyle</b> çarp.</p></div>
+    <div class="kutu tanim" style="margin-top:0"><span class="et">EKOK</span><p><b>E</b>n <b>K</b>üçük <b>O</b>rtak <b>K</b>at: İki sayının da katı olan sayıların <b>en küçüğü</b> (0 hariç).</p><p><b>Tüm</b> asal çarpanları, <b>büyük üsleriyle</b> çarp.</p></div>
+  </div>
+  <p><b>Ortak bölme tablosu</b> ile ikisini birden bulabilirsin: Sayıları yan yana yaz, en az birini bölen asal sayılarla böl. <b>İkisini birden bölen</b> asalları işaretle.</p>
+  <ul>
+    <li>İşaretli (ortak) bölenlerin çarpımı → <b>EBOB</b></li>
+    <li>Sağ sütundaki tüm bölenlerin çarpımı → <b>EKOK</b></li>
+  </ul>
+  <div class="kutu formul"><span class="et">Kural</span><p>İki pozitif tam sayı için: <span class="m">EBOB(<span class="v">a</span>, <span class="v">b</span>) · EKOK(<span class="v">a</span>, <span class="v">b</span>) = <span class="v">a</span> · <span class="v">b</span></span></p></div>
+
+  <h4>Problemde EBOB mu, EKOK mu?</h4>
+  <table class="tam sol">
+    <tr><th>Soruda bunları görürsen…</th><th>Kullan</th><th>Neden?</th></tr>
+    <tr><td>“en büyük”, “en fazla”, “eşit parçalara ayırma”, “artmadan paketleme”, “kare parsellere bölme”, “eşit aralıklarla ağaç dikme”</td><td><b class="ok">EBOB</b></td><td>Elindeki büyük şeyi <b>bölüyorsun</b>; parça her sayıyı bölmeli.</td></tr>
+    <tr><td>“en az”, “en küçük”, “tekrar birlikte / aynı anda”, “küçük karolardan kare oluşturma”, “her ikisine de tam dağıtılabilen”</td><td><b class="ok">EKOK</b></td><td>Küçük şeyleri <b>birleştiriyorsun</b>; sonuç her sayının katı olmalı.</td></tr>
+  </table>
+
+  <h3>Aralarında asal sayılar</h3>
+  <div class="kutu tanim"><span class="et">Tanım</span><p>1'den başka ortak böleni olmayan, yani <span class="m">EBOB = 1</span> olan iki doğal sayıya <b>aralarında asal</b> sayılar denir. Örnek: 8 ile 15 → <span class="m">8 = 2<sup>3</sup></span>, <span class="m">15 = 3 · 5</span>; ortak asal çarpan yok.</p></div>
+  <div class="kutu dikkat"><span class="et">Dikkat</span><ul>
+    <li>Aralarında asal olmak için sayıların <b>kendilerinin asal olması gerekmez</b> (8 ve 15 asal değil ama aralarında asal).</li>
+    <li>Ardışık iki doğal sayı her zaman aralarında asaldır (14 ile 15 gibi). 1, her doğal sayı ile aralarında asaldır.</li>
+    <li>İki sayı aralarında asalsa <span class="m">EKOK = <span class="v">a</span> · <span class="v">b</span></span> olur.</li>
+  </ul></div>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Temel · M.8.1.1.1</span></div>
+      <p>72 sayısının tüm pozitif tam sayı çarpanlarını yazınız ve 72'yi asal çarpanlarının üslü ifadelerinin çarpımı şeklinde gösteriniz.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Çarpan çiftleri: <span class="m">1·72, 2·36, 3·24, 4·18, 6·12, 8·9</span>. 9'dan sonra çiftler tekrar eder.</div></div>
+      <div class="adim"><span class="n">2</span><div>Küçükten büyüğe: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72 → <b>12 tane</b> çarpan.</div></div>
+      <div class="adim"><span class="n">3</span><div>Çarpan ağacından: <span class="m">72 = 2<sup>3</sup> · 3<sup>2</sup></span></div></div>
+      <span class="cevap">12 çarpan · 72 = 2³ · 3²</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Temel · M.8.1.1.2</span></div>
+      <p>48 ve 60 sayılarının EBOB ve EKOK'unu ortak bölme tablosu ile bulunuz. Sonucu <span class="m">EBOB · EKOK = <span class="v">a</span> · <span class="v">b</span></span> kuralı ile kontrol ediniz.</p>
+    </div>
+    <div class="cozum">
+      <div class="ikili">
+        <table style="margin:0">
+          <tr><th>48</th><th>60</th><th>Bölen</th></tr>
+          <tr><td>48</td><td>60</td><td><b class="ok">2</b> ✓</td></tr>
+          <tr><td>24</td><td>30</td><td><b class="ok">2</b> ✓</td></tr>
+          <tr><td>12</td><td>15</td><td>2</td></tr>
+          <tr><td>6</td><td>15</td><td>2</td></tr>
+          <tr><td>3</td><td>15</td><td><b class="ok">3</b> ✓</td></tr>
+          <tr><td>1</td><td>5</td><td>5</td></tr>
+          <tr><td>1</td><td>1</td><td></td></tr>
+        </table>
+        <div>
+          <div class="adim"><span class="n">1</span><div>İkisini birden bölenler (✓): 2, 2, 3 → <span class="m">EBOB = 2 · 2 · 3 = 12</span></div></div>
+          <div class="adim"><span class="n">2</span><div>Tüm bölenler: <span class="m">EKOK = 2<sup>4</sup> · 3 · 5 = 240</span></div></div>
+          <div class="adim"><span class="n">3</span><div>Kontrol: <span class="m">12 · 240 = 2880</span> ve <span class="m">48 · 60 = 2880</span> ✓</div></div>
+          <span class="cevap">EBOB = 12 · EKOK = 240</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Gerçek yaşam · EBOB</span></div>
+      <p>Bir fırında 96 simit, 120 poğaça ve 144 açma vardır. Bu ürünler birbirine karıştırılmadan, her pakette eşit sayıda ürün olacak ve hiç ürün artmayacak şekilde paketlenecektir.</p>
+      <div class="alt-soru"><b class="h">a)</b> En az kaç paket kullanılır? İşlemlerinizi gösteriniz.</div>
+      <div class="alt-soru"><b class="h">b)</b> Fırın sahibi her pakette 20'den az ürün olmasını isterse en az kaç paket gerekir?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>“En az paket” için her paketteki ürün sayısı <b>en fazla</b> olmalı. Bu sayı 96, 120 ve 144'ün hepsini bölmeli → EBOB.</div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m">96 = 2<sup>5</sup>·3</span>, <span class="m">120 = 2<sup>3</sup>·3·5</span>, <span class="m">144 = 2<sup>4</sup>·3<sup>2</sup></span> → ortaklar küçük üsle: <span class="m">2<sup>3</sup>·3 = 24</span></div></div>
+      <div class="adim"><span class="n">3</span><div>Paket sayısı: <span class="m">96 : 24 + 120 : 24 + 144 : 24 = 4 + 5 + 6 = 15</span></div></div>
+      <div class="adim"><span class="n">4</span><div>b) Paketteki sayı yine 24'ün bir böleni olmalı ama 20'den küçük: 24'ün bölenleri 1, 2, 3, 4, 6, 8, <b>12</b>, 24 → en büyüğü 12.<br><span class="m">96 : 12 + 120 : 12 + 144 : 12 = 8 + 10 + 12 = 30</span></div></div>
+      <span class="cevap">a) 15 paket · b) 30 paket</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Gerçek yaşam · EKOK</span></div>
+      <p>Bir seradaki üç otomatik sulama makinesinden 1. makine 6 saatte bir, 2. makine 8 saatte bir, 3. makine 12 saatte bir çalışmaktadır. Üç makine pazartesi saat 08.00'de birlikte çalışmıştır.</p>
+      <div class="alt-soru"><b class="h">a)</b> Üç makine ilk kez hangi gün ve saatte yeniden birlikte çalışır?</div>
+      <div class="alt-soru"><b class="h">b)</b> 2. makinenin ayarı 10 saatte bir çalışacak şekilde değiştirilirse üç makine ilk kez hangi gün ve saatte yeniden birlikte çalışır?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>“Tekrar birlikte” → geçen süre her sayının katı olmalı → EKOK.</div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m">6 = 2·3</span>, <span class="m">8 = 2<sup>3</sup></span>, <span class="m">12 = 2<sup>2</sup>·3</span> → <span class="m">EKOK = 2<sup>3</sup>·3 = 24</span> saat. 24 saat sonrası: <b>salı 08.00</b>.</div></div>
+      <div class="adim"><span class="n">3</span><div>b) <span class="m">EKOK(6, 10, 12) = 2<sup>2</sup>·3·5 = 60</span> saat = 2 gün 12 saat. Pazartesi 08.00 + 2 gün = çarşamba 08.00, + 12 saat = <b>çarşamba 20.00</b>.</div></div>
+      <span class="cevap">a) Salı 08.00 · b) Çarşamba 20.00</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 5</span><span class="tur">Yazılı tarzı · Gerçek yaşam · LGS bağlamı</span></div>
+      <div class="ikili">
+        <div>
+          <p>Kısa kenarı 60 m, uzun kenarı 84 m olan dikdörtgen biçimindeki bir arazi, hiç boşluk kalmayacak şekilde <b>eş ve olabildiğince büyük kare</b> parsellere ayrılacaktır. Sonra her parselin köşelerine fidan dikilecek; ortak köşelere tek fidan dikilecektir.</p>
+          <div class="alt-soru"><b class="h">a)</b> Bir parselin kenar uzunluğu kaç metredir?</div>
+          <div class="alt-soru"><b class="h">b)</b> Arazi kaç parsele ayrılır?</div>
+          <div class="alt-soru"><b class="h">c)</b> Toplam kaç fidan dikilir?</div>
+        </div>
+        <div class="sekil"><svg viewBox="0 0 270 205" width="260">
+          <g stroke="#1d2a24" stroke-width="1" fill="#e8f6ee">
+            <rect x="15" y="15" width="231" height="165"/>
+          </g>
+          <g stroke="#178a4e" stroke-width="1">
+            <line x1="48" y1="15" x2="48" y2="180"/><line x1="81" y1="15" x2="81" y2="180"/><line x1="114" y1="15" x2="114" y2="180"/>
+            <line x1="147" y1="15" x2="147" y2="180"/><line x1="180" y1="15" x2="180" y2="180"/><line x1="213" y1="15" x2="213" y2="180"/>
+            <line x1="15" y1="48" x2="246" y2="48"/><line x1="15" y1="81" x2="246" y2="81"/><line x1="15" y1="114" x2="246" y2="114"/><line x1="15" y1="147" x2="246" y2="147"/>
+          </g>
+          <g fill="#2563a8">
+            <circle cx="15" cy="15" r="3"/><circle cx="48" cy="15" r="3"/><circle cx="81" cy="15" r="3"/><circle cx="114" cy="15" r="3"/><circle cx="147" cy="15" r="3"/><circle cx="180" cy="15" r="3"/><circle cx="213" cy="15" r="3"/><circle cx="246" cy="15" r="3"/>
+            <circle cx="15" cy="48" r="3"/><circle cx="48" cy="48" r="3"/><circle cx="81" cy="48" r="3"/><circle cx="114" cy="48" r="3"/><circle cx="147" cy="48" r="3"/><circle cx="180" cy="48" r="3"/><circle cx="213" cy="48" r="3"/><circle cx="246" cy="48" r="3"/>
+            <circle cx="15" cy="81" r="3"/><circle cx="48" cy="81" r="3"/><circle cx="81" cy="81" r="3"/><circle cx="114" cy="81" r="3"/><circle cx="147" cy="81" r="3"/><circle cx="180" cy="81" r="3"/><circle cx="213" cy="81" r="3"/><circle cx="246" cy="81" r="3"/>
+            <circle cx="15" cy="114" r="3"/><circle cx="48" cy="114" r="3"/><circle cx="81" cy="114" r="3"/><circle cx="114" cy="114" r="3"/><circle cx="147" cy="114" r="3"/><circle cx="180" cy="114" r="3"/><circle cx="213" cy="114" r="3"/><circle cx="246" cy="114" r="3"/>
+            <circle cx="15" cy="147" r="3"/><circle cx="48" cy="147" r="3"/><circle cx="81" cy="147" r="3"/><circle cx="114" cy="147" r="3"/><circle cx="147" cy="147" r="3"/><circle cx="180" cy="147" r="3"/><circle cx="213" cy="147" r="3"/><circle cx="246" cy="147" r="3"/>
+            <circle cx="15" cy="180" r="3"/><circle cx="48" cy="180" r="3"/><circle cx="81" cy="180" r="3"/><circle cx="114" cy="180" r="3"/><circle cx="147" cy="180" r="3"/><circle cx="180" cy="180" r="3"/><circle cx="213" cy="180" r="3"/><circle cx="246" cy="180" r="3"/>
+          </g>
+          <g font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle">
+            <text x="130" y="198">84 m</text>
+            <text x="258" y="101" transform="rotate(90 258 101)">60 m</text>
+            <text x="31" y="35" font-size="10" fill="#178a4e">12</text>
+          </g>
+        </svg></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Kare kenarı hem 60'ı hem 84'ü tam bölmeli ve en büyük olmalı: <span class="m">60 = 2<sup>2</sup>·3·5</span>, <span class="m">84 = 2<sup>2</sup>·3·7</span> → <span class="m">EBOB = 2<sup>2</sup>·3 = 12</span> m.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) Uzun kenarda <span class="m">84 : 12 = 7</span>, kısa kenarda <span class="m">60 : 12 = 5</span> parsel → <span class="m">7 · 5 = 35</span> parsel.</div></div>
+      <div class="adim"><span class="n">3</span><div>c) Fidanlar köşelerde: bir sırada parsel sayısının 1 fazlası kadar köşe vardır. <span class="m">(7 + 1) · (5 + 1) = 8 · 6 = 48</span> fidan (şekildeki mavi noktalar).</div></div>
+      <span class="cevap">a) 12 m · b) 35 parsel · c) 48 fidan</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 6</span><span class="tur">Yazılı tarzı · Akıl yürütme</span></div>
+      <p>Bir bilgisayar programına iki sayı yazıldığında program bu sayıların EBOB'unu göstermektedir. Ekrandaki 1. sayı 60, EBOB değeri 15'tir.</p>
+      <div class="alt-soru"><b class="h">a)</b> 2. sayı olarak yazılmış olabilecek <b>iki basamaklı</b> sayıların tamamını bulunuz.</div>
+      <div class="alt-soru"><b class="h">b)</b> EBOB'u 8, EKOK'u 120 olan iki sayıdan biri 24 ise diğeri kaçtır?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) 2. sayı 15'in katı olmalı: 15, 30, 45, 60, 75, 90.</div></div>
+      <div class="adim"><span class="n">2</span><div>Her birini kontrol et: <span class="m">60 = 2<sup>2</sup>·3·5</span>. 30, 60 ve 90 çift olduğu için 60 ile ortak 2 çarpanı da paylaşır (EBOB 30 ya da 60 olur). Kalanlar: <span class="m">EBOB(15,60) = 15</span>, <span class="m">EBOB(45,60) = 15</span>, <span class="m">EBOB(75,60) = 15</span> ✓</div></div>
+      <div class="adim"><span class="n">3</span><div>b) <span class="m">EBOB · EKOK = <span class="v">a</span> · <span class="v">b</span></span> → <span class="m">8 · 120 = 24 · <span class="v">b</span></span> → <span class="m"><span class="v">b</span> = 960 : 24 = 40</span>. Kontrol: <span class="m">EBOB(24,40) = 8</span>, <span class="m">EKOK(24,40) = 120</span> ✓</div></div>
+      <span class="cevap">a) 15, 45, 75 · b) 40</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 7</span><span class="tur">Yazılı tarzı · M.8.1.1.3</span></div>
+      <div class="alt-soru"><b class="h">a)</b> 27 ile 40, 51 ile 85, 33 ile 56 sayı çiftlerinden hangileri aralarında asaldır? Asal çarpanlarını kullanarak açıklayınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Kenarları 16 cm ve 25 cm olan dikdörtgen fayanslar aynı yönde, boşluksuz dizilerek <b>en küçük</b> kare elde edilecektir. Karenin kenarı kaç cm olur, kaç fayans kullanılır?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) <span class="m">27 = 3<sup>3</sup></span>, <span class="m">40 = 2<sup>3</sup>·5</span> → ortak asal çarpan yok → <b>aralarında asal</b>.<br><span class="m">51 = 3·17</span>, <span class="m">85 = 5·17</span> → ortak çarpan 17 → aralarında asal <b>değil</b>.<br><span class="m">33 = 3·11</span>, <span class="m">56 = 2<sup>3</sup>·7</span> → ortak çarpan yok → <b>aralarında asal</b>.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) Küçük parçalardan büyük kare → EKOK. <span class="m">16 = 2<sup>4</sup></span>, <span class="m">25 = 5<sup>2</sup></span> aralarında asal → <span class="m">EKOK = 16 · 25 = 400</span> cm.</div></div>
+      <div class="adim"><span class="n">3</span><div>Bir kenarda <span class="m">400 : 16 = 25</span>, diğerinde <span class="m">400 : 25 = 16</span> fayans → <span class="m">25 · 16 = 400</span> fayans.</div></div>
+      <span class="cevap">a) 27–40 ve 33–56 · b) 400 cm, 400 fayans</span>
+    </div>
+  </div>
+  <div class="kutu hata"><span class="et">Sık yapılan hata</span><p>“En az kaç paket?” sorusunda EKOK almak. Paket sayısının <b>en az</b> olması için paketteki ürün sayısı <b>en fazla</b> olmalıdır; yani yine EBOB kullanılır. Soruyu “neyi buluyorum?” diye sorarak oku.</p></div>
+</section>
+
+<!-- ===================== 2. ÜSLÜ İFADELER ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">2</div><div class="ad"><h2>Üslü İfadeler ve Kuralları</h2><div class="kod">M.8.1.2.1 · M.8.1.2.2 · Tam sayıların tam sayı kuvvetleri, üslü ifadelerin kuralları, denk ifadeler</div></div></div>
+
+  <h3>Üslü ifade ne demek?</h3>
+  <p>Bir hücre her saat ikiye bölünüyorsa 5 saat sonra <span class="m">2 · 2 · 2 · 2 · 2</span> hücre olur. Bu uzun çarpımı kısaca <span class="m">2<sup>5</sup></span> diye yazarız.</p>
+  <div class="ikili">
+    <div class="kutu tanim" style="margin-top:0"><span class="et">Tanım</span><p><span class="m"><span class="v">a</span><sup><span class="v">n</span></sup> = <span class="v">a</span> · <span class="v">a</span> · … · <span class="v">a</span></span> (<span class="v">n</span> tane)</p><p><span class="v">a</span>: <b>taban</b>, <span class="v">n</span>: <b>üs</b> (kuvvet). <span class="m">2<sup>5</sup></span> “2'nin 5. kuvveti” diye okunur.</p></div>
+    <table class="tam" style="margin-top:0">
+      <tr><th>İfade</th><th>Anlamı</th><th>Değeri</th></tr>
+      <tr><td class="m">(−3)<sup>4</sup></td><td class="m">(−3)(−3)(−3)(−3)</td><td class="m">81</td></tr>
+      <tr><td class="m">(−3)<sup>3</sup></td><td class="m">(−3)(−3)(−3)</td><td class="m">−27</td></tr>
+      <tr><td class="m">−3<sup>4</sup></td><td class="m">−(3·3·3·3)</td><td class="m">−81</td></tr>
+    </table>
+  </div>
+  <div class="kutu dikkat"><span class="et">Dikkat · İşaret kuralı</span><ul>
+    <li>Negatif sayının <b>çift</b> kuvveti <b>pozitif</b>, <b>tek</b> kuvveti <b>negatiftir</b>: <span class="m">(−2)<sup>4</sup> = 16</span>, <span class="m">(−2)<sup>3</sup> = −8</span></li>
+    <li>Parantez yoksa üs yalnızca sayıya aittir: <span class="m">−2<sup>4</sup> = −16</span>. Parantez çok önemlidir!</li>
+  </ul></div>
+
+  <h3>Sıfırıncı kuvvet ve negatif kuvvet</h3>
+  <p>Kuvvetleri azalan bir tabloya bak: Üs 1 azaldıkça değer hep <b>2'ye bölünüyor</b>. Bu deseni sürdürünce sıfır ve negatif kuvvetler kendiliğinden ortaya çıkar.</p>
+  <table class="tam">
+    <tr><th class="m">2<sup>3</sup></th><th class="m">2<sup>2</sup></th><th class="m">2<sup>1</sup></th><th class="m">2<sup>0</sup></th><th class="m">2<sup>−1</sup></th><th class="m">2<sup>−2</sup></th><th class="m">2<sup>−3</sup></th></tr>
+    <tr><td>8</td><td>4</td><td>2</td><td><b>1</b></td><td><span class="fr"><span>1</span><span>2</span></span></td><td><span class="fr"><span>1</span><span>4</span></span></td><td><span class="fr"><span>1</span><span>8</span></span></td></tr>
+  </table>
+  <div class="kutu formul"><span class="et">Kural</span>
+    <p><span class="m"><span class="v">a</span><sup>0</sup> = 1</span> &nbsp;(<span class="v">a</span> ≠ 0) &nbsp;&nbsp;·&nbsp;&nbsp; <span class="m"><span class="v">a</span><sup>−<span class="v">n</span></sup> = <span class="fr"><span>1</span><span><span class="v">a</span><sup><span class="v">n</span></sup></span></span></span> &nbsp;&nbsp;·&nbsp;&nbsp; <span class="m">(<span class="fr"><span><span class="v">a</span></span><span><span class="v">b</span></span></span>)<sup>−<span class="v">n</span></sup> = (<span class="fr"><span><span class="v">b</span></span><span><span class="v">a</span></span></span>)<sup><span class="v">n</span></sup></span></p>
+    <p>Negatif üs “sayıyı <b>ters çevir</b>, üssü pozitif yap” demektir. Negatif üs sonucu negatif yapmaz: <span class="m">2<sup>−3</sup> = <span class="fr"><span>1</span><span>8</span></span></span> (pozitif).</p>
+  </div>
+
+  <h3>Üslü ifadelerin temel kuralları</h3>
+  <table class="tam sol">
+    <tr><th>Kural</th><th>Formül</th><th>Örnek</th></tr>
+    <tr><td>Tabanlar aynı, çarpma → üsler <b>toplanır</b></td><td class="m"><span class="v">a</span><sup><span class="v">m</span></sup> · <span class="v">a</span><sup><span class="v">n</span></sup> = <span class="v">a</span><sup><span class="v">m</span>+<span class="v">n</span></sup></td><td class="m">3<sup>4</sup> · 3<sup>−6</sup> = 3<sup>−2</sup></td></tr>
+    <tr><td>Tabanlar aynı, bölme → üsler <b>çıkarılır</b></td><td class="m"><span class="v">a</span><sup><span class="v">m</span></sup> : <span class="v">a</span><sup><span class="v">n</span></sup> = <span class="v">a</span><sup><span class="v">m</span>−<span class="v">n</span></sup></td><td class="m">5<sup>7</sup> : 5<sup>3</sup> = 5<sup>4</sup></td></tr>
+    <tr><td>Üslerin üssü → üsler <b>çarpılır</b></td><td class="m">(<span class="v">a</span><sup><span class="v">m</span></sup>)<sup><span class="v">n</span></sup> = <span class="v">a</span><sup><span class="v">m</span>·<span class="v">n</span></sup></td><td class="m">(2<sup>3</sup>)<sup>4</sup> = 2<sup>12</sup></td></tr>
+    <tr><td>Üsler aynı, çarpma → tabanlar <b>çarpılır</b></td><td class="m"><span class="v">a</span><sup><span class="v">n</span></sup> · <span class="v">b</span><sup><span class="v">n</span></sup> = (<span class="v">a</span>·<span class="v">b</span>)<sup><span class="v">n</span></sup></td><td class="m">2<sup>5</sup> · 5<sup>5</sup> = 10<sup>5</sup></td></tr>
+    <tr><td>Üsler aynı, bölme → tabanlar <b>bölünür</b></td><td class="m"><span class="v">a</span><sup><span class="v">n</span></sup> : <span class="v">b</span><sup><span class="v">n</span></sup> = (<span class="v">a</span> : <span class="v">b</span>)<sup><span class="v">n</span></sup></td><td class="m">12<sup>3</sup> : 4<sup>3</sup> = 3<sup>3</sup></td></tr>
+  </table>
+  <div class="kutu ipucu"><span class="et">İpucu · Tabanları eşitle</span><p>Kuralları kullanmak için önce tabanları aynı yap: <span class="m">4 = 2<sup>2</sup></span>, <span class="m">8 = 2<sup>3</sup></span>, <span class="m">16 = 2<sup>4</sup></span>, <span class="m">32 = 2<sup>5</sup></span>, <span class="m">9 = 3<sup>2</sup></span>, <span class="m">27 = 3<sup>3</sup></span>, <span class="m">25 = 5<sup>2</sup></span>, <span class="m">125 = 5<sup>3</sup></span>. Bunları ezbere bil.</p></div>
+  <div class="kutu formul"><span class="et">Toplamada kural yok, gruplama var</span><p>Üslü ifadelerde <b>toplama</b> için kural yoktur: <span class="m">2<sup>3</sup> + 2<sup>4</sup> ≠ 2<sup>7</sup></span>. Ama <b>aynı ifadeler toplanıyorsa</b> çarpmaya dönüştür:</p>
+  <div class="blok">2<sup>5</sup> + 2<sup>5</sup> = 2 · 2<sup>5</sup> = 2<sup>6</sup> &nbsp;&nbsp;&nbsp;&nbsp; 3<sup>4</sup> + 3<sup>4</sup> + 3<sup>4</sup> = 3 · 3<sup>4</sup> = 3<sup>5</sup></div></div>
+  <div class="kutu hata"><span class="et">Sık yapılan hatalar</span><ul>
+    <li><span class="m">2<sup>3</sup> · 2<sup>4</sup> = 4<sup>7</sup></span> ✗ → tabanlar çarpılmaz, aynen kalır: <span class="m">2<sup>7</sup></span> ✓</li>
+    <li><span class="m">(2<sup>3</sup>)<sup>2</sup> = 2<sup>5</sup></span> ✗ → üssün üssünde üsler çarpılır: <span class="m">2<sup>6</sup></span> ✓</li>
+    <li><span class="m">3<sup>−2</sup> = −9</span> ✗ → <span class="m">3<sup>−2</sup> = <span class="fr"><span>1</span><span>9</span></span></span> ✓</li>
+  </ul></div>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Temel · M.8.1.2.1</span></div>
+      <p>Aşağıdaki ifadelerin değerlerini bulunuz.</p>
+      <div class="secenek">
+        <div><b class="h">a)</b> <span class="m">(−3)<sup>4</sup></span> ve <span class="m">−3<sup>4</sup></span></div>
+        <div><b class="h">b)</b> <span class="m">(−2)<sup>−3</sup></span></div>
+        <div><b class="h">c)</b> <span class="m">(<span class="fr"><span>3</span><span>4</span></span>)<sup>−2</sup></span></div>
+        <div><b class="h">d)</b> <span class="m">(−7)<sup>0</sup> + 7<sup>0</sup></span></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) <span class="m">(−3)<sup>4</sup> = 81</span> (çift kuvvet, pozitif). <span class="m">−3<sup>4</sup> = −(81) = −81</span> (üs yalnızca 3'e ait).</div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">(−2)<sup>−3</sup> = <span class="fr"><span>1</span><span>(−2)<sup>3</sup></span></span> = <span class="fr"><span>1</span><span>−8</span></span> = −<span class="fr"><span>1</span><span>8</span></span></span></div></div>
+      <div class="adim"><span class="n">3</span><div>c) Ters çevir: <span class="m">(<span class="fr"><span>4</span><span>3</span></span>)<sup>2</sup> = <span class="fr"><span>16</span><span>9</span></span></span> &nbsp;&nbsp; d) <span class="m">1 + 1 = 2</span></div></div>
+      <span class="cevap">a) 81 ve −81 · b) −1/8 · c) 16/9 · d) 2</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Temel · M.8.1.2.2 · Denk ifadeler</span></div>
+      <p>Aşağıdaki işlemlerin sonucunu bulunuz.</p>
+      <div class="secenek">
+        <div><b class="h">a)</b> <span class="m">8<sup>3</sup> · 4<sup>−2</sup> : 16</span></div>
+        <div><b class="h">b)</b> <span class="m"><span class="fr"><span>27<sup>4</sup> · 9<sup>−3</sup></span><span>3<sup>5</sup></span></span></span></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Tabanları 2 yap: <span class="m">8<sup>3</sup> = (2<sup>3</sup>)<sup>3</sup> = 2<sup>9</sup></span>, <span class="m">4<sup>−2</sup> = 2<sup>−4</sup></span>, <span class="m">16 = 2<sup>4</sup></span></div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m">2<sup>9</sup> · 2<sup>−4</sup> : 2<sup>4</sup> = 2<sup>9 + (−4) − 4</sup> = 2<sup>1</sup> = 2</span></div></div>
+      <div class="adim"><span class="n">3</span><div>b) <span class="m">27<sup>4</sup> = 3<sup>12</sup></span>, <span class="m">9<sup>−3</sup> = 3<sup>−6</sup></span> → <span class="m"><span class="fr"><span>3<sup>12</sup> · 3<sup>−6</sup></span><span>3<sup>5</sup></span></span> = 3<sup>12 − 6 − 5</sup> = 3<sup>1</sup> = 3</span></div></div>
+      <span class="cevap">a) 2 · b) 3</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Gerçek yaşam</span></div>
+      <p>Bir laboratuvarda incelenen bakteriler her 20 dakikada bir ikiye bölünerek çoğalmaktadır. Deneyin başında kapta <span class="m">2<sup>5</sup></span> bakteri vardır.</p>
+      <div class="alt-soru"><b class="h">a)</b> 2 saat sonra kapta kaç bakteri olur? Sonucu 2'nin kuvveti olarak yazınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Bakteri sayısı kaç dakika sonra <span class="m">2<sup>15</sup></span> olur?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) 2 saat = 120 dk → <span class="m">120 : 20 = 6</span> bölünme. Her bölünmede sayı 2 ile çarpılır: <span class="m">2<sup>5</sup> · 2<sup>6</sup> = 2<sup>11</sup></span></div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">2<sup>15</sup> : 2<sup>5</sup> = 2<sup>10</sup></span> → sayı 10 kez ikiye katlanmalı → 10 bölünme. <span class="m">10 · 20 = 200</span> dakika (3 saat 20 dakika).</div></div>
+      <span class="cevap">a) 2¹¹ bakteri · b) 200 dakika</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Denk ifade oluşturma</span></div>
+      <p>Bir öğretmen tahtaya aşağıdaki eşitlikleri yazmış, boş kutulara gelmesi gereken sayıları öğrencilerden istemiştir. Kutulara gelecek sayıları işlemlerinizi göstererek bulunuz.</p>
+      <div class="secenek">
+        <div><b class="h">a)</b> <span class="m">3<sup>4</sup> + 3<sup>4</sup> + 3<sup>4</sup> = 3<sup>▢</sup></span></div>
+        <div><b class="h">b)</b> <span class="m">4<sup>3</sup> + 4<sup>3</sup> = 2<sup>▢</sup></span></div>
+        <div><b class="h">c)</b> <span class="m">4<sup>5</sup> · 8<sup>−2</sup> = 2<sup>▢</sup></span></div>
+        <div><b class="h">d)</b> <span class="m">27<sup>▢</sup> = 9<sup>6</sup></span></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Üç tane eş ifade: <span class="m">3 · 3<sup>4</sup> = 3<sup>5</sup></span> → <b>5</b></div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">4<sup>3</sup> = 2<sup>6</sup></span>; iki tane: <span class="m">2 · 2<sup>6</sup> = 2<sup>7</sup></span> → <b>7</b></div></div>
+      <div class="adim"><span class="n">3</span><div>c) <span class="m">2<sup>10</sup> · 2<sup>−6</sup> = 2<sup>4</sup></span> → <b>4</b> &nbsp;&nbsp; d) <span class="m">27<sup><span class="v">x</span></sup> = 3<sup>3<span class="v">x</span></sup></span>, <span class="m">9<sup>6</sup> = 3<sup>12</sup></span> → <span class="m">3<span class="v">x</span> = 12</span> → <b>4</b></div></div>
+      <span class="cevap">a) 5 · b) 7 · c) 4 · d) 4</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 5</span><span class="tur">Yazılı tarzı · Karşılaştırma</span></div>
+      <p>Üç kartta <span class="m">2<sup>30</sup></span>, <span class="m">3<sup>20</sup></span> ve <span class="m">5<sup>10</sup></span> yazmaktadır. Hesap makinesi kullanmadan bu sayıları küçükten büyüğe sıralayınız ve nedenini açıklayınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Üsleri eşitle (hepsini 10. kuvvet yap): <span class="m">2<sup>30</sup> = (2<sup>3</sup>)<sup>10</sup> = 8<sup>10</sup></span>, <span class="m">3<sup>20</sup> = (3<sup>2</sup>)<sup>10</sup> = 9<sup>10</sup></span>, <span class="m">5<sup>10</sup></span></div></div>
+      <div class="adim"><span class="n">2</span><div>Üsler aynı ve tabanlar pozitifse, tabanı büyük olan daha büyüktür: <span class="m">5 &lt; 8 &lt; 9</span></div></div>
+      <span class="cevap">5¹⁰ &lt; 2³⁰ &lt; 3²⁰</span>
+    </div>
+  </div>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 6</span><span class="tur">Yazılı tarzı · Gerçek yaşam · Tabanları eşitleme</span></div>
+      <p>Bir fotoğraf makinesinin hafıza kartının kapasitesi <span class="m">2<sup>32</sup></span> bayttır. Makinede çekilen her fotoğraf <span class="m">4<sup>11</sup></span> bayt yer kaplamaktadır.</p>
+      <div class="alt-soru"><b class="h">a)</b> Hafıza kartına en fazla kaç fotoğraf kaydedilebilir? Sonucu 2'nin kuvveti olarak ve sayı olarak yazınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Fotoğraf kalitesi artırılınca her fotoğraf <span class="m">8<sup>9</sup></span> bayt yer kaplıyorsa kaç fotoğraf kaydedilebilir?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Tabanları 2 yap: <span class="m">4<sup>11</sup> = (2<sup>2</sup>)<sup>11</sup> = 2<sup>22</sup></span>. Fotoğraf sayısı: <span class="m">2<sup>32</sup> : 2<sup>22</sup> = 2<sup>10</sup> = 1024</span></div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">8<sup>9</sup> = (2<sup>3</sup>)<sup>9</sup> = 2<sup>27</sup></span> → <span class="m">2<sup>32</sup> : 2<sup>27</sup> = 2<sup>5</sup> = 32</span>. Dosya büyüdüğü için daha <b>az</b> fotoğraf sığar.</div></div>
+      <span class="cevap">a) 2¹⁰ = 1024 fotoğraf · b) 2⁵ = 32 fotoğraf</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 3. 10'UN KUVVETLERİ VE BİLİMSEL GÖSTERİM ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">3</div><div class="ad"><h2>10'un Kuvvetleri ve Bilimsel Gösterim</h2><div class="kod">M.8.1.2.3 · M.8.1.2.4 · M.8.1.2.5 · Ondalık gösterimi çözümleme, 10'un farklı kuvvetleriyle yazma, bilimsel gösterim</div></div></div>
+
+  <h3>10'un kuvvetleri</h3>
+  <p>10'un pozitif kuvvetinde üs kadar <b>sıfır</b> vardır; negatif kuvvetinde ise virgülden sonra üs kadar <b>basamak</b> vardır.</p>
+  <table class="tam">
+    <tr><th class="m">10<sup>3</sup></th><th class="m">10<sup>2</sup></th><th class="m">10<sup>1</sup></th><th class="m">10<sup>0</sup></th><th class="m">10<sup>−1</sup></th><th class="m">10<sup>−2</sup></th><th class="m">10<sup>−3</sup></th></tr>
+    <tr><td>1000</td><td>100</td><td>10</td><td>1</td><td>0,1</td><td>0,01</td><td>0,001</td></tr>
+    <tr><td>binler</td><td>yüzler</td><td>onlar</td><td>birler</td><td>onda birler</td><td>yüzde birler</td><td>binde birler</td></tr>
+  </table>
+
+  <h3>Ondalık gösterimi çözümleme</h3>
+  <p>Her rakamı, bulunduğu basamağın değeriyle (10'un kuvvetiyle) çarpıp topla. <b>0 olan basamaklar yazılmaz.</b></p>
+  <div class="blok">2045,603 = 2·10<sup>3</sup> + 4·10<sup>1</sup> + 5·10<sup>0</sup> + 6·10<sup>−1</sup> + 3·10<sup>−3</sup></div>
+  <div class="kutu dikkat"><span class="et">Dikkat</span><p>Yüzler basamağı (0) ve yüzde birler basamağı (0) atlandı; bu yüzden <span class="m">10<sup>2</sup></span> ve <span class="m">10<sup>−2</sup></span> yok. Birler basamağı <span class="m">10<sup>0</sup></span> ile, onda birler <span class="m">10<sup>−1</sup></span> ile gösterilir.</p></div>
+
+  <h3>Bir sayıyı 10'un farklı kuvvetleriyle yazma</h3>
+  <div class="kutu formul"><span class="et">Virgül – üs dengesi</span><p>Sayının virgülünü <b>sola</b> kaydırdıkça 10'un üssü <b>artar</b>; <b>sağa</b> kaydırdıkça <b>azalır</b>. Böylece sayının değeri değişmez:</p>
+  <div class="blok">0,0036 = 36 · 10<sup>−4</sup> = 3,6 · 10<sup>−3</sup> = 0,36 · 10<sup>−2</sup> = 360 · 10<sup>−5</sup></div></div>
+
+  <h3>Bilimsel gösterim</h3>
+  <p>Gökbilimciler çok büyük, biyologlar çok küçük sayılarla çalışır. Bu sayıları kısa ve karşılaştırılabilir yazmak için <b>bilimsel gösterim</b> kullanılır.</p>
+  <div class="kutu tanim"><span class="et">Tanım</span><p>Bir sayının <span class="m"><span class="v">a</span> · 10<sup><span class="v">n</span></sup></span> biçiminde yazılmasıdır. Burada <span class="m">1 ≤ <span class="v">a</span> &lt; 10</span> ve <span class="v">n</span> bir tam sayıdır.<br>Yani virgülden önce <b>sıfırdan farklı tek bir rakam</b> kalmalıdır.</p></div>
+  <table class="tam">
+    <tr><th>Sayı</th><th>Bilimsel gösterim mi?</th><th>Neden / doğrusu</th></tr>
+    <tr><td class="m">3,7 · 10<sup>8</sup></td><td class="ok">Evet</td><td>1 ≤ 3,7 &lt; 10</td></tr>
+    <tr><td class="m">37 · 10<sup>7</sup></td><td class="kirmizi">Hayır</td><td>37 ≥ 10 → <span class="m">3,7 · 10<sup>8</sup></span></td></tr>
+    <tr><td class="m">0,52 · 10<sup>−3</sup></td><td class="kirmizi">Hayır</td><td>0,52 &lt; 1 → <span class="m">5,2 · 10<sup>−4</sup></span></td></tr>
+    <tr><td class="m">1 · 10<sup>−6</sup></td><td class="ok">Evet</td><td><span class="v">a</span> = 1 olabilir</td></tr>
+  </table>
+  <div class="kutu ipucu"><span class="et">İpucu · Karşılaştırma ve işlem</span><ul>
+    <li>Karşılaştırmada önce sayıları <b>bilimsel gösterime</b> çevir. <b>Üssü büyük olan</b> daha büyüktür; üsler eşitse <span class="v">a</span> değerlerine bak.</li>
+    <li>Çarparken: katsayıları çarp, üsleri topla. Bölerken: katsayıları böl, üsleri çıkar. Sonucu yeniden bilimsel gösterime uydur.</li>
+  </ul></div>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Temel · M.8.1.2.3</span></div>
+      <div class="alt-soru"><b class="h">a)</b> 307,08 ve 6020,094 sayılarını 10'un kuvvetlerini kullanarak çözümleyiniz.</div>
+      <div class="alt-soru"><b class="h">b)</b> Çözümlenmiş biçimi <span class="m">4·10<sup>1</sup> + 2·10<sup>−1</sup> + 7·10<sup>−3</sup></span> olan sayıyı yazınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) <span class="m">307,08 = 3·10<sup>2</sup> + 7·10<sup>0</sup> + 8·10<sup>−2</sup></span></div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m">6020,094 = 6·10<sup>3</sup> + 2·10<sup>1</sup> + 9·10<sup>−2</sup> + 4·10<sup>−3</sup></span></div></div>
+      <div class="adim"><span class="n">3</span><div>b) Onlar: 4, birler: 0, onda birler: 2, yüzde birler: 0, binde birler: 7 → <span class="m">40 + 0,2 + 0,007 = 40,207</span></div></div>
+      <span class="cevap">b) 40,207</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Temel · M.8.1.2.4 · M.8.1.2.5</span></div>
+      <p>Türkiye'nin yaklaşık yüz ölçümü 780 000 km² ve bir kırmızı kan hücresinin çapı yaklaşık 0,0000075 m'dir.</p>
+      <div class="alt-soru"><b class="h">a)</b> 780 000 sayısını 10'un üç farklı kuvvetini kullanarak yazınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Her iki ölçüyü bilimsel gösterimle yazınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) <span class="m">78 · 10<sup>4</sup> = 7,8 · 10<sup>5</sup> = 0,78 · 10<sup>6</sup></span> (farklı doğru cevaplar da olabilir, örneğin <span class="m">780 · 10<sup>3</sup></span>)</div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">780 000 = 7,8 · 10<sup>5</sup></span> km²</div></div>
+      <div class="adim"><span class="n">3</span><div>0,0000075 → virgülü 6 basamak sağa kaydırınca 7,5 olur → üs −6: <span class="m">7,5 · 10<sup>−6</sup></span> m</div></div>
+      <span class="cevap">b) 7,8 · 10⁵ km² ve 7,5 · 10⁻⁶ m</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Gerçek yaşam · Bilimsel gösterimle işlem</span></div>
+      <p>Işık boşlukta saniyede yaklaşık <span class="m">3 · 10<sup>5</sup></span> km yol alır. Güneş'in Dünya'ya uzaklığı yaklaşık <span class="m">1,5 · 10<sup>8</sup></span> km, Ay'ın Dünya'ya uzaklığı yaklaşık <span class="m">3,84 · 10<sup>5</sup></span> km'dir.</p>
+      <div class="alt-soru"><b class="h">a)</b> Güneş'ten çıkan ışık Dünya'ya kaç saniyede ulaşır? Bu süre kaç dakika kaç saniyedir?</div>
+      <div class="alt-soru"><b class="h">b)</b> Ay'dan yansıyan ışık Dünya'ya kaç saniyede ulaşır?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Süre = yol : hız. a) <span class="m"><span class="fr"><span>1,5 · 10<sup>8</sup></span><span>3 · 10<sup>5</sup></span></span> = 0,5 · 10<sup>3</sup> = 500</span> saniye.</div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m">500 = 8 · 60 + 20</span> → <b>8 dakika 20 saniye</b>.</div></div>
+      <div class="adim"><span class="n">3</span><div>b) <span class="m"><span class="fr"><span>3,84 · 10<sup>5</sup></span><span>3 · 10<sup>5</sup></span></span> = 1,28 · 10<sup>0</sup> = 1,28</span> saniye.</div></div>
+      <span class="cevap">a) 500 s = 8 dk 20 s · b) 1,28 s</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Karşılaştırma</span></div>
+      <p>Bir çevre laboratuvarında dört toz örneğindeki parçacıkların çapları metre cinsinden ölçülmüştür:</p>
+      <table class="tam"><tr><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+      <tr><td class="m">4,2 · 10<sup>−5</sup></td><td class="m">3,9 · 10<sup>−4</sup></td><td class="m">0,8 · 10<sup>−4</sup></td><td class="m">56 · 10<sup>−6</sup></td></tr></table>
+      <div class="alt-soru"><b class="h">a)</b> Ölçümleri bilimsel gösterime çeviriniz. &nbsp; <b class="h">b)</b> Parçacıkları çapı küçükten büyüğe sıralayınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) A ve B zaten bilimsel gösterimde. <span class="m">C: 0,8 · 10<sup>−4</sup> = 8 · 10<sup>−5</sup></span>, <span class="m">D: 56 · 10<sup>−6</sup> = 5,6 · 10<sup>−5</sup></span></div></div>
+      <div class="adim"><span class="n">2</span><div>b) Üssü en büyük olan B (<span class="m">10<sup>−4</sup></span>) en büyüktür. Diğer üçü <span class="m">10<sup>−5</sup></span>: <span class="m">4,2 &lt; 5,6 &lt; 8</span></div></div>
+      <span class="cevap">A &lt; D &lt; C &lt; B</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 5</span><span class="tur">Yazılı tarzı · Gerçek yaşam</span></div>
+      <p>Bir fabrikada bir günde <span class="m">4,8 · 10<sup>6</sup></span> adet vida üretilmektedir. Her vidanın kütlesi <span class="m">2,5 · 10<sup>−3</sup></span> kg'dır.</p>
+      <div class="alt-soru"><b class="h">a)</b> Bir günde üretilen vidaların toplam kütlesi kaç kilogramdır? Sonucu bilimsel gösterimle yazınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Bu vidalar her biri 500 vida alan kutulara konursa kaç kutu gerekir?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) <span class="m">(4,8 · 2,5) · 10<sup>6 + (−3)</sup> = 12 · 10<sup>3</sup></span>. 12 ≥ 10 olduğundan düzelt: <span class="m">12 · 10<sup>3</sup> = 1,2 · 10<sup>4</sup></span> kg (12 000 kg).</div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">500 = 5 · 10<sup>2</sup></span> → <span class="m"><span class="fr"><span>4,8 · 10<sup>6</sup></span><span>5 · 10<sup>2</sup></span></span> = 0,96 · 10<sup>4</sup> = 9600</span> kutu.</div></div>
+      <span class="cevap">a) 1,2 · 10⁴ kg · b) 9600 kutu</span>
+    </div>
+  </div>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 6</span><span class="tur">Yazılı tarzı · Gerçek yaşam · Bilimsel gösterimle bölme</span></div>
+      <p>Bir virüsün boyu yaklaşık <span class="m">2,5 · 10<sup>−7</sup></span> m, bir bakterinin boyu ise yaklaşık <span class="m">3,5 · 10<sup>−6</sup></span> m'dir.</p>
+      <div class="alt-soru"><b class="h">a)</b> 1 mm uzunluğa (<span class="m">10<sup>−3</sup></span> m) uç uca kaç virüs dizilebilir?</div>
+      <div class="alt-soru"><b class="h">b)</b> Bakterinin boyu virüsün boyunun kaç katıdır?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) <span class="m"><span class="fr"><span>1 · 10<sup>−3</sup></span><span>2,5 · 10<sup>−7</sup></span></span> = 0,4 · 10<sup>−3 − (−7)</sup> = 0,4 · 10<sup>4</sup> = 4000</span> virüs</div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m"><span class="fr"><span>3,5 · 10<sup>−6</sup></span><span>2,5 · 10<sup>−7</sup></span></span> = 1,4 · 10<sup>1</sup> = 14</span> kat. (Üsleri çıkarırken işarete dikkat: <span class="m">−6 − (−7) = 1</span>)</div></div>
+      <span class="cevap">a) 4000 virüs · b) 14 kat</span>
+    </div>
+  </div>
+  <div class="kutu hata"><span class="et">Sık yapılan hata</span><p>İşlem sonunda çıkan <span class="m">12 · 10<sup>3</sup></span> gibi sonuçları bilimsel gösterim sanmak. Katsayı 10'dan büyükse virgülü bir basamak sola kaydır ve üssü 1 artır.</p></div>
+</section>
+
+<!-- ===================== 4. KAREKÖKLÜ İFADELER ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">4</div><div class="ad"><h2>Kareköklü İfadeler</h2><div class="kod">M.8.1.3.1 · M.8.1.3.2 · M.8.1.3.3 · Tam kareler, karekök tahmini, a√b biçimi</div></div></div>
+
+  <h3>Tam kare sayılar ve karekök</h3>
+  <div class="ikili">
+    <div>
+      <p>Alanı 49 cm² olan bir kare fayansın kenarı kaç cm'dir? “Hangi sayının karesi 49?” sorusunun cevabı 7'dir. Bu işleme <b>karekök alma</b> denir: <span class="m"><span class="rt">√<span class="ri">49</span></span> = 7</span>.</p>
+      <div class="kutu tanim"><span class="et">Tanım</span><p>Bir doğal sayının karesi olan sayılara <b>tam kare sayı</b> denir. Karekök, kare almanın <b>tersidir</b>:</p><p class="m"><span class="v">a</span><sup>2</sup> = <span class="v">b</span> ise <span class="rt">√<span class="ri"><span class="v">b</span></span></span> = <span class="v">a</span> &nbsp;(<span class="v">a</span> ≥ 0)</p></div>
+    </div>
+    <div class="sekil"><svg viewBox="0 0 200 165" width="190">
+      <rect x="40" y="15" width="120" height="120" fill="#e8f6ee" stroke="#1d2a24" stroke-width="1.4"/>
+      <g stroke="#a9d6bb" stroke-width="0.8">
+        <line x1="57.1" y1="15" x2="57.1" y2="135"/><line x1="74.3" y1="15" x2="74.3" y2="135"/><line x1="91.4" y1="15" x2="91.4" y2="135"/><line x1="108.6" y1="15" x2="108.6" y2="135"/><line x1="125.7" y1="15" x2="125.7" y2="135"/><line x1="142.9" y1="15" x2="142.9" y2="135"/>
+        <line x1="40" y1="32.1" x2="160" y2="32.1"/><line x1="40" y1="49.3" x2="160" y2="49.3"/><line x1="40" y1="66.4" x2="160" y2="66.4"/><line x1="40" y1="83.6" x2="160" y2="83.6"/><line x1="40" y1="100.7" x2="160" y2="100.7"/><line x1="40" y1="117.9" x2="160" y2="117.9"/>
+      </g>
+      <g font-family="Inter" font-size="12" fill="#1d2a24" text-anchor="middle">
+        <text x="100" y="80" font-weight="700" fill="#0f6638">49 cm²</text>
+        <text x="100" y="152">7 cm</text>
+        <text x="25" y="79">7 cm</text>
+      </g>
+    </svg></div>
+  </div>
+  <table class="tam"><tr><th>Sayı</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><th>Karesi</th><td>1</td><td>4</td><td>9</td><td>16</td><td>25</td><td>36</td><td>49</td><td>64</td><td>81</td><td>100</td></tr><tr><th>Sayı</th><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr><tr><th>Karesi</th><td>121</td><td>144</td><td>169</td><td>196</td><td>225</td><td>256</td><td>289</td><td>324</td><td>361</td><td>400</td></tr></table>
+  <div class="kutu ipucu"><span class="et">İpucu</span><p>Bir sayının tam kare olup olmadığını anlamak için asal çarpanlarına ayır: <b>bütün üsler çift</b> ise sayı tam karedir. <span class="m">324 = 2<sup>2</sup> · 3<sup>4</sup></span> → tam kare, <span class="m"><span class="rt">√<span class="ri">324</span></span> = 2 · 3<sup>2</sup> = 18</span>.</p></div>
+
+  <h3>Tam kare olmayan sayıların karekökü</h3>
+  <p><span class="m"><span class="rt">√<span class="ri">87</span></span></span> bir doğal sayı değildir. Ama hangi iki doğal sayı arasında olduğunu bulabiliriz: 87'ye en yakın tam kareleri bul.</p>
+  <div class="blok">81 &lt; 87 &lt; 100 &nbsp;⇒&nbsp; <span class="rt">√<span class="ri">81</span></span> &lt; <span class="rt">√<span class="ri">87</span></span> &lt; <span class="rt">√<span class="ri">100</span></span> &nbsp;⇒&nbsp; 9 &lt; <span class="rt">√<span class="ri">87</span></span> &lt; 10</div>
+  <div class="sekil"><svg viewBox="0 0 440 80" width="440">
+    <line x1="20" y1="40" x2="420" y2="40" stroke="#1d2a24" stroke-width="1.4"/>
+    <path d="M414 35 L422 40 L414 45" fill="none" stroke="#1d2a24" stroke-width="1.4"/>
+    <g stroke="#1d2a24" stroke-width="1.4"><line x1="40" y1="34" x2="40" y2="46"/><line x1="160" y1="34" x2="160" y2="46"/><line x1="280" y1="34" x2="280" y2="46"/><line x1="400" y1="34" x2="400" y2="46"/></g>
+    <circle cx="200.6" cy="40" r="5" fill="#b93a32"/>
+    <g font-family="Inter" font-size="12" text-anchor="middle" fill="#1d2a24">
+      <text x="40" y="62">8</text><text x="160" y="62" font-weight="700">9</text><text x="280" y="62" font-weight="700">10</text><text x="400" y="62">11</text>
+      <text x="200.6" y="24" fill="#b93a32" font-weight="700">√87 ≈ 9,3</text>
+      <text x="160" y="76" font-size="10" fill="#5b6b63">√81</text><text x="280" y="76" font-size="10" fill="#5b6b63">√100</text>
+    </g>
+  </svg></div>
+  <div class="kutu formul"><span class="et">Hangisine daha yakın?</span><p>87, 81'e (fark <span class="m">87 − 81 = 6</span>) 100'den (fark <span class="m">100 − 87 = 13</span>) daha yakındır. Bu yüzden <span class="m"><span class="rt">√<span class="ri">87</span></span></span> <b>9'a daha yakındır</b>. Sayı doğrusunda 9'un biraz sağında gösterilir.</p></div>
+
+  <h3><span class="m"><span class="v">a</span><span class="rt">√<span class="ri"><span class="v">b</span></span></span></span> biçiminde yazma ve katsayıyı kök içine alma</h3>
+  <div class="kutu formul"><span class="et">Kural</span><p>Kök içindeki sayıyı, <b>en büyük tam kare</b> çarpanı ile kalan çarpanın çarpımı olarak yaz. Tam kare olan çarpan kökün dışına karekökü olarak çıkar:</p>
+  <div class="blok"><span class="rt">√<span class="ri">48</span></span> = <span class="rt">√<span class="ri">16 · 3</span></span> = <span class="rt">√<span class="ri">16</span></span> · <span class="rt">√<span class="ri">3</span></span> = 4<span class="rt">√<span class="ri">3</span></span></div>
+  <p>Tersine, kökün dışındaki sayı <b>karesi alınarak</b> içeri girer: <span class="m">3<span class="rt">√<span class="ri">5</span></span> = <span class="rt">√<span class="ri">3<sup>2</sup> · 5</span></span> = <span class="rt">√<span class="ri">45</span></span></span></p></div>
+  <div class="kutu hata"><span class="et">Sık yapılan hatalar</span><ul>
+    <li><span class="m"><span class="rt">√<span class="ri">48</span></span> = <span class="rt">√<span class="ri">4 · 12</span></span> = 2<span class="rt">√<span class="ri">12</span></span></span> deyip durmak: 12'nin içinde hâlâ 4 var. <b>En büyük</b> tam kare çarpanı (16) seç.</li>
+    <li>Katsayıyı içeri alırken karesini almayı unutmak: <span class="m">3<span class="rt">√<span class="ri">5</span></span> = <span class="rt">√<span class="ri">15</span></span></span> ✗ → <span class="m"><span class="rt">√<span class="ri">45</span></span></span> ✓</li>
+  </ul></div>
+  <div class="kutu ipucu"><span class="et">İpucu · Sıralama</span><p><span class="m"><span class="v">a</span><span class="rt">√<span class="ri"><span class="v">b</span></span></span></span> biçimindeki sayıları sıralamak için hepsinin katsayısını kökün içine al; kök içi büyük olan daha büyüktür.</p></div>
+
+  <h3>Çözümlü örnekler</h3>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Yazılı tarzı · Gerçek yaşam · M.8.1.3.1</span></div>
+      <p>Kare biçimindeki bir bahçenin alanı 324 m²'dir. Bahçenin çevresine 3 sıra tel çekilecektir.</p>
+      <div class="alt-soru"><b class="h">a)</b> Bahçenin bir kenar uzunluğu kaç metredir?</div>
+      <div class="alt-soru"><b class="h">b)</b> Kaç metre tel gerekir?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Karenin alanı = kenar · kenar. <span class="m">324 = 2<sup>2</sup> · 3<sup>4</sup></span> → <span class="m"><span class="rt">√<span class="ri">324</span></span> = 2 · 9 = 18</span> m (kontrol: <span class="m">18 · 18 = 324</span>).</div></div>
+      <div class="adim"><span class="n">2</span><div>b) Çevre: <span class="m">4 · 18 = 72</span> m. 3 sıra: <span class="m">3 · 72 = 216</span> m.</div></div>
+      <span class="cevap">a) 18 m · b) 216 m</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Yazılı tarzı · M.8.1.3.2</span></div>
+      <div class="alt-soru"><b class="h">a)</b> <span class="m"><span class="rt">√<span class="ri">55</span></span></span> hangi iki ardışık doğal sayı arasındadır? Hangisine daha yakındır?</div>
+      <div class="alt-soru"><b class="h">b)</b> <span class="m">6 &lt; <span class="rt">√<span class="ri"><span class="v">x</span></span></span> &lt; 7</span> eşitsizliğini sağlayan kaç farklı <span class="v">x</span> doğal sayısı vardır?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) <span class="m">49 &lt; 55 &lt; 64</span> → <span class="m">7 &lt; <span class="rt">√<span class="ri">55</span></span> &lt; 8</span>. Farklar: <span class="m">55 − 49 = 6</span>, <span class="m">64 − 55 = 9</span> → <b>7'ye</b> daha yakın.</div></div>
+      <div class="adim"><span class="n">2</span><div>b) Her tarafın karesini al: <span class="m">36 &lt; <span class="v">x</span> &lt; 49</span>. <span class="v">x</span> = 37, 38, …, 48 → <span class="m">48 − 37 + 1 = 12</span> sayı.</div></div>
+      <span class="cevap">a) 7 ile 8 arası, 7'ye yakın · b) 12</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Temel · M.8.1.3.3</span></div>
+      <p>Aşağıdaki sayıları <span class="m"><span class="v">a</span><span class="rt">√<span class="ri"><span class="v">b</span></span></span></span> biçiminde yazınız (<span class="v">b</span> en küçük olacak şekilde).</p>
+      <div class="secenek" style="grid-template-columns:repeat(4,1fr)">
+        <div><b class="h">a)</b> <span class="m"><span class="rt">√<span class="ri">75</span></span></span></div>
+        <div><b class="h">b)</b> <span class="m"><span class="rt">√<span class="ri">98</span></span></span></div>
+        <div><b class="h">c)</b> <span class="m"><span class="rt">√<span class="ri">180</span></span></span></div>
+        <div><b class="h">d)</b> <span class="m"><span class="rt">√<span class="ri">200</span></span></span></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) <span class="m"><span class="rt">√<span class="ri">25 · 3</span></span> = 5<span class="rt">√<span class="ri">3</span></span></span> &nbsp;&nbsp; b) <span class="m"><span class="rt">√<span class="ri">49 · 2</span></span> = 7<span class="rt">√<span class="ri">2</span></span></span></div></div>
+      <div class="adim"><span class="n">2</span><div>c) <span class="m"><span class="rt">√<span class="ri">36 · 5</span></span> = 6<span class="rt">√<span class="ri">5</span></span></span> &nbsp;&nbsp; d) <span class="m"><span class="rt">√<span class="ri">100 · 2</span></span> = 10<span class="rt">√<span class="ri">2</span></span></span></div></div>
+      <span class="cevap">5√3 · 7√2 · 6√5 · 10√2</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Sıralama</span></div>
+      <p>Dört öğrencinin koşu pistinde aldığı yolların kilometre cinsinden değerleri <span class="m">2<span class="rt">√<span class="ri">11</span></span></span>, <span class="m">3<span class="rt">√<span class="ri">5</span></span></span>, <span class="m">4<span class="rt">√<span class="ri">3</span></span></span> ve <span class="m">5<span class="rt">√<span class="ri">2</span></span></span> olarak verilmiştir. Bu değerleri küçükten büyüğe sıralayınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Katsayıları içeri al (karesini alarak): <span class="m">2<span class="rt">√<span class="ri">11</span></span> = <span class="rt">√<span class="ri">44</span></span></span>, <span class="m">3<span class="rt">√<span class="ri">5</span></span> = <span class="rt">√<span class="ri">45</span></span></span>, <span class="m">4<span class="rt">√<span class="ri">3</span></span> = <span class="rt">√<span class="ri">48</span></span></span>, <span class="m">5<span class="rt">√<span class="ri">2</span></span> = <span class="rt">√<span class="ri">50</span></span></span></div></div>
+      <div class="adim"><span class="n">2</span><div><span class="m">44 &lt; 45 &lt; 48 &lt; 50</span></div></div>
+      <span class="cevap">2√11 &lt; 3√5 &lt; 4√3 &lt; 5√2</span>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 5</span><span class="tur">Yazılı tarzı · Gerçek yaşam · LGS bağlamı</span></div>
+      <div class="ikili">
+        <div>
+          <p>Alanı 75 cm² olan kare biçimindeki 4 özdeş fayans, şekildeki gibi birleştirilerek büyük bir kare oluşturulmuştur.</p>
+          <div class="alt-soru"><b class="h">a)</b> Bir fayansın kenar uzunluğunu <span class="m"><span class="v">a</span><span class="rt">√<span class="ri"><span class="v">b</span></span></span></span> biçiminde yazınız.</div>
+          <div class="alt-soru"><b class="h">b)</b> Bir fayansın kenar uzunluğu hangi iki ardışık doğal sayı arasındadır?</div>
+          <div class="alt-soru"><b class="h">c)</b> Büyük karenin çevresi kaç cm'dir?</div>
+        </div>
+        <div class="sekil"><svg viewBox="0 0 170 160" width="160">
+          <g fill="#e8f6ee" stroke="#1d2a24" stroke-width="1.3">
+            <rect x="25" y="10" width="60" height="60"/><rect x="85" y="10" width="60" height="60"/>
+            <rect x="25" y="70" width="60" height="60"/><rect x="85" y="70" width="60" height="60"/>
+          </g>
+          <g font-family="Inter" font-size="11" fill="#0f6638" text-anchor="middle">
+            <text x="55" y="44">75 cm²</text><text x="115" y="44">75 cm²</text><text x="55" y="104">75 cm²</text><text x="115" y="104">75 cm²</text>
+          </g>
+        </svg></div>
+      </div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Kenar <span class="m">= <span class="rt">√<span class="ri">75</span></span> = <span class="rt">√<span class="ri">25 · 3</span></span> = 5<span class="rt">√<span class="ri">3</span></span></span> cm</div></div>
+      <div class="adim"><span class="n">2</span><div>b) <span class="m">64 &lt; 75 &lt; 81</span> → <span class="m">8 &lt; <span class="rt">√<span class="ri">75</span></span> &lt; 9</span></div></div>
+      <div class="adim"><span class="n">3</span><div>c) Büyük karenin kenarı iki fayans: <span class="m">2 · 5<span class="rt">√<span class="ri">3</span></span> = 10<span class="rt">√<span class="ri">3</span></span></span> cm. Çevre: <span class="m">4 · 10<span class="rt">√<span class="ri">3</span></span> = 40<span class="rt">√<span class="ri">3</span></span></span> cm.</div></div>
+      <span class="cevap">a) 5√3 cm · b) 8 ile 9 · c) 40√3 cm</span>
+    </div>
+  </div>
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 6</span><span class="tur">Yazılı tarzı · Akıl yürütme · M.8.1.3.2 · M.8.1.3.3</span></div>
+      <p>Ece, <span class="m">4<span class="rt">√<span class="ri">5</span></span></span> sayısının 8'e daha yakın olduğunu, çünkü “4 · 2 = 8” olduğunu söylemiştir.</p>
+      <div class="alt-soru"><b class="h">a)</b> <span class="m">4<span class="rt">√<span class="ri">5</span></span></span> hangi iki ardışık doğal sayı arasındadır?</div>
+      <div class="alt-soru"><b class="h">b)</b> Ece haklı mıdır? Gerekçesiyle açıklayınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>a) Katsayıyı içeri al: <span class="m">4<span class="rt">√<span class="ri">5</span></span> = <span class="rt">√<span class="ri">16 · 5</span></span> = <span class="rt">√<span class="ri">80</span></span></span>. <span class="m">64 &lt; 80 &lt; 81</span> → <span class="m">8 &lt; <span class="rt">√<span class="ri">80</span></span> &lt; 9</span></div></div>
+      <div class="adim"><span class="n">2</span><div>b) Farklar: <span class="m">80 − 64 = 16</span>, <span class="m">81 − 80 = 1</span> → sayı <b>9'a</b> çok daha yakındır. Ece haklı değildir; <span class="m"><span class="rt">√<span class="ri">5</span></span></span> yaklaşık 2,2 olduğu için “2” almak hatalı bir yuvarlamadır.</div></div>
+      <span class="cevap">a) 8 ile 9 arası · b) Haklı değil, 9'a daha yakın</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ÖZET ===================== -->
+<section class="ozet">
+  <div class="konu-bas"><div class="no">★</div><div class="ad"><h2>Yazılı Öncesi Hızlı Tekrar</h2><div class="kod">Tüm konuların özeti</div></div></div>
+  <div class="ozet-grid">
+    <div class="kutu formul"><span class="et">Çarpanlar · Asal çarpanlar</span><ul>
+      <li>Çarpanları çiftler hâlinde bul: <span class="m">72 → 1·72, 2·36, …, 8·9</span></li>
+      <li>Asal çarpanlara ayır, üslü yaz: <span class="m">72 = 2<sup>3</sup> · 3<sup>2</sup></span></li>
+      <li>1 asal değildir; 2 tek çift asaldır.</li></ul></div>
+    <div class="kutu formul"><span class="et">EBOB – EKOK</span><ul>
+      <li><b>EBOB</b>: ortak asallar, <b>küçük</b> üsler. Bölme, paketleme, parsel → EBOB</li>
+      <li><b>EKOK</b>: tüm asallar, <b>büyük</b> üsler. Tekrar buluşma, karodan kare → EKOK</li>
+      <li><span class="m">EBOB · EKOK = <span class="v">a</span> · <span class="v">b</span></span></li></ul></div>
+    <div class="kutu formul"><span class="et">Aralarında asal</span><ul>
+      <li><span class="m">EBOB(<span class="v">a</span>, <span class="v">b</span>) = 1</span> ise aralarında asaldır.</li>
+      <li>Sayıların asal olması gerekmez (8 ve 15). Ardışık sayılar her zaman aralarında asaldır.</li>
+      <li>Aralarında asalsa <span class="m">EKOK = <span class="v">a</span> · <span class="v">b</span></span></li></ul></div>
+    <div class="kutu formul"><span class="et">Üslü ifadeler</span><ul>
+      <li><span class="m">(−2)<sup>4</sup> = 16</span>, <span class="m">−2<sup>4</sup> = −16</span>, <span class="m">(−2)<sup>3</sup> = −8</span></li>
+      <li><span class="m"><span class="v">a</span><sup>0</sup> = 1</span>, <span class="m"><span class="v">a</span><sup>−<span class="v">n</span></sup> = <span class="fr"><span>1</span><span><span class="v">a</span><sup><span class="v">n</span></sup></span></span></span>, <span class="m">(<span class="fr"><span>2</span><span>3</span></span>)<sup>−2</sup> = <span class="fr"><span>9</span><span>4</span></span></span></li>
+      <li>Çarpma → üs topla, bölme → üs çıkar, üssün üssü → üs çarp</li>
+      <li><span class="m">2<sup>5</sup> + 2<sup>5</sup> = 2<sup>6</sup></span>; önce tabanları eşitle</li></ul></div>
+    <div class="kutu formul"><span class="et">10'un kuvvetleri · Bilimsel gösterim</span><ul>
+      <li><span class="m">307,08 = 3·10<sup>2</sup> + 7·10<sup>0</sup> + 8·10<sup>−2</sup></span></li>
+      <li>Virgül sola → üs artar; sağa → üs azalır.</li>
+      <li><span class="m"><span class="v">a</span> · 10<sup><span class="v">n</span></sup></span>, <span class="m">1 ≤ <span class="v">a</span> &lt; 10</span>. Karşılaştırmada önce üsse bak.</li></ul></div>
+    <div class="kutu formul"><span class="et">Kareköklü ifadeler</span><ul>
+      <li>Tam kare: asal çarpanların üsleri çift. 1'den 400'e kareleri bil.</li>
+      <li><span class="m">81 &lt; 87 &lt; 100 → 9 &lt; <span class="rt">√<span class="ri">87</span></span> &lt; 10</span>, 9'a yakın</li>
+      <li><span class="m"><span class="rt">√<span class="ri">48</span></span> = 4<span class="rt">√<span class="ri">3</span></span></span>; <span class="m">3<span class="rt">√<span class="ri">5</span></span> = <span class="rt">√<span class="ri">45</span></span></span></li></ul></div>
+  </div>
+
+  <h3>Yazılıda en sık yapılan hatalar</h3>
+  <table class="tam sol">
+    <tr><th style="width:42%">Yanlış</th><th>Doğrusu</th></tr>
+    <tr><td>“En az kaç paket?” → EKOK almak</td><td>Paket sayısı en az → paketteki ürün en fazla → <b>EBOB</b></td></tr>
+    <tr><td>Fidan/direk sayısını parsel sayısı ile aynı sanmak</td><td>Köşe sayısı: <span class="m">(sütun + 1) · (satır + 1)</span>; kapalı çevrede aralık sayısı kadar</td></tr>
+    <tr><td><span class="m">2<sup>3</sup> · 2<sup>4</sup> = 4<sup>7</sup></span></td><td><span class="m">2<sup>7</sup></span> — taban aynı kalır</td></tr>
+    <tr><td><span class="m">5<sup>−2</sup> = −25</span></td><td><span class="m"><span class="fr"><span>1</span><span>25</span></span></span> — negatif üs ters çevirir</td></tr>
+    <tr><td><span class="m">−3<sup>2</sup> = 9</span></td><td><span class="m">−9</span> — parantez yoksa eksi dışarıda kalır</td></tr>
+    <tr><td><span class="m">45 · 10<sup>6</sup></span> bilimsel gösterimdir</td><td><span class="m">4,5 · 10<sup>7</sup></span></td></tr>
+    <tr><td>Çözümlemede 0 basamağını <span class="m">0 · 10<sup>2</sup></span> diye yazmak / üssü kaydırmak</td><td>0 olan basamağı atla, diğer basamakların üslerini koru</td></tr>
+    <tr><td><span class="m">3<span class="rt">√<span class="ri">5</span></span> = <span class="rt">√<span class="ri">15</span></span></span></td><td><span class="m"><span class="rt">√<span class="ri">45</span></span></span> — katsayının karesi alınır</td></tr>
+    <tr><td><span class="m"><span class="rt">√<span class="ri">87</span></span></span> 10'a yakındır (sadece “87 büyük” diye)</td><td>Farklara bak: <span class="m">87 − 81 = 6 &lt; 100 − 87 = 13</span> → 9'a yakın</td></tr>
+  </table>
+  <div class="kutu ipucu"><span class="et">Yazılı stratejisi</span><p>Açık uçlu sorularda <b>işlem puanı</b> vardır: Sadece sonucu yazma. Asal çarpanlara ayırmayı, EBOB/EKOK seçiminin nedenini ve birimleri (m, cm², saniye) mutlaka göster.</p></div>
+</section>
+
+<!-- ===================== DENEME ===================== -->
+<section class="deneme">
+  <div class="deneme-ust"><div><h2>Deneme Yazılısı</h2><div class="bilgi">8. Sınıf Matematik · 1. Dönem 1. Ortak Yazılı · Süre: 40 dk · 100 puan</div></div><div class="bilgi">Senaryo tarzı: açık uçlu<br>Her soru 10 puan</div>
+    <div class="kim"><span>Adı Soyadı:</span><span>Sınıfı / No:</span><span>Puan:</span></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">1.</span> Asal çarpanlarına ayrılmış biçimi <span class="m">A = 2<sup>2</sup> · 3<sup>3</sup> · 5</span> olan A sayısı veriliyor.
+    <div class="alt-soru"><b class="h">a)</b> A sayısını bulunuz. <span class="puan">2 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> A sayısının 20'den küçük veya 20'ye eşit olan tüm pozitif çarpanlarını yazınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> A sayısı en küçük hangi doğal sayı ile çarpılırsa sonuç bir tam kare sayı olur? Açıklayınız. <span class="puan">4 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">2.</span> Bir okulda 120 kız ve 168 erkek öğrenci gezi için gruplara ayrılacaktır. Her grupta yalnızca kız ya da yalnızca erkek öğrenciler olacak, tüm gruplarda eşit sayıda öğrenci bulunacak ve gruba girmeyen öğrenci kalmayacaktır.
+    <div class="alt-soru"><b class="h">a)</b> En az kaç grup oluşturulur? <span class="puan">6 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Her grupta 10'dan az öğrenci olması istenirse en az kaç grup oluşturulur? <span class="puan">4 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">3.</span> Bir iskeleden kalkan iki deniz otobüsünden biri 45 dakikada bir, diğeri 60 dakikada bir sefere çıkmaktadır. İki deniz otobüsü ilk seferlerine saat 06.00'da birlikte çıkmıştır.
+    <div class="alt-soru"><b class="h">a)</b> İki deniz otobüsü ilk kez saat kaçta yeniden birlikte sefere çıkar? <span class="puan">5 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Saat 06.00 ile 21.00 arasında (her iki saat dâhil) birlikte kaç kez sefere çıkarlar? <span class="puan">5 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">4.</span>
+    <div class="alt-soru"><b class="h">a)</b> 35 ile 48 sayılarının aralarında asal olup olmadığını asal çarpanlarını kullanarak gösteriniz. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> 10 ile 20 arasındaki doğal sayılardan 15 ile aralarında asal olanların tamamını yazınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Kendisi asal olmayan ama aralarında asal olan bir sayı çifti örneği veriniz. <span class="puan">2 p</span></div>
+    <div class="bosluk k"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">5.</span> Aşağıdaki ifadelerin değerlerini bulunuz.
+    <div class="secenek" style="grid-template-columns:repeat(3,1fr)">
+      <div><b class="h">a)</b> <span class="m">(−2)<sup>4</sup> − 2<sup>4</sup></span> <span class="puan">3 p</span></div>
+      <div><b class="h">b)</b> <span class="m">(<span class="fr"><span>2</span><span>5</span></span>)<sup>−2</sup></span> <span class="puan">3 p</span></div>
+      <div><b class="h">c)</b> <span class="m">3<sup>−2</sup> + 3<sup>−1</sup></span> <span class="puan">4 p</span></div>
+    </div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">6.</span> Aşağıdaki eşitliklerde boş bırakılan yerlere gelmesi gereken sayıları işlemlerinizi göstererek bulunuz.
+    <div class="secenek" style="grid-template-columns:repeat(3,1fr)">
+      <div><b class="h">a)</b> <span class="m">8<sup>4</sup> · 4<sup>−3</sup> : 2<sup>3</sup> = 2<sup>▢</sup></span> <span class="puan">4 p</span></div>
+      <div><b class="h">b)</b> <span class="m">4<sup>3</sup> + 4<sup>3</sup> = 2<sup>▢</sup></span> <span class="puan">3 p</span></div>
+      <div><b class="h">c)</b> <span class="m">27<sup>▢</sup> = 9<sup>6</sup></span> <span class="puan">3 p</span></div>
+    </div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">7.</span>
+    <div class="alt-soru"><b class="h">a)</b> 500,36 sayısını 10'un kuvvetlerini kullanarak çözümleyiniz. <span class="puan">5 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Bir yağmur damlasının kütlesi 0,0036 gramdır. Bu sayıyı 10'un <b>üç farklı</b> tam sayı kuvvetini kullanarak yazınız. <span class="puan">5 p</span></div>
+    <div class="bosluk k"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">8.</span> Bir bilgisayarın işlemcisi saniyede <span class="m">3,2 · 10<sup>9</sup></span> işlem yapmaktadır.
+    <div class="alt-soru"><b class="h">a)</b> Bu işlemci 1 dakikada kaç işlem yapar? Sonucu bilimsel gösterimle yazınız. <span class="puan">5 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> <span class="m">8 · 10<sup>12</sup></span> işlemi kaç saniyede tamamlar? <span class="puan">5 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">9.</span> Kare şeklindeki bir oyun alanının alanı 180 m²'dir.
+    <div class="alt-soru"><b class="h">a)</b> Oyun alanının bir kenar uzunluğunu <span class="m"><span class="v">a</span><span class="rt">√<span class="ri"><span class="v">b</span></span></span></span> biçiminde yazınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Kenar uzunluğu hangi iki ardışık doğal sayı arasındadır ve hangisine daha yakındır? Açıklayınız. <span class="puan">6 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">10.</span>
+    <div class="alt-soru"><b class="h">a)</b> <span class="m">3<span class="rt">√<span class="ri">3</span></span></span>, <span class="m">2<span class="rt">√<span class="ri">7</span></span></span>, <span class="m"><span class="rt">√<span class="ri">30</span></span></span> ve <span class="m">4<span class="rt">√<span class="ri">2</span></span></span> sayılarını küçükten büyüğe sıralayınız. <span class="puan">5 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Alanı 48 cm² olan kare biçimindeki bir kartonun çevresi kaç cm'dir? Sonucu <span class="m"><span class="v">a</span><span class="rt">√<span class="ri"><span class="v">b</span></span></span></span> biçiminde yazınız. <span class="puan">5 p</span></div>
+    <div class="bosluk"></div></div>
+</section>
+
+<!-- ===================== CEVAP ANAHTARI ===================== -->
+<section class="anahtar">
+  <div class="konu-bas"><div class="no">✓</div><div class="ad"><h2>Cevap Anahtarı ve Çözümler</h2><div class="kod">Deneme yazılısının adım adım çözümü ve puanlama</div></div></div>
+
+  <div class="dsoru"><span class="no">1.</span>
+    <div class="adim"><span class="n">a</span><div><span class="m">A = 4 · 27 · 5 = 540</span> <span class="puan">2 p</span></div></div>
+    <div class="adim"><span class="n">b</span><div>Çarpan çiftleri: 1·540, 2·270, 3·180, 4·135, 5·108, 6·90, 9·60, 10·54, 12·45, 15·36, 18·30, 20·27 → 20'ye kadar olanlar: <b>1, 2, 3, 4, 5, 6, 9, 10, 12, 15, 18, 20</b> <span class="puan">4 p (eksik/fazla her 2 çarpan için −1)</span></div></div>
+    <div class="adim"><span class="n">c</span><div>Tam karede tüm üsler çift olmalı. <span class="m">3<sup>3</sup></span> ve <span class="m">5<sup>1</sup></span> tek üslü → birer 3 ve 5 eklenmeli: <span class="m">3 · 5 = 15</span>. <span class="m">540 · 15 = 8100 = 2<sup>2</sup>·3<sup>4</sup>·5<sup>2</sup> = 90<sup>2</sup></span> <span class="puan">4 p</span></div></div>
+    <span class="cevap">a) 540 · c) 15</span></div>
+
+  <div class="dsoru"><span class="no">2.</span>
+    <div class="adim"><span class="n">a</span><div>En az grup → gruptaki kişi sayısı en fazla → EBOB. <span class="m">120 = 2<sup>3</sup>·3·5</span>, <span class="m">168 = 2<sup>3</sup>·3·7</span> → <span class="m">EBOB = 2<sup>3</sup>·3 = 24</span> (3 p). Grup: <span class="m">120 : 24 + 168 : 24 = 5 + 7 = 12</span> (3 p)</div></div>
+    <div class="adim"><span class="n">b</span><div>Gruptaki sayı 24'ün 10'dan küçük en büyük böleni: 8 (2 p). <span class="m">120 : 8 + 168 : 8 = 15 + 21 = 36</span> grup (2 p)</div></div>
+    <span class="cevap">a) 12 grup · b) 36 grup</span></div>
+
+  <div class="dsoru"><span class="no">3.</span>
+    <div class="adim"><span class="n">a</span><div>Tekrar birlikte → EKOK. <span class="m">45 = 3<sup>2</sup>·5</span>, <span class="m">60 = 2<sup>2</sup>·3·5</span> → <span class="m">EKOK = 2<sup>2</sup>·3<sup>2</sup>·5 = 180</span> dk = 3 saat (3 p). <span class="m">06.00 + 3 sa = 09.00</span> (2 p)</div></div>
+    <div class="adim"><span class="n">b</span><div>Her 3 saatte bir birlikte: 06.00, 09.00, 12.00, 15.00, 18.00, 21.00 → <span class="m">15 : 3 + 1 = 6</span> kez (5 p; ilk kalkışı saymayıp 5 diyen 2 p)</div></div>
+    <span class="cevap">a) 09.00 · b) 6 kez</span></div>
+
+  <div class="dsoru"><span class="no">4.</span>
+    <div class="adim"><span class="n">a</span><div><span class="m">35 = 5·7</span>, <span class="m">48 = 2<sup>4</sup>·3</span>; ortak asal çarpan yok, <span class="m">EBOB = 1</span> → <b>aralarında asaldır</b>. <span class="puan">4 p</span></div></div>
+    <div class="adim"><span class="n">b</span><div><span class="m">15 = 3·5</span>; 3'e ve 5'e bölünmeyenler: <b>11, 13, 14, 16, 17, 19</b> (12 ve 18 → 3'e, 15 → 3 ve 5'e bölünür) <span class="puan">4 p</span></div></div>
+    <div class="adim"><span class="n">c</span><div>Örneğin 8 ile 9 (ya da 4 ile 25, 9 ile 10 …). Her ikisi de asal olmamalı ve <span class="m">EBOB = 1</span> olmalı. <span class="puan">2 p</span></div></div>
+    <span class="cevap">a) Evet · b) 11, 13, 14, 16, 17, 19</span></div>
+
+  <div class="dsoru"><span class="no">5.</span>
+    <div class="adim"><span class="n">a</span><div><span class="m">16 − 16 = 0</span> <span class="puan">3 p</span></div></div>
+    <div class="adim"><span class="n">b</span><div><span class="m">(<span class="fr"><span>5</span><span>2</span></span>)<sup>2</sup> = <span class="fr"><span>25</span><span>4</span></span></span> <span class="puan">3 p</span></div></div>
+    <div class="adim"><span class="n">c</span><div><span class="m"><span class="fr"><span>1</span><span>9</span></span> + <span class="fr"><span>1</span><span>3</span></span> = <span class="fr"><span>1</span><span>9</span></span> + <span class="fr"><span>3</span><span>9</span></span> = <span class="fr"><span>4</span><span>9</span></span></span> <span class="puan">4 p</span></div></div>
+    <span class="cevap">a) 0 · b) 25/4 · c) 4/9</span></div>
+
+  <div class="dsoru"><span class="no">6.</span>
+    <div class="adim"><span class="n">a</span><div><span class="m">2<sup>12</sup> · 2<sup>−6</sup> : 2<sup>3</sup> = 2<sup>12 − 6 − 3</sup> = 2<sup>3</sup></span> → <b>3</b> <span class="puan">4 p</span></div></div>
+    <div class="adim"><span class="n">b</span><div><span class="m">2 · 4<sup>3</sup> = 2 · 2<sup>6</sup> = 2<sup>7</sup></span> → <b>7</b> <span class="puan">3 p</span></div></div>
+    <div class="adim"><span class="n">c</span><div><span class="m">3<sup>3<span class="v">x</span></sup> = 3<sup>12</sup></span> → <span class="m">3<span class="v">x</span> = 12</span> → <b>4</b> <span class="puan">3 p</span></div></div>
+    <span class="cevap">a) 3 · b) 7 · c) 4</span></div>
+
+  <div class="dsoru"><span class="no">7.</span>
+    <div class="adim"><span class="n">a</span><div><span class="m">500,36 = 5·10<sup>2</sup> + 3·10<sup>−1</sup> + 6·10<sup>−2</sup></span> <span class="puan">5 p</span></div></div>
+    <div class="adim"><span class="n">b</span><div>Örneğin <span class="m">36·10<sup>−4</sup></span>, <span class="m">3,6·10<sup>−3</sup></span>, <span class="m">360·10<sup>−5</sup></span> (doğru her yazım kabul; 2 p + 2 p + 1 p, toplam 5 p)</div></div>
+    <span class="cevap">a) 5·10² + 3·10⁻¹ + 6·10⁻²</span></div>
+
+  <div class="dsoru"><span class="no">8.</span>
+    <div class="adim"><span class="n">a</span><div>1 dk = 60 s = <span class="m">6·10<sup>1</sup></span> s. <span class="m">3,2·10<sup>9</sup> · 6·10<sup>1</sup> = 19,2·10<sup>10</sup> = 1,92·10<sup>11</sup></span> işlem <span class="puan">5 p (19,2·10¹⁰ yazıp düzeltmeyen 3 p)</span></div></div>
+    <div class="adim"><span class="n">b</span><div><span class="m"><span class="fr"><span>8·10<sup>12</sup></span><span>3,2·10<sup>9</sup></span></span> = 2,5·10<sup>3</sup> = 2500</span> saniye <span class="puan">5 p</span></div></div>
+    <span class="cevap">a) 1,92·10¹¹ · b) 2500 s</span></div>
+
+  <div class="dsoru"><span class="no">9.</span>
+    <div class="adim"><span class="n">a</span><div>Kenar <span class="m">= <span class="rt">√<span class="ri">180</span></span> = <span class="rt">√<span class="ri">36·5</span></span> = 6<span class="rt">√<span class="ri">5</span></span></span> m <span class="puan">4 p</span></div></div>
+    <div class="adim"><span class="n">b</span><div><span class="m">169 &lt; 180 &lt; 196</span> → <span class="m">13 &lt; <span class="rt">√<span class="ri">180</span></span> &lt; 14</span> (3 p). Farklar <span class="m">180 − 169 = 11</span>, <span class="m">196 − 180 = 16</span> → <b>13'e</b> daha yakın (3 p)</div></div>
+    <span class="cevap">a) 6√5 m · b) 13 ile 14 arası, 13'e yakın</span></div>
+
+  <div class="dsoru"><span class="no">10.</span>
+    <div class="adim"><span class="n">a</span><div><span class="m">3<span class="rt">√<span class="ri">3</span></span> = <span class="rt">√<span class="ri">27</span></span></span>, <span class="m">2<span class="rt">√<span class="ri">7</span></span> = <span class="rt">√<span class="ri">28</span></span></span>, <span class="m"><span class="rt">√<span class="ri">30</span></span></span>, <span class="m">4<span class="rt">√<span class="ri">2</span></span> = <span class="rt">√<span class="ri">32</span></span></span> → <span class="m">3<span class="rt">√<span class="ri">3</span></span> &lt; 2<span class="rt">√<span class="ri">7</span></span> &lt; <span class="rt">√<span class="ri">30</span></span> &lt; 4<span class="rt">√<span class="ri">2</span></span></span> <span class="puan">5 p</span></div></div>
+    <div class="adim"><span class="n">b</span><div>Kenar <span class="m">= <span class="rt">√<span class="ri">48</span></span> = <span class="rt">√<span class="ri">16·3</span></span> = 4<span class="rt">√<span class="ri">3</span></span></span> cm (3 p). Çevre <span class="m">= 4 · 4<span class="rt">√<span class="ri">3</span></span> = 16<span class="rt">√<span class="ri">3</span></span></span> cm (2 p)</div></div>
+    <span class="cevap">b) 16√3 cm</span></div>
+
+  <p class="not-sat">Puanlama notu: Açık uçlu sorularda doğru yöntemle yapılıp işlem hatası nedeniyle yanlış sonuca ulaşan çözümlere kısmi puan verilir. Sadece sonucu yazılan cevaplar tam puan almaz.</p>
+</section>
