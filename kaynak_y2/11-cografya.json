@@ -1,0 +1,173 @@
+{
+ "pk": "11-cografya",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "11. Sınıf Coğrafya Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/11-sinif-cografya-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "COĞ.11.4.1",
+     "ad": "Yerleşmelerin mekânsal organizasyonunu çözümleme",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.11.4.2",
+     "ad": "Yerleşmelerin etki alanını sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.11.5.1",
+     "ad": "Tarımsal faaliyetleri gıda güvencesi açısından sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.11.5.2",
+     "ad": "Tarım uygulamalarını sürdürülebilirlik ölçütlerine göre değerlendirme",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.11.5.3",
+     "ad": "Stratejik-kritik madenlerin ekonomi ve ülkeler arası ilişkilerdeki yerine dair çıkarım",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "COĞ.11.4.1",
+     "ad": "Yerleşmelerin mekânsal organizasyonunu çözümleme",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.11.4.2",
+     "ad": "Yerleşmelerin etki alanını sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.11.5.1",
+     "ad": "Tarımsal faaliyetleri gıda güvencesi açısından sorgulama",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.11.5.2",
+     "ad": "Tarım uygulamalarını sürdürülebilirlik ölçütlerine göre değerlendirme",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "COĞ.11.4.1",
+     "ad": "Yerleşmelerin mekânsal organizasyonunu çözümleme",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.11.4.2",
+     "ad": "Yerleşmelerin etki alanını sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.11.5.1",
+     "ad": "Tarımsal faaliyetleri gıda güvencesi açısından sorgulama",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.11.5.2",
+     "ad": "Tarım uygulamalarını sürdürülebilirlik ölçütlerine göre değerlendirme",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.11.5.3",
+     "ad": "Stratejik-kritik madenlerin ekonomi ve ülkeler arası ilişkilerdeki yerine dair çıkarım",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "COĞ.11.4.2",
+     "ad": "Yerleşmelerin etki alanını sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.11.5.1",
+     "ad": "Tarımsal faaliyetleri gıda güvencesi açısından sorgulama",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.11.5.2",
+     "ad": "Tarım uygulamalarını sürdürülebilirlik ölçütlerine göre değerlendirme",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.11.5.3",
+     "ad": "Stratejik-kritik madenlerin ekonomi ve ülkeler arası ilişkilerdeki yerine dair çıkarım",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "COĞ.11.4.2",
+     "ad": "Yerleşmelerin etki alanını sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.11.5.1",
+     "ad": "Tarımsal faaliyetleri gıda güvencesi açısından sorgulama",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.11.5.2",
+     "ad": "Tarım uygulamalarını sürdürülebilirlik ölçütlerine göre değerlendirme",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.11.5.3",
+     "ad": "Stratejik-kritik madenlerin ekonomi ve ülkeler arası ilişkilerdeki yerine dair çıkarım",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "COĞ.11.4.2",
+     "ad": "Yerleşmelerin etki alanını sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.11.5.1",
+     "ad": "Tarımsal faaliyetleri gıda güvencesi açısından sorgulama",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.11.5.2",
+     "ad": "Tarım uygulamalarını sürdürülebilirlik ölçütlerine göre değerlendirme",
+     "soru": 2
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [
+  "COĞ.11.5.1",
+  "COĞ.11.5.2",
+  "COĞ.11.5.3"
+ ],
+ "kapsamNotu": "2. yazılı 11.4.1-11.4.2 (Yerleşmeler, 1. yazılıyla ortak) ve yeni 5. ünite (tarım, gıda güvencesi, stratejik madenler) kapsar; toplamlar 5,6,7,7,6,5. Tablo yalnızca bilimsenligi.com'dan alındı, ODSGM'den doğrulanamadı; sayfadaki '–' hücreler soru verilmeyen senaryodur."
+}

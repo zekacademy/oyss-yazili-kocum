@@ -1,0 +1,38 @@
+{
+ "sinif": 10,
+ "baslik": "10. Sınıf Matematik 1. Dönem 2. Yazılı Konu Kitapçığı",
+ "dosya_ad": "10-Sinif-Matematik-1-Donem-2-Yazili-Konu-Kitapcigi",
+ "ust": "10. SINIF MATEMATİK · 1. DÖNEM 2. YAZILI",
+ "alt": "1. Dönem 2. Ortak Yazılı",
+ "kapak_alt": "MEB 2026-2027 1. dönem 2. yazılı konu-soru dağılım tablosuna göre hazırlanmıştır.",
+ "konular": [
+  {
+   "ad": "Devam eden konular: trigonometri, üçgen, veri (hızlı tekrar)",
+   "kod": "MAT.10.1.1–10.1.4 · 10.2.1"
+  },
+  {
+   "ad": "Başkalarının İki Kategorik Verilerini Yorumlama",
+   "kod": "MAT.10.2.2"
+  },
+  {
+   "ad": "Asal Çarpanlar ve Bölenler",
+   "kod": "MAT.10.3.1"
+  },
+  {
+   "ad": "Ortak Bölen, Ortak Kat: EBOB ve EKOK",
+   "kod": "MAT.10.3.2"
+  },
+  {
+   "ad": "Bölmeden Kalanlar",
+   "kod": "MAT.10.3.3"
+  },
+  {
+   "ad": "Fonksiyon Olma Şartları · Karesel Fonksiyonlar",
+   "kod": "MAT.10.4.1 · 10.4.2"
+  },
+  {
+   "ad": "Hızlı Tekrar + Deneme Yazılısı + Cevap Anahtarı",
+   "kod": ""
+  }
+ ]
+}

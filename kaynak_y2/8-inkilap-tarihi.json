@@ -1,0 +1,281 @@
+{
+ "pk": "8-inkilap-tarihi",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "8. Sınıf İnkılap Tarihi Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/8-sinif-inkilap-tarihi-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "İTA.8.2.4",
+     "ad": "Kuvâ-yı Millîye'nin oluşumu ve sonrası",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.5",
+     "ad": "Millî Mücadele hazırlık dönemi",
+     "soru": 2
+    },
+    {
+     "kod": "İTA.8.2.6",
+     "ad": "Misakımillî ve BMM'nin açılışı",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.7",
+     "ad": "BMM'ye karşı ayaklanmalar",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.8",
+     "ad": "Sevr Antlaşması'na karşı tepkiler",
+     "soru": 1
+    }
+   ],
+   "toplam": 6
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "İTA.8.2.3",
+     "ad": "Mondros karşısında tutumlar",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.4",
+     "ad": "Kuvâ-yı Millîye",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.5",
+     "ad": "Millî Mücadele hazırlık dönemi",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.6",
+     "ad": "Misakımillî ve BMM'nin açılışı",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.7",
+     "ad": "BMM'ye karşı ayaklanmalar",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.8",
+     "ad": "Sevr'e karşı tepkiler",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.3.1",
+     "ad": "Doğu ve Güney Cepheleri",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "İTA.8.2.4",
+     "ad": "Kuvâ-yı Millîye",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.5",
+     "ad": "Millî Mücadele hazırlık dönemi",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.6",
+     "ad": "Misakımillî ve BMM'nin açılışı",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.7",
+     "ad": "BMM'ye karşı ayaklanmalar",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.8",
+     "ad": "Sevr'e karşı tepkiler",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.3.1",
+     "ad": "Doğu ve Güney Cepheleri",
+     "soru": 2
+    },
+    {
+     "kod": "İTA.8.3.2",
+     "ad": "Batı Cephesi",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "İTA.8.2.3",
+     "ad": "Mondros karşısında tutumlar",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.4",
+     "ad": "Kuvâ-yı Millîye",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.5",
+     "ad": "Millî Mücadele hazırlık dönemi",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.6",
+     "ad": "Misakımillî ve BMM'nin açılışı",
+     "soru": 2
+    },
+    {
+     "kod": "İTA.8.2.7",
+     "ad": "BMM'ye karşı ayaklanmalar",
+     "soru": 1
+    }
+   ],
+   "toplam": 6
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "İTA.8.2.3",
+     "ad": "Mondros karşısında tutumlar",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.4",
+     "ad": "Kuvâ-yı Millîye",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.5",
+     "ad": "Millî Mücadele hazırlık dönemi",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.6",
+     "ad": "Misakımillî ve BMM'nin açılışı",
+     "soru": 2
+    },
+    {
+     "kod": "İTA.8.2.7",
+     "ad": "BMM'ye karşı ayaklanmalar",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.8",
+     "ad": "Sevr'e karşı tepkiler",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "İTA.8.2.4",
+     "ad": "Kuvâ-yı Millîye",
+     "soru": 2
+    },
+    {
+     "kod": "İTA.8.2.5",
+     "ad": "Millî Mücadele hazırlık dönemi",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.6",
+     "ad": "Misakımillî ve BMM'nin açılışı",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.7",
+     "ad": "BMM'ye karşı ayaklanmalar",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.8",
+     "ad": "Sevr'e karşı tepkiler",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.3.1",
+     "ad": "Doğu ve Güney Cepheleri",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.3.2",
+     "ad": "Batı Cephesi",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 7",
+   "dagilim": [
+    {
+     "kod": "İTA.8.2.2",
+     "ad": "Birinci Dünya Savaşı'nda Osmanlı'nın durumu",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.3",
+     "ad": "Mondros karşısında tutumlar",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.4",
+     "ad": "Kuvâ-yı Millîye",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.5",
+     "ad": "Millî Mücadele hazırlık dönemi",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.6",
+     "ad": "Misakımillî ve BMM'nin açılışı",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.2.8",
+     "ad": "Sevr'e karşı tepkiler",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.3.1",
+     "ad": "Doğu ve Güney Cepheleri",
+     "soru": 1
+    },
+    {
+     "kod": "İTA.8.3.2",
+     "ad": "Batı Cephesi",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  }
+ ],
+ "yeniKodlar": [],
+ "kapsamNotu": "8. sınıf İnkılap Tarihi 2. yazılı: 7 senaryo (6-8 soru); 'Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar' (ağırlık) ve bazı senaryolarda 'Millî Bir Destan: Ya İstiklal Ya Ölüm!' cepheleri. Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027. Sayfa metni İTA.8.2.8'in 7 senaryoda da olduğunu söylüyor ama tabloda S4'te yok (tabloya uyuldu)."
+}

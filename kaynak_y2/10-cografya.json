@@ -1,0 +1,199 @@
+{
+ "pk": "10-cografya",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "10. Sınıf Coğrafya Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/10-sinif-cografya-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "COĞ.10.3.3",
+     "ad": "Yeryüzü şekillerini aşınım-birikim açısından çözümleme",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.3.4",
+     "ad": "Doğal süreçlerin etkisini saha/sanal saha çalışmasıyla araştırma",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.3.5",
+     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler etkileşimini sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.4.1",
+     "ad": "Yerleşme yeri seçimi ve gelişimindeki coğrafi faktörleri sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.4.2",
+     "ad": "Yerleşmeleri fonksiyonlarına göre sınıflandırma",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "COĞ.10.3.2",
+     "ad": "Aşınma-çözünme süreçleri ile iklim-kayaç ilişkisini kurma",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.3.3",
+     "ad": "Yeryüzü şekillerini aşınım-birikim açısından çözümleme",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.10.3.4",
+     "ad": "Doğal süreçlerin etkisini saha/sanal saha çalışmasıyla araştırma",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.3.5",
+     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler etkileşimini sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.4.1",
+     "ad": "Yerleşme yeri seçimi ve gelişimindeki coğrafi faktörleri sorgulama",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "COĞ.10.3.2",
+     "ad": "Aşınma-çözünme süreçleri ile iklim-kayaç ilişkisini kurma",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.10.3.3",
+     "ad": "Yeryüzü şekillerini aşınım-birikim açısından çözümleme",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.10.3.4",
+     "ad": "Doğal süreçlerin etkisini saha/sanal saha çalışmasıyla araştırma",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.3.5",
+     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler etkileşimini sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.4.1",
+     "ad": "Yerleşme yeri seçimi ve gelişimindeki coğrafi faktörleri sorgulama",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "COĞ.10.3.2",
+     "ad": "Aşınma-çözünme süreçleri ile iklim-kayaç ilişkisini kurma",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.10.3.3",
+     "ad": "Yeryüzü şekillerini aşınım-birikim açısından çözümleme",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.10.3.4",
+     "ad": "Doğal süreçlerin etkisini saha/sanal saha çalışmasıyla araştırma",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.3.5",
+     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler etkileşimini sorgulama",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "COĞ.10.3.3",
+     "ad": "Yeryüzü şekillerini aşınım-birikim açısından çözümleme",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.10.3.4",
+     "ad": "Doğal süreçlerin etkisini saha/sanal saha çalışmasıyla araştırma",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.3.5",
+     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler etkileşimini sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.4.1",
+     "ad": "Yerleşme yeri seçimi ve gelişimindeki coğrafi faktörleri sorgulama",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.10.4.2",
+     "ad": "Yerleşmeleri fonksiyonlarına göre sınıflandırma",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "COĞ.10.3.2",
+     "ad": "Aşınma-çözünme süreçleri ile iklim-kayaç ilişkisini kurma",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.3.3",
+     "ad": "Yeryüzü şekillerini aşınım-birikim açısından çözümleme",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.10.3.4",
+     "ad": "Doğal süreçlerin etkisini saha/sanal saha çalışmasıyla araştırma",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.3.5",
+     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler etkileşimini sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.10.4.1",
+     "ad": "Yerleşme yeri seçimi ve gelişimindeki coğrafi faktörleri sorgulama",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.10.4.2",
+     "ad": "Yerleşmeleri fonksiyonlarına göre sınıflandırma",
+     "soru": 1
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [
+  "COĞ.10.3.4",
+  "COĞ.10.3.5",
+  "COĞ.10.4.1",
+  "COĞ.10.4.2"
+ ],
+ "kapsamNotu": "2. yazılı 3. ünite (Yer şekilleri: 10.3.2-10.3.5, 1. yazılıdaki 10.3.2-10.3.3 devam) ve 4. ünite Yerleşmeler girişini kapsar; toplamlar 5,6,7,6,7,8. Tablo yalnızca bilimsenligi.com'dan alındı, ODSGM'den doğrulanamadı; sayfadaki '–' hücreler soru verilmeyen senaryodur."
+}

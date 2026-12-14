@@ -1,0 +1,193 @@
+{
+ "pk": "11-felsefe",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "11. Sınıf Felsefe Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/11-sinif-felsefe-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "FEL.11.1.2",
+     "ad": "Çevre sorunlarıyla ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.2.1",
+     "ad": "Teknoloji ile ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.2.2",
+     "ad": "Teknoloji ve hayat ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 2
+    },
+    {
+     "kod": "FEL.11.3.1",
+     "ad": "Akıl-inanç ilişkisiyle ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.3.2",
+     "ad": "Akıl-inanç ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "FEL.11.1.1",
+     "ad": "Çevre ile ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.2.1",
+     "ad": "Teknoloji ile ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.2.2",
+     "ad": "Teknoloji ve hayat ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.3.1",
+     "ad": "Akıl-inanç ilişkisiyle ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 2
+    },
+    {
+     "kod": "FEL.11.3.2",
+     "ad": "Akıl-inanç ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "FEL.11.2.1",
+     "ad": "Teknoloji ile ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 2
+    },
+    {
+     "kod": "FEL.11.2.2",
+     "ad": "Teknoloji ve hayat ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 2
+    },
+    {
+     "kod": "FEL.11.3.1",
+     "ad": "Akıl-inanç ilişkisiyle ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.3.2",
+     "ad": "Akıl-inanç ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "FEL.11.1.2",
+     "ad": "Çevre sorunlarıyla ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.2.1",
+     "ad": "Teknoloji ile ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.2.2",
+     "ad": "Teknoloji ve hayat ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.3.1",
+     "ad": "Akıl-inanç ilişkisiyle ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 2
+    },
+    {
+     "kod": "FEL.11.3.2",
+     "ad": "Akıl-inanç ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "FEL.11.1.1",
+     "ad": "Çevre ile ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.1.2",
+     "ad": "Çevre sorunlarıyla ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.2.1",
+     "ad": "Teknoloji ile ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.2.2",
+     "ad": "Teknoloji ve hayat ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 2
+    },
+    {
+     "kod": "FEL.11.3.1",
+     "ad": "Akıl-inanç ilişkisiyle ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 2
+    },
+    {
+     "kod": "FEL.11.3.2",
+     "ad": "Akıl-inanç ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "FEL.11.1.2",
+     "ad": "Çevre sorunlarıyla ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.2.1",
+     "ad": "Teknoloji ile ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 1
+    },
+    {
+     "kod": "FEL.11.2.2",
+     "ad": "Teknoloji ve hayat ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+     "soru": 3
+    },
+    {
+     "kod": "FEL.11.3.1",
+     "ad": "Akıl-inanç ilişkisiyle ilgili felsefi soru ve problemleri anlayabilme",
+     "soru": 3
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [
+  "FEL.11.2.2",
+  "FEL.11.3.1",
+  "FEL.11.3.2"
+ ],
+ "kapsamNotu": "2. yazılı Çevre ve Teknoloji (11.1-11.2.1, 1. yazılıyla ortak) ile yeni Teknoloji-hayat (11.2.2) ve Akıl-İnanç (11.3) kazanımlarını kapsar; toplamlar 6,6,6,7,8,8. Tablo yalnızca bilimsenligi.com'dan alındı, ODSGM'den doğrulanamadı; sayfadaki '–' hücreler soru verilmeyen senaryodur."
+}

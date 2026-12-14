@@ -1,0 +1,37 @@
+{
+ "sinif": 9,
+ "ders": "FİZİK",
+ "ders_dosya": "Fizik",
+ "ikon": "Φ",
+ "alt": "1. Dönem 2. Ortak Yazılı",
+ "dosya_ad": "9-Sinif-Fizik-1-Donem-2-Yazili-Konu-Kitapcigi",
+ "ust": "9. SINIF FİZİK · 1. DÖNEM 2. YAZILI",
+ "baslik": "9. Sınıf Fizik 1. Dönem 2. Ortak Yazılı Konu Kitapçığı",
+ "kapak_alt": "MEB 2026-2027 1. dönem 2. yazılı konu-soru dağılım tablosuna göre hazırlanmıştır.",
+ "konular": [
+  {
+   "ad": "Devam Eden Konular: Hızlı Tekrar",
+   "kod": "FİZ.9.1.2 · 9.1.4 · 9.2.1 · 9.2.2 · 9.2.3"
+  },
+  {
+   "ad": "Vektörleri Toplama ve Bileşenlerine Ayırma",
+   "kod": "FİZ.9.2.4"
+  },
+  {
+   "ad": "Doğadaki Temel Kuvvetler",
+   "kod": "FİZ.9.2.5"
+  },
+  {
+   "ad": "Hareketin Temel Kavramları",
+   "kod": "FİZ.9.2.6"
+  },
+  {
+   "ad": "Hareket Türleri",
+   "kod": "FİZ.9.2.7"
+  },
+  {
+   "ad": "Hızlı Tekrar + Deneme Yazılısı + Cevap Anahtarı",
+   "kod": ""
+  }
+ ]
+}

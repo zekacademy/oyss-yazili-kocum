@@ -1,0 +1,38 @@
+{
+ "sinif": 11,
+ "alt": "1. Dönem 2. Ortak Yazılı",
+ "ust": "11. SINIF MATEMATİK · 1. DÖNEM 2. YAZILI",
+ "dosya_ad": "11-Sinif-Matematik-1-Donem-2-Yazili-Konu-Kitapcigi",
+ "baslik": "11. Sınıf Matematik 1. Dönem 2. Yazılı Konu Kitapçığı",
+ "kapak_alt": "MEB 2026-2027 1. dönem 2. yazılı konu-soru dağılım tablosuna göre hazırlanmıştır.",
+ "konular": [
+  {
+   "ad": "Devam Eden Konular · Hızlı Tekrar (veri ve dörtgenler)",
+   "kod": "MAT.11.1.1 · 11.1.2 · 11.2.1"
+  },
+  {
+   "ad": "Özel Dörtgenler Arasındaki İlişkiler",
+   "kod": "MAT.11.2.2"
+  },
+  {
+   "ad": "Çokgenlerin Sınıflandırılması",
+   "kod": "MAT.11.2.3"
+  },
+  {
+   "ad": "Dışbükey Çokgenlerin Özellikleri",
+   "kod": "MAT.11.2.4"
+  },
+  {
+   "ad": "Çokgenlerle İlgili Problemler",
+   "kod": "MAT.11.2.5"
+  },
+  {
+   "ad": "Trigonometrik Fonksiyonların Nitel Özellikleri",
+   "kod": "MAT.11.3.1"
+  },
+  {
+   "ad": "Hızlı Tekrar + Deneme Yazılısı + Cevap Anahtarı",
+   "kod": ""
+  }
+ ]
+}

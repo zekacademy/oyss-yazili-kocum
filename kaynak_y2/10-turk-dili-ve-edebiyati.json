@@ -1,0 +1,154 @@
+{
+ "pk": "10-turk-dili-ve-edebiyati",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "10. Sınıf Türk Dili ve Edebiyatı Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/10-sinif-turk-dili-ve-edebiyati-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "TDE2.3 (Sözün Ezgisi)",
+     "ad": "Metinleri çözümleyebilme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.2 (Kelimelerin Ritmi)",
+     "ad": "Metinlerde anlam oluşturabilme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.3 (Kelimelerin Ritmi)",
+     "ad": "Metinleri çözümleyebilme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.4 (Kelimelerin Ritmi)",
+     "ad": "Okuma sürecini değerlendirebilme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE4.3 (Kelimelerin Ritmi)",
+     "ad": "Edebî metne dönüştürdüğü yazısında kural uygulayabilme",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "TDE2.2 (Sözün Ezgisi)",
+     "ad": "Metinlerde anlam oluşturabilme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.3 (Kelimelerin Ritmi)",
+     "ad": "Metinleri çözümleyebilme",
+     "soru": 2
+    },
+    {
+     "kod": "TDE2.4 (Kelimelerin Ritmi)",
+     "ad": "Okuma sürecini değerlendirebilme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE4.3 (Kelimelerin Ritmi)",
+     "ad": "Edebî metne dönüştürdüğü yazısında kural uygulayabilme",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "TDE2.2 (Sözün Ezgisi)",
+     "ad": "Metinlerde anlam oluşturabilme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.2 (Kelimelerin Ritmi)",
+     "ad": "Metinlerde anlam oluşturabilme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.3 (Kelimelerin Ritmi)",
+     "ad": "Metinleri çözümleyebilme",
+     "soru": 2
+    },
+    {
+     "kod": "TDE4.3 (Kelimelerin Ritmi)",
+     "ad": "Edebî metne dönüştürdüğü yazısında kural uygulayabilme",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "TDE2.2 (Sözün Ezgisi)",
+     "ad": "Metinlerde anlam oluşturabilme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.3 (Sözün Ezgisi)",
+     "ad": "Metinleri çözümleyebilme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.2 (Kelimelerin Ritmi)",
+     "ad": "Metinlerde anlam oluşturabilme",
+     "soru": 2
+    },
+    {
+     "kod": "TDE2.3 (Kelimelerin Ritmi)",
+     "ad": "Metinleri çözümleyebilme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.4 (Kelimelerin Ritmi)",
+     "ad": "Okuma sürecini değerlendirebilme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE4.3 (Kelimelerin Ritmi)",
+     "ad": "Edebî metne dönüştürdüğü yazısında kural uygulayabilme",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "TDE2.2 (Sözün Ezgisi)",
+     "ad": "Metinlerde anlam oluşturabilme",
+     "soru": 2
+    },
+    {
+     "kod": "TDE2.2 (Kelimelerin Ritmi)",
+     "ad": "Metinlerde anlam oluşturabilme",
+     "soru": 2
+    },
+    {
+     "kod": "TDE2.3 (Kelimelerin Ritmi)",
+     "ad": "Metinleri çözümleyebilme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE4.3 (Kelimelerin Ritmi)",
+     "ad": "Edebî metne dönüştürdüğü yazısında kural uygulayabilme",
+     "soru": 1
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [],
+ "kapsamNotu": "2. yazılı 'Sözün Ezgisi' ve 'Kelimelerin Ritmi' temalarını kapsar; toplamlar 5,5,5,7,6. Aynı kod iki temada geçtiği için tema parantezle ayrıldı. Sayfada 1. yazılı dağılımı olmadığından yeniKodlar belirlenemedi (boş bırakıldı). Tablo yalnızca bilimsenligi.com'dan alındı, ODSGM'den doğrulanamadı; sayfadaki '–' hücreler soru verilmeyen senaryodur."
+}

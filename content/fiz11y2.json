@@ -1,0 +1,20 @@
+{
+ "sinif": 11,
+ "ders": "FİZİK",
+ "ders_dosya": "Fizik",
+ "ikon": "Φ",
+ "alt": "1. Dönem 2. Ortak Yazılı",
+ "dosya_ad": "11-Sinif-Fizik-1-Donem-2-Yazili-Konu-Kitapcigi",
+ "ust": "11. SINIF FİZİK · 1. DÖNEM 2. YAZILI",
+ "baslik": "11. Sınıf Fizik 1. Dönem 2. Ortak Yazılı Konu Kitapçığı",
+ "kapak_alt": "MEB 2026-2027 1. dönem 2. yazılı konu-soru dağılım tablosuna göre hazırlanmıştır.",
+ "konular": [
+  {"ad": "Hızlı Tekrar: Serbest Düşme, Atış, Newton Yasaları", "kod": "FİZ.11.1.1 – 11.1.5"},
+  {"ad": "Statik ve Kinetik Sürtünme", "kod": "FİZ.11.1.6 – 11.1.7"},
+  {"ad": "Limit Hız", "kod": "FİZ.11.1.8"},
+  {"ad": "Düzgün Çembersel Hareket", "kod": "FİZ.11.1.9 – 11.1.10"},
+  {"ad": "Elektriksel Kuvvet", "kod": "FİZ.11.2.1"},
+  {"ad": "Elektriksel Alan", "kod": "FİZ.11.2.2"},
+  {"ad": "Hızlı Tekrar + Deneme Yazılısı + Cevap Anahtarı", "kod": ""}
+ ]
+}

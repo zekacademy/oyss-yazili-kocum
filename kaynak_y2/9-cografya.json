@@ -1,0 +1,193 @@
+{
+ "pk": "9-cografya",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "9. Sınıf Coğrafya Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/9-sinif-cografya-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "COĞ.9.3.1",
+     "ad": "Hava olaylarının günlük hayata etkisi",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.2",
+     "ad": "İklim sisteminin bileşen ve değişkenleri",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.9.3.3",
+     "ad": "İklim verileriyle tablo, grafik, şekil ve/veya diyagram hazırlama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.4",
+     "ad": "İklim sistemindeki değişiklikleri algılama",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "COĞ.9.2.3",
+     "ad": "Mekânsal bilgi teknolojilerinin bileşenleri",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.1",
+     "ad": "Hava olaylarının günlük hayata etkisi",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.2",
+     "ad": "İklim sisteminin bileşen ve değişkenleri",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.9.3.3",
+     "ad": "İklim verileriyle tablo, grafik, şekil ve/veya diyagram hazırlama",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.9.3.4",
+     "ad": "İklim sistemindeki değişiklikleri algılama",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "COĞ.9.2.2",
+     "ad": "Türkiye'nin konum özellikleri",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.2.3",
+     "ad": "Mekânsal bilgi teknolojilerinin bileşenleri",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.1",
+     "ad": "Hava olaylarının günlük hayata etkisi",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.2",
+     "ad": "İklim sisteminin bileşen ve değişkenleri",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.3",
+     "ad": "İklim verileriyle tablo, grafik, şekil ve/veya diyagram hazırlama",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.4",
+     "ad": "İklim sistemindeki değişiklikleri algılama",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "COĞ.9.2.3",
+     "ad": "Mekânsal bilgi teknolojilerinin bileşenleri",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.1",
+     "ad": "Hava olaylarının günlük hayata etkisi",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.2",
+     "ad": "İklim sisteminin bileşen ve değişkenleri",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.9.3.3",
+     "ad": "İklim verileriyle tablo, grafik, şekil ve/veya diyagram hazırlama",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.9.3.4",
+     "ad": "İklim sistemindeki değişiklikleri algılama",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "COĞ.9.3.1",
+     "ad": "Hava olaylarının günlük hayata etkisi",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.2",
+     "ad": "İklim sisteminin bileşen ve değişkenleri",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.9.3.3",
+     "ad": "İklim verileriyle tablo, grafik, şekil ve/veya diyagram hazırlama",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.9.3.4",
+     "ad": "İklim sistemindeki değişiklikleri algılama",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "COĞ.9.2.2",
+     "ad": "Türkiye'nin konum özellikleri",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.2.3",
+     "ad": "Mekânsal bilgi teknolojilerinin bileşenleri",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.1",
+     "ad": "Hava olaylarının günlük hayata etkisi",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.2",
+     "ad": "İklim sisteminin bileşen ve değişkenleri",
+     "soru": 2
+    },
+    {
+     "kod": "COĞ.9.3.3",
+     "ad": "İklim verileriyle tablo, grafik, şekil ve/veya diyagram hazırlama",
+     "soru": 1
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [
+  "COĞ.9.3.2",
+  "COĞ.9.3.3",
+  "COĞ.9.3.4"
+ ],
+ "kapsamNotu": "2. yazılı Türkiye'nin konumu/mekânsal bilgi teknolojileri (1. yazılıyla ortak) ve Hava ve İklim (3. tema) kazanımlarını kapsar; senaryo toplamları 5-7 soru. Tablo bilimsenligi.com'dan, ODSGM'den doğrulanamadı; sayfada bazı senaryolarda soru sayısı verilmeyen hücreler vardı."
+}

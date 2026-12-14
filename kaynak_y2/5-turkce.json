@@ -1,0 +1,316 @@
+{
+ "pk": "5-turkce",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "5. Sınıf Türkçe Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/5-sinif-turkce-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "T.O.5.6",
+     "ad": "Metnin yüzey anlamını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.13",
+     "ad": "Öyküleyici metinde hikâye unsurlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.15",
+     "ad": "Anahtar kelimeleri belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.19",
+     "ad": "Söz sanatlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.20",
+     "ad": "Metinden hareketle söz varlığını geliştirme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.5.5",
+     "ad": "Yaratıcı yazı yazma",
+     "soru": 1
+    }
+   ],
+   "toplam": 6
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "T.O.5.5",
+     "ad": "Bilinmeyen söz varlığının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.6",
+     "ad": "Metnin yüzey anlamını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.13",
+     "ad": "Öyküleyici metinde hikâye unsurlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.19",
+     "ad": "Söz sanatlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.5.15",
+     "ad": "Uygun bağlantı ifadelerini kullanma",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.5.16",
+     "ad": "Yazım ve noktalama kurallarını uygulama",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.15",
+     "ad": "Anahtar kelimeleri belirleme",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "T.O.5.5",
+     "ad": "Bilinmeyen söz varlığının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.6",
+     "ad": "Metnin yüzey anlamını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.13",
+     "ad": "Öyküleyici metinde hikâye unsurlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.17",
+     "ad": "Şiirin biçim özelliklerini belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.18",
+     "ad": "Bilgilendirici metinde düşünceyi geliştirme yollarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.19",
+     "ad": "Söz sanatlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.5.5",
+     "ad": "Yaratıcı yazı yazma",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "T.O.5.7",
+     "ad": "Görselle iletilen anlamı belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.13",
+     "ad": "Öyküleyici metinde hikâye unsurlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.17",
+     "ad": "Şiirin biçim özelliklerini belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.18",
+     "ad": "Bilgilendirici metinde düşünceyi geliştirme yollarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.20",
+     "ad": "Metinden hareketle söz varlığını geliştirme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.5.15",
+     "ad": "Uygun bağlantı ifadelerini kullanma",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.5.16",
+     "ad": "Yazım ve noktalama kurallarını uygulama",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "T.O.5.6",
+     "ad": "Metnin yüzey anlamını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.11",
+     "ad": "Metindeki unsurları sınıflandırma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.13",
+     "ad": "Öyküleyici metinde hikâye unsurlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.17",
+     "ad": "Şiirin biçim özelliklerini belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.19",
+     "ad": "Söz sanatlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.5.5",
+     "ad": "Yaratıcı yazı yazma",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.5.8",
+     "ad": "Yazısında sınıflandırma yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.5.13",
+     "ad": "Yazıda söz varlığını kullanma",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "T.O.5.7",
+     "ad": "Görselle iletilen anlamı belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.11",
+     "ad": "Metindeki unsurları sınıflandırma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.13",
+     "ad": "Öyküleyici metinde hikâye unsurlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.18",
+     "ad": "Bilgilendirici metinde düşünceyi geliştirme yollarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.19",
+     "ad": "Söz sanatlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.20",
+     "ad": "Metinden hareketle söz varlığını geliştirme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.5.8",
+     "ad": "Yazısında sınıflandırma yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.5.13",
+     "ad": "Yazıda söz varlığını kullanma",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 7",
+   "dagilim": [
+    {
+     "kod": "T.O.5.5",
+     "ad": "Bilinmeyen söz varlığının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.6",
+     "ad": "Metnin yüzey anlamını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.11",
+     "ad": "Metindeki unsurları sınıflandırma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.13",
+     "ad": "Öyküleyici metinde hikâye unsurlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.17",
+     "ad": "Şiirin biçim özelliklerini belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.18",
+     "ad": "Bilgilendirici metinde düşünceyi geliştirme yollarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.5.19",
+     "ad": "Söz sanatlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.5.15",
+     "ad": "Uygun bağlantı ifadelerini kullanma",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.5.16",
+     "ad": "Yazım ve noktalama kurallarını uygulama",
+     "soru": 1
+    }
+   ],
+   "toplam": 9
+  }
+ ],
+ "yeniKodlar": [],
+ "kapsamNotu": "5. sınıf Türkçe 2. yazılı: 7 senaryo (6-9 soru); dinleme/okuma (söz varlığı, hikâye unsurları, şiir, söz sanatları, bilgilendirici metin) ve yazma kazanımları. Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027."
+}

@@ -1,0 +1,183 @@
+{
+ "pk": "10-din-kulturu",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "10. Sınıf Din Kültürü Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/10-sinif-din-kulturu-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "DKAB.10.1.2",
+     "ad": "Allah-âlem ilişkisi",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.10.2.1",
+     "ad": "Allah'ın varlığının delilleri",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.10.2.2",
+     "ad": "Allah'ın isim ve sıfatları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.10.2.3",
+     "ad": "Haşr suresi 22-24. ayetler",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.10.3.1",
+     "ad": "Tevhit ilkesi",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "DKAB.10.1.2",
+     "ad": "Allah-âlem ilişkisi",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.10.2.1",
+     "ad": "Allah'ın varlığının delilleri",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.10.2.2",
+     "ad": "Allah'ın isim ve sıfatları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.10.2.3",
+     "ad": "Haşr suresi 22-24. ayetler",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "DKAB.10.1.1",
+     "ad": "İslam'da bilgi ve bilginin kaynakları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.10.2.1",
+     "ad": "Allah'ın varlığının delilleri",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.10.2.2",
+     "ad": "Allah'ın isim ve sıfatları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.10.2.3",
+     "ad": "Haşr suresi 22-24. ayetler",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "DKAB.10.1.2",
+     "ad": "Allah-âlem ilişkisi",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.10.2.1",
+     "ad": "Allah'ın varlığının delilleri",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.10.2.2",
+     "ad": "Allah'ın isim ve sıfatları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.10.2.3",
+     "ad": "Haşr suresi 22-24. ayetler",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.10.3.1",
+     "ad": "Tevhit ilkesi",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "DKAB.10.2.1",
+     "ad": "Allah'ın varlığının delilleri",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.10.2.2",
+     "ad": "Allah'ın isim ve sıfatları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.10.2.3",
+     "ad": "Haşr suresi 22-24. ayetler",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.10.3.1",
+     "ad": "Tevhit ilkesi",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "DKAB.10.1.1",
+     "ad": "İslam'da bilgi ve bilginin kaynakları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.10.1.2",
+     "ad": "Allah-âlem ilişkisi",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.10.2.1",
+     "ad": "Allah'ın varlığının delilleri",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.10.2.2",
+     "ad": "Allah'ın isim ve sıfatları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.10.2.3",
+     "ad": "Haşr suresi 22-24. ayetler",
+     "soru": 1
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [
+  "DKAB.10.2.2",
+  "DKAB.10.2.3",
+  "DKAB.10.3.1"
+ ],
+ "kapsamNotu": "2. yazılı 1. ünite sonu, 2. ünite (Allah'ın varlığı, isim-sıfatları, Haşr suresi) ve Tevhit ilkesini kapsar; toplamlar 6,6,6,7,6,7. Tablo yalnızca bilimsenligi.com'dan alındı, ODSGM'den doğrulanamadı; sayfadaki '–' hücreler soru verilmeyen senaryodur."
+}

@@ -1,0 +1,9 @@
+{"pk":"9-matematik","durum":"ulke",
+ "kaynak":[
+  {"ad":"Derslig - 9. Sınıf Matematik 1. Dönem 2. Yazılı Rehberi 2026-2027 (kılavuzun henüz yayımlanmadığını belirtiyor; tahmini konu listesi MEB taslak yıllık planına dayanır)","url":"https://www.derslig.com/blog/9-sinif-matematik-1-donem-2-yazili-rehberi"},
+  {"ad":"OnlyMath - 6. ve 9. Sınıf Matematik Ortak Yazılı 2026-2027 (6 Ocak 2027, ülke geneli; dağılım kılavuzla açıklanacak)","url":"https://onlymath.com.tr/blog/6-ve-9-sinif-matematik-ortak-yazili-2026-2027"},
+  {"ad":"KazanimPlus - 9. Sınıf Matematik Ortak Yazılı (2. yazılı için senaryo/dağılım yok)","url":"https://kazanimplus.com/ortak-yazili/9/matematik"},
+  {"ad":"MEB TYMM 9. sınıf 2. Tema Nicelikler ve Değişimler (MAT.9.2.1-9.2.3 içerik)","url":"https://tymm.meb.gov.tr/matematik-dersi/unite/23"}],
+ "senaryolar":[],
+ "yeniKodlar":["MAT.9.2.2","MAT.9.2.3","MAT.9.3.1"],
+ "kapsamNotu":"6 Ocak 2027 9. sınıf matematik 2. yazılısı ülke geneli ortak sınavdır; konu-soru dağılımı sınav öncesi MEB kılavuzuyla açıklanacak, 14 Aralık 2026 itibarıyla ODSGM/EBA'da 2. yazılıya ait tablo bulunamadı (senaryo yok). Kapsam TAHMİNİDİR: yıllık plana göre 1. yazılı sonrası işlenen mutlak değer fonksiyonu (9.2.2), doğrusal fonksiyonlarla denklem/eşitsizlik problemleri (9.2.3) ve üçgende açı-kenar ilişkileri (9.3.1); 9.1.1-9.1.4 ve 9.2.1 devam eden konulardır. Dönem başından itibaren işlenenler dikkate alınmıştır. Kodlar ve çıktı adları tymm.meb.gov.tr ve ikincil sitelerden alınmıştır, resmî tablodan doğrulanamamıştır."}

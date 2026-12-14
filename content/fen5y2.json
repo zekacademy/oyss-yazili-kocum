@@ -1,0 +1,37 @@
+{
+ "sinif": 5,
+ "ders": "FEN BİLİMLERİ",
+ "ders_dosya": "Fen-Bilimleri",
+ "ikon": "⚗",
+ "baslik": "5. Sınıf Fen Bilimleri 1. Dönem 2. Ortak Yazılı Konu Kitapçığı",
+ "dosya_ad": "5-Sinif-Fen-Bilimleri-1-Donem-2-Yazili-Konu-Kitapcigi",
+ "alt": "1. Dönem 2. Ortak Yazılı",
+ "ust": "5. SINIF FEN BİLİMLERİ · 1. DÖNEM 2. YAZILI",
+ "kapak_alt": "MEB 2026-2027 1. dönem 2. yazılı konu-soru dağılım tablosuna göre hazırlanmıştır.",
+ "konular": [
+  {
+   "ad": "Devam Eden Konular · Hızlı Tekrar (Ay, Güneş-Dünya-Ay, Kuvvet)",
+   "kod": "FB.5.1.2–5.1.4 · 5.2.1"
+  },
+  {
+   "ad": "Kütle ve Ağırlık",
+   "kod": "FB.5.2.3"
+  },
+  {
+   "ad": "Sürtünme Kuvveti",
+   "kod": "FB.5.2.4"
+  },
+  {
+   "ad": "Bitki ve Hayvan Hücreleri",
+   "kod": "FB.5.3.1"
+  },
+  {
+   "ad": "Hücreden Organizmaya",
+   "kod": "FB.5.3.2"
+  },
+  {
+   "ad": "Hızlı Tekrar + Deneme Yazılısı + Cevap Anahtarı",
+   "kod": ""
+  }
+ ]
+}

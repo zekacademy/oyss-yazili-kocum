@@ -1,0 +1,34 @@
+{
+ "sinif": 6,
+ "baslik": "6. Sınıf Matematik 1. Dönem 2. Yazılı Konu Kitapçığı",
+ "dosya_ad": "6-Sinif-Matematik-1-Donem-2-Yazili-Konu-Kitapcigi",
+ "alt": "1. Dönem 2. Ortak Yazılı",
+ "ust": "6. SINIF MATEMATİK · 1. DÖNEM 2. YAZILI",
+ "kapak_alt": "MEB 2026-2027 1. dönem 2. yazılı konu-soru dağılım tablosuna göre hazırlanmıştır.",
+ "konular": [
+  {
+   "ad": "Devam Eden Konular: Hızlı Tekrar (Ondalık Gösterim, Deneysel Olasılık)",
+   "kod": "MAT.6.1.5 · MAT.6.6.1"
+  },
+  {
+   "ad": "Kesir-Bölme İlişkisi",
+   "kod": "MAT.6.1.6"
+  },
+  {
+   "ad": "Kesir, Ondalık ve Yüzde ile Problemler",
+   "kod": "MAT.6.1.7"
+  },
+  {
+   "ad": "Uzunluk Ölçme",
+   "kod": "MAT.6.1.8"
+  },
+  {
+   "ad": "Kategorik ve Nicel Veri",
+   "kod": "MAT.6.5.1"
+  },
+  {
+   "ad": "Hızlı Tekrar + Deneme Yazılısı + Cevap Anahtarı",
+   "kod": ""
+  }
+ ]
+}

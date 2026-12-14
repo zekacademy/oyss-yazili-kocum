@@ -1,0 +1,173 @@
+{
+ "pk": "9-tarih",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "9. Sınıf Tarih Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/9-sinif-tarih-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "TAR.9.1.1",
+     "ad": "Tarih öğrenmenin bireye ve topluma faydalarını yorumlama",
+     "soru": 1
+    },
+    {
+     "kod": "TAR.9.1.4",
+     "ad": "Dijitalleşmenin tarih araştırma ve yazımına etkisini değerlendirme",
+     "soru": 2
+    },
+    {
+     "kod": "TAR.9.2.1",
+     "ad": "Tarım Devrimi'nin Eski Çağ medeniyetlerine etkisini değerlendirme",
+     "soru": 2
+    },
+    {
+     "kod": "TAR.9.2.2",
+     "ad": "Eski Çağ medeniyetlerinin yönetim ve ordu sistemlerini özetleme",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "TAR.9.1.2",
+     "ad": "Tarihin doğasını farklı kaynaklar üzerinden inceleme",
+     "soru": 1
+    },
+    {
+     "kod": "TAR.9.1.3",
+     "ad": "Tarihsel bilginin üretim sürecini çözümleme",
+     "soru": 1
+    },
+    {
+     "kod": "TAR.9.2.1",
+     "ad": "Tarım Devrimi'nin Eski Çağ medeniyetlerine etkisini değerlendirme",
+     "soru": 2
+    },
+    {
+     "kod": "TAR.9.2.2",
+     "ad": "Eski Çağ medeniyetlerinin yönetim ve ordu sistemlerini özetleme",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "TAR.9.1.3",
+     "ad": "Tarihsel bilginin üretim sürecini çözümleme",
+     "soru": 1
+    },
+    {
+     "kod": "TAR.9.1.4",
+     "ad": "Dijitalleşmenin tarih araştırma ve yazımına etkisini değerlendirme",
+     "soru": 1
+    },
+    {
+     "kod": "TAR.9.2.1",
+     "ad": "Tarım Devrimi'nin Eski Çağ medeniyetlerine etkisini değerlendirme",
+     "soru": 2
+    },
+    {
+     "kod": "TAR.9.2.2",
+     "ad": "Eski Çağ medeniyetlerinin yönetim ve ordu sistemlerini özetleme",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "TAR.9.1.1",
+     "ad": "Tarih öğrenmenin bireye ve topluma faydalarını yorumlama",
+     "soru": 1
+    },
+    {
+     "kod": "TAR.9.1.2",
+     "ad": "Tarihin doğasını farklı kaynaklar üzerinden inceleme",
+     "soru": 1
+    },
+    {
+     "kod": "TAR.9.1.4",
+     "ad": "Dijitalleşmenin tarih araştırma ve yazımına etkisini değerlendirme",
+     "soru": 1
+    },
+    {
+     "kod": "TAR.9.2.1",
+     "ad": "Tarım Devrimi'nin Eski Çağ medeniyetlerine etkisini değerlendirme",
+     "soru": 1
+    },
+    {
+     "kod": "TAR.9.2.2",
+     "ad": "Eski Çağ medeniyetlerinin yönetim ve ordu sistemlerini özetleme",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "TAR.9.1.2",
+     "ad": "Tarihin doğasını farklı kaynaklar üzerinden inceleme",
+     "soru": 1
+    },
+    {
+     "kod": "TAR.9.1.3",
+     "ad": "Tarihsel bilginin üretim sürecini çözümleme",
+     "soru": 1
+    },
+    {
+     "kod": "TAR.9.1.4",
+     "ad": "Dijitalleşmenin tarih araştırma ve yazımına etkisini değerlendirme",
+     "soru": 1
+    },
+    {
+     "kod": "TAR.9.2.1",
+     "ad": "Tarım Devrimi'nin Eski Çağ medeniyetlerine etkisini değerlendirme",
+     "soru": 1
+    },
+    {
+     "kod": "TAR.9.2.2",
+     "ad": "Eski Çağ medeniyetlerinin yönetim ve ordu sistemlerini özetleme",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "TAR.9.1.3",
+     "ad": "Tarihsel bilginin üretim sürecini çözümleme",
+     "soru": 2
+    },
+    {
+     "kod": "TAR.9.1.4",
+     "ad": "Dijitalleşmenin tarih araştırma ve yazımına etkisini değerlendirme",
+     "soru": 2
+    },
+    {
+     "kod": "TAR.9.2.1",
+     "ad": "Tarım Devrimi'nin Eski Çağ medeniyetlerine etkisini değerlendirme",
+     "soru": 2
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [
+  "TAR.9.1.4",
+  "TAR.9.2.1",
+  "TAR.9.2.2"
+ ],
+ "kapsamNotu": "2. yazılı 1. ünite (TAR.9.1.1-9.1.4) ve 2. ünite başı (Tarım Devrimi, Eski Çağ yönetim/ordu) kapsar; toplamlar 7,6,6,6,6,6. Tablo yalnızca bilimsenligi.com'dan alındı, ODSGM'den doğrulanamadı; sayfadaki '–' hücreler soru verilmeyen senaryodur. 9/10/11. sınıf tarih tablolarının soru sayıları birebir aynı kalıpta, kaynakta şablon olabilir."
+}

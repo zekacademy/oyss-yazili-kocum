@@ -1,0 +1,274 @@
+{
+ "pk": "10-kimya",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "10. Sınıf Kimya OYSS Senaryoları 2026-2027 (rehbermatematik.com)",
+   "url": "https://rehbermatematik.com/oyss/kimya/10-sinif"
+  },
+  {
+   "ad": "10. Sınıf Kimya OYSS Senaryoları (yazilideposu.com.tr; yalnızca senaryo toplamları doğrulandı)",
+   "url": "https://yazilideposu.com.tr/10-sinif-kimya-oyss-senaryolari/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "KİM.10.1.4",
+     "ad": "Mol kavramına ilişkin operasyonel tanımlama",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.6",
+     "ad": "Tepkime denklemlerinde tanecik sayısı tutarsızlığına ilişkin çelişkiyi giderme",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.7",
+     "ad": "Stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütme",
+     "soru": 2
+    },
+    {
+     "kod": "KİM.10.1.8",
+     "ad": "Gazların özelliklerine ilişkin bilimsel gözlem",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "KİM.10.1.3",
+     "ad": "Tepkime türlerinin oluşum sürecine ilişkin bilimsel gözlem",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.6",
+     "ad": "Tepkime denklemlerinde tanecik sayısı tutarsızlığına ilişkin çelişkiyi giderme",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.7",
+     "ad": "Stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütme",
+     "soru": 2
+    },
+    {
+     "kod": "KİM.10.1.8",
+     "ad": "Gazların özelliklerine ilişkin bilimsel gözlem",
+     "soru": 2
+    },
+    {
+     "kod": "KİM.10.1.9",
+     "ad": "Gazların özellikleri arasındaki ilişkileri bilimsel sorgulama",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "KİM.10.1.6",
+     "ad": "Tepkime denklemlerinde tanecik sayısı tutarsızlığına ilişkin çelişkiyi giderme",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.7",
+     "ad": "Stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütme",
+     "soru": 2
+    },
+    {
+     "kod": "KİM.10.1.8",
+     "ad": "Gazların özelliklerine ilişkin bilimsel gözlem",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.9",
+     "ad": "Gazların özellikleri arasındaki ilişkileri bilimsel sorgulama",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "KİM.10.1.4",
+     "ad": "Mol kavramına ilişkin operasyonel tanımlama",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.6",
+     "ad": "Tepkime denklemlerinde tanecik sayısı tutarsızlığına ilişkin çelişkiyi giderme",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.7",
+     "ad": "Stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütme",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.8",
+     "ad": "Gazların özelliklerine ilişkin bilimsel gözlem",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.9",
+     "ad": "Gazların özellikleri arasındaki ilişkileri bilimsel sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.10",
+     "ad": "İdeal gaz denklemini tümevarımla oluşturma",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "KİM.10.1.3",
+     "ad": "Tepkime türlerinin oluşum sürecine ilişkin bilimsel gözlem",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.6",
+     "ad": "Tepkime denklemlerinde tanecik sayısı tutarsızlığına ilişkin çelişkiyi giderme",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.7",
+     "ad": "Stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütme",
+     "soru": 2
+    },
+    {
+     "kod": "KİM.10.1.8",
+     "ad": "Gazların özelliklerine ilişkin bilimsel gözlem",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.9",
+     "ad": "Gazların özellikleri arasındaki ilişkileri bilimsel sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.10",
+     "ad": "İdeal gaz denklemini tümevarımla oluşturma",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "KİM.10.1.5",
+     "ad": "Saf maddelerin ölçülebilir özellikleri arasındaki ilişkiler, tümdengelim",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.6",
+     "ad": "Tepkime denklemlerinde tanecik sayısı tutarsızlığına ilişkin çelişkiyi giderme",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.7",
+     "ad": "Stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütme",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.8",
+     "ad": "Gazların özelliklerine ilişkin bilimsel gözlem",
+     "soru": 2
+    },
+    {
+     "kod": "KİM.10.1.9",
+     "ad": "Gazların özellikleri arasındaki ilişkileri bilimsel sorgulama",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.10",
+     "ad": "İdeal gaz denklemini tümevarımla oluşturma",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 7",
+   "dagilim": [
+    {
+     "kod": "KİM.10.1.6",
+     "ad": "Tepkime denklemlerinde tanecik sayısı tutarsızlığına ilişkin çelişkiyi giderme",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.7",
+     "ad": "Stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütme",
+     "soru": 2
+    },
+    {
+     "kod": "KİM.10.1.8",
+     "ad": "Gazların özelliklerine ilişkin bilimsel gözlem",
+     "soru": 2
+    },
+    {
+     "kod": "KİM.10.1.9",
+     "ad": "Gazların özellikleri arasındaki ilişkileri bilimsel sorgulama",
+     "soru": 2
+    },
+    {
+     "kod": "KİM.10.1.10",
+     "ad": "İdeal gaz denklemini tümevarımla oluşturma",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 8",
+   "dagilim": [
+    {
+     "kod": "KİM.10.1.5",
+     "ad": "Saf maddelerin ölçülebilir özellikleri arasındaki ilişkiler, tümdengelim",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.6",
+     "ad": "Tepkime denklemlerinde tanecik sayısı tutarsızlığına ilişkin çelişkiyi giderme",
+     "soru": 1
+    },
+    {
+     "kod": "KİM.10.1.7",
+     "ad": "Stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütme",
+     "soru": 2
+    },
+    {
+     "kod": "KİM.10.1.8",
+     "ad": "Gazların özelliklerine ilişkin bilimsel gözlem",
+     "soru": 2
+    },
+    {
+     "kod": "KİM.10.1.9",
+     "ad": "Gazların özellikleri arasındaki ilişkileri bilimsel sorgulama",
+     "soru": 2
+    },
+    {
+     "kod": "KİM.10.1.10",
+     "ad": "İdeal gaz denklemini tümevarımla oluşturma",
+     "soru": 1
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [
+  "KİM.10.1.6",
+  "KİM.10.1.7",
+  "KİM.10.1.8",
+  "KİM.10.1.9",
+  "KİM.10.1.10"
+ ],
+ "kapsamNotu": "2. yazılı KİM.10.1.3-10.1.10 çıktılarını kapsar; 1.3, 1.4, 1.5 1. yazılıdan devam eder, 1.1-1.2 2. yazılıda yok. Tablo rehbermatematik.com'dan alındı, senaryo toplamları (6,7,6,6,7,7,8,9) yazilideposu.com.tr ile doğrulandı; ODSGM PDF'i (karabukodm) açılamadığından resmî tabloyla birebir doğrulanamadı."
+}

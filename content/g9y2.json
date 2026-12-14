@@ -1,0 +1,30 @@
+{
+ "sinif": 9,
+ "alt": "1. Dönem 2. Ortak Yazılı",
+ "ust": "9. SINIF MATEMATİK · 1. DÖNEM 2. YAZILI",
+ "baslik": "9. Sınıf Matematik 1. Dönem 2. Yazılı Konu Kitapçığı",
+ "dosya_ad": "9-Sinif-Matematik-1-Donem-2-Yazili-Konu-Kitapcigi",
+ "kapak_alt": "6 Ocak 2027 ortak yazılısının MEB konu-soru dağılımı henüz yayımlanmadı; kapsam programa göre TAHMİNİDİR.",
+ "konular": [
+  {
+   "ad": "Devam Eden Konular: Hızlı Tekrar",
+   "kod": "MAT.9.1.1-9.1.4 · MAT.9.2.1"
+  },
+  {
+   "ad": "Mutlak Değer Fonksiyonu",
+   "kod": "MAT.9.2.2"
+  },
+  {
+   "ad": "Doğrusal Fonksiyonlarla Denklem ve Eşitsizlik Problemleri",
+   "kod": "MAT.9.2.3"
+  },
+  {
+   "ad": "Üçgende Açı ve Kenar İlişkileri",
+   "kod": "MAT.9.3.1"
+  },
+  {
+   "ad": "Hızlı Tekrar + Deneme Yazılısı + Cevap Anahtarı",
+   "kod": ""
+  }
+ ]
+}

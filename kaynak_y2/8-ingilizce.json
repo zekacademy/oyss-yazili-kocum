@@ -1,0 +1,189 @@
+{
+ "pk": "8-ingilizce",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "8. Sınıf İngilizce Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/8-sinif-ingilizce-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "E8.2.R1",
+     "ad": "Teen Life: gençlerin düzenli aktivitelerini anlatan metinleri anlama",
+     "soru": 1
+    },
+    {
+     "kod": "E8.3.R1",
+     "ad": "In The Kitchen: süreci anlatan kısa metnin genel anlamını kavrama",
+     "soru": 1
+    },
+    {
+     "kod": "E8.3.R2",
+     "ad": "In The Kitchen: bilinmeyen kelimelerin anlamını bağlamdan tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "E8.3.W1",
+     "ad": "In The Kitchen: bağlaçlarla bir süreci anlatma",
+     "soru": 1
+    },
+    {
+     "kod": "E8.4.R1",
+     "ad": "On The Phone: ilgili kelimeleri içeren kısa metinleri anlama",
+     "soru": 1
+    }
+   ],
+   "toplam": 5
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "E8.2.R1",
+     "ad": "Teen Life: gençlerin düzenli aktivitelerini anlatan metinleri anlama",
+     "soru": 1
+    },
+    {
+     "kod": "E8.3.R2",
+     "ad": "In The Kitchen: bilinmeyen kelimelerin anlamını bağlamdan tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "E8.3.W1",
+     "ad": "In The Kitchen: bağlaçlarla bir süreci anlatma",
+     "soru": 1
+    },
+    {
+     "kod": "E8.4.R1",
+     "ad": "On The Phone: ilgili kelimeleri içeren kısa metinleri anlama",
+     "soru": 2
+    },
+    {
+     "kod": "E8.4.W1",
+     "ad": "On The Phone: kısa ve basit konuşmalar yazma",
+     "soru": 1
+    }
+   ],
+   "toplam": 6
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "E8.1.R1",
+     "ad": "Friendship: kısa ve basit metinleri anlama",
+     "soru": 1
+    },
+    {
+     "kod": "E8.2.W1",
+     "ad": "Teen Life: gençlerin düzenli aktiviteleri hakkında kısa paragraf yazma",
+     "soru": 1
+    },
+    {
+     "kod": "E8.3.R1",
+     "ad": "In The Kitchen: süreci anlatan kısa metnin genel anlamını kavrama",
+     "soru": 1
+    },
+    {
+     "kod": "E8.3.W1",
+     "ad": "In The Kitchen: bağlaçlarla bir süreci anlatma",
+     "soru": 1
+    },
+    {
+     "kod": "E8.4.R1",
+     "ad": "On The Phone: ilgili kelimeleri içeren kısa metinleri anlama",
+     "soru": 1
+    },
+    {
+     "kod": "E8.4.W1",
+     "ad": "On The Phone: kısa ve basit konuşmalar yazma",
+     "soru": 1
+    }
+   ],
+   "toplam": 6
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "E8.1.W1",
+     "ad": "Friendship: davete cevap olarak kısa özür mektubu yazma",
+     "soru": 1
+    },
+    {
+     "kod": "E8.3.R1",
+     "ad": "In The Kitchen: süreci anlatan kısa metnin genel anlamını kavrama",
+     "soru": 1
+    },
+    {
+     "kod": "E8.3.R2",
+     "ad": "In The Kitchen: bilinmeyen kelimelerin anlamını bağlamdan tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "E8.3.W1",
+     "ad": "In The Kitchen: bağlaçlarla bir süreci anlatma",
+     "soru": 1
+    },
+    {
+     "kod": "E8.4.R1",
+     "ad": "On The Phone: ilgili kelimeleri içeren kısa metinleri anlama",
+     "soru": 2
+    },
+    {
+     "kod": "E8.5.R1",
+     "ad": "The Internet: internet alışkanlıklarıyla ilgili metinlerin ana fikri",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "E8.1.R2",
+     "ad": "Friendship: davet mektupları, kart ve e-postaları anlama",
+     "soru": 1
+    },
+    {
+     "kod": "E8.3.R1",
+     "ad": "In The Kitchen: süreci anlatan kısa metnin genel anlamını kavrama",
+     "soru": 1
+    },
+    {
+     "kod": "E8.3.R2",
+     "ad": "In The Kitchen: bilinmeyen kelimelerin anlamını bağlamdan tahmin etme",
+     "soru": 2
+    },
+    {
+     "kod": "E8.3.W1",
+     "ad": "In The Kitchen: bağlaçlarla bir süreci anlatma",
+     "soru": 1
+    },
+    {
+     "kod": "E8.4.R1",
+     "ad": "On The Phone: ilgili kelimeleri içeren kısa metinleri anlama",
+     "soru": 1
+    },
+    {
+     "kod": "E8.4.W1",
+     "ad": "On The Phone: kısa ve basit konuşmalar yazma",
+     "soru": 1
+    },
+    {
+     "kod": "E8.5.R2",
+     "ad": "The Internet: farklı metinlerde belirli bilgiyi bulma",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  }
+ ],
+ "yeniKodlar": [],
+ "kapsamNotu": "8. sınıf İngilizce 2. yazılı: 5 senaryo (5-8 soru); üniteler Friendship, Teen Life, In The Kitchen, On The Phone, The Internet. Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027. Sayfa tabloyu senaryo sütunlarıyla veriyor; ülke/okul geneli açıkça belirtilmemiş."
+}

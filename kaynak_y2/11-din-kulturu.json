@@ -1,0 +1,220 @@
+{
+ "pk": "11-din-kulturu",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "11. Sınıf Din Kültürü Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/11-sinif-din-kulturu-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "DKAB.11.2.1",
+     "ad": "Din",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.2.2",
+     "ad": "Din, Felsefe ve Bilim",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.3",
+     "ad": "Din ve Sanat",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.2.4",
+     "ad": "Âl-i İmrân suresi 190-191. ayetler",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.3.1",
+     "ad": "Medeniyetin Oluşumu",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.3.2",
+     "ad": "İslam Medeniyetinin İzleri",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "DKAB.11.1.2",
+     "ad": "Akıl, İrade ve Sorumluluk",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.2.1",
+     "ad": "Din",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.2",
+     "ad": "Din, Felsefe ve Bilim",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.3",
+     "ad": "Din ve Sanat",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.4",
+     "ad": "Âl-i İmrân suresi 190-191. ayetler",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "DKAB.11.1.1",
+     "ad": "İnsan ve Kader",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.2.1",
+     "ad": "Din",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.2",
+     "ad": "Din, Felsefe ve Bilim",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.3",
+     "ad": "Din ve Sanat",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.4",
+     "ad": "Âl-i İmrân suresi 190-191. ayetler",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "DKAB.11.1.2",
+     "ad": "Akıl, İrade ve Sorumluluk",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.2.1",
+     "ad": "Din",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.2.2",
+     "ad": "Din, Felsefe ve Bilim",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.3",
+     "ad": "Din ve Sanat",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.4",
+     "ad": "Âl-i İmrân suresi 190-191. ayetler",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.3.1",
+     "ad": "Medeniyetin Oluşumu",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.3.2",
+     "ad": "İslam Medeniyetinin İzleri",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "DKAB.11.1.2",
+     "ad": "Akıl, İrade ve Sorumluluk",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.2.1",
+     "ad": "Din",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.2.2",
+     "ad": "Din, Felsefe ve Bilim",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.3",
+     "ad": "Din ve Sanat",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.4",
+     "ad": "Âl-i İmrân suresi 190-191. ayetler",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "DKAB.11.1.1",
+     "ad": "İnsan ve Kader",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.2.1",
+     "ad": "Din",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.2",
+     "ad": "Din, Felsefe ve Bilim",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.3",
+     "ad": "Din ve Sanat",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.11.2.4",
+     "ad": "Âl-i İmrân suresi 190-191. ayetler",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.11.3.1",
+     "ad": "Medeniyetin Oluşumu",
+     "soru": 1
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [
+  "DKAB.11.2.2",
+  "DKAB.11.2.3",
+  "DKAB.11.2.4",
+  "DKAB.11.3.1",
+  "DKAB.11.3.2"
+ ],
+ "kapsamNotu": "2. yazılı 11.1.1-11.2.1 (1. yazılıyla kısmen ortak) ile Din-Felsefe-Bilim, Din ve Sanat, Âl-i İmrân ve Medeniyet kazanımlarını kapsar; toplamlar 7,8,8,9,7,9. Tablo yalnızca bilimsenligi.com'dan alındı, ODSGM'den doğrulanamadı; sayfadaki '–' hücreler soru verilmeyen senaryodur."
+}

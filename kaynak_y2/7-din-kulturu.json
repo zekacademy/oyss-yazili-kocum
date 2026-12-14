@@ -1,0 +1,184 @@
+{
+ "pk": "7-din-kulturu",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "7. Sınıf Din Kültürü Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/7-sinif-din-kulturu-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "DKAB.7.1.2",
+     "ad": "Ahiret hayatının aşamaları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.1.3",
+     "ad": "Melek ve ahiret inancının insana kazandırdıkları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.2.2",
+     "ad": "Kurban ibadeti",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.2.3",
+     "ad": "Hac ve kurban ibadetinin kültürümüze yansımaları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.7.2.4",
+     "ad": "Kâfirun suresi ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.3.1",
+     "ad": "Din anlayışındaki yorum farklılıklarının sebepleri",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "DKAB.7.1.1",
+     "ad": "Melekleri sınıflandırma",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.1.3",
+     "ad": "Melek ve ahiret inancının insana kazandırdıkları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.2.1",
+     "ad": "Hac ve umre ibadetleri",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.2.2",
+     "ad": "Kurban ibadeti",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.7.2.3",
+     "ad": "Hac ve kurban ibadetinin kültürümüze yansımaları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.2.4",
+     "ad": "Kâfirun suresi ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.3.1",
+     "ad": "Din anlayışındaki yorum farklılıklarının sebepleri",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "DKAB.7.1.2",
+     "ad": "Ahiret hayatının aşamaları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.1.4",
+     "ad": "Nâs suresi ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.2.1",
+     "ad": "Hac ve umre ibadetleri",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.7.2.2",
+     "ad": "Kurban ibadeti",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.7.2.3",
+     "ad": "Hac ve kurban ibadetinin kültürümüze yansımaları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.2.4",
+     "ad": "Kâfirun suresi ve anlamı",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "DKAB.7.1.1",
+     "ad": "Melekleri sınıflandırma",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.1.4",
+     "ad": "Nâs suresi ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.2.1",
+     "ad": "Hac ve umre ibadetleri",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.7.2.2",
+     "ad": "Kurban ibadeti",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.2.3",
+     "ad": "Hac ve kurban ibadetinin kültürümüze yansımaları",
+     "soru": 2
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "DKAB.7.1.3",
+     "ad": "Melek ve ahiret inancının insana kazandırdıkları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.7.2.1",
+     "ad": "Hac ve umre ibadetleri",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.2.2",
+     "ad": "Kurban ibadeti",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.7.2.3",
+     "ad": "Hac ve kurban ibadetinin kültürümüze yansımaları",
+     "soru": 2
+    }
+   ],
+   "toplam": 6
+  }
+ ],
+ "yeniKodlar": [],
+ "kapsamNotu": "7. sınıf Din Kültürü 2. yazılı: 5 senaryo (6-8 soru); Melek/ahiret inancı, hac-umre-kurban, Nâs ve Kâfirun sureleri, din anlayışında yorum farklılıkları. Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027."
+}

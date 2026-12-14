@@ -1,0 +1,204 @@
+{
+ "pk": "9-din-kulturu",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "9. Sınıf Din Kültürü Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/9-sinif-din-kulturu-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "DKAB.9.1.3",
+     "ad": "Allah ile iletişim: ibadet ve dua",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.2.1",
+     "ad": "İmanın mahiyeti",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.2.2",
+     "ad": "İslam'ın iman esasları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.2.3",
+     "ad": "İmanın bireye ve topluma kazandırdıkları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.2.4",
+     "ad": "Bakara suresi 177. ayet",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.3.1",
+     "ad": "İslam'da ibadetin kapsamı",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "DKAB.9.1.3",
+     "ad": "Allah ile iletişim: ibadet ve dua",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.2.1",
+     "ad": "İmanın mahiyeti",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.2.2",
+     "ad": "İslam'ın iman esasları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.9.2.3",
+     "ad": "İmanın bireye ve topluma kazandırdıkları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.9.2.4",
+     "ad": "Bakara suresi 177. ayet",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.3.1",
+     "ad": "İslam'da ibadetin kapsamı",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "DKAB.9.1.4",
+     "ad": "Rum suresi 17-27. ayetler",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.2.1",
+     "ad": "İmanın mahiyeti",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.2.2",
+     "ad": "İslam'ın iman esasları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.9.2.3",
+     "ad": "İmanın bireye ve topluma kazandırdıkları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.9.2.4",
+     "ad": "Bakara suresi 177. ayet",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "DKAB.9.1.4",
+     "ad": "Rum suresi 17-27. ayetler",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.2.1",
+     "ad": "İmanın mahiyeti",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.9.2.2",
+     "ad": "İslam'ın iman esasları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.9.2.3",
+     "ad": "İmanın bireye ve topluma kazandırdıkları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.9.2.4",
+     "ad": "Bakara suresi 177. ayet",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.3.1",
+     "ad": "İslam'da ibadetin kapsamı",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "DKAB.9.1.2",
+     "ad": "Doğruyu arayan varlık olarak bilgiye ulaşma yolları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.2.1",
+     "ad": "İmanın mahiyeti",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.2.2",
+     "ad": "İslam'ın iman esasları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.9.2.3",
+     "ad": "İmanın bireye ve topluma kazandırdıkları",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "DKAB.9.1.2",
+     "ad": "Doğruyu arayan varlık olarak bilgiye ulaşma yolları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.9.2.1",
+     "ad": "İmanın mahiyeti",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.9.2.2",
+     "ad": "İslam'ın iman esasları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.9.2.3",
+     "ad": "İmanın bireye ve topluma kazandırdıkları",
+     "soru": 2
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [
+  "DKAB.9.2.2",
+  "DKAB.9.2.3",
+  "DKAB.9.2.4",
+  "DKAB.9.3.1"
+ ],
+ "kapsamNotu": "2. yazılı 1. ünite sonu (bilgi, ibadet, Rum suresi) ile 2. ünite İman ve 3. ünite İbadet girişini kapsar; toplamlar 6,8,7,9,6,7. DKAB.9.2.1 1. yazılıda da kısmen vardı. bilimsenligi.com'dan, ODSGM'den doğrulanamadı."
+}

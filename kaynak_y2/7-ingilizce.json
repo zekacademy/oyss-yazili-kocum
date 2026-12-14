@@ -1,0 +1,199 @@
+{
+ "pk": "7-ingilizce",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "7. Sınıf İngilizce Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/7-sinif-ingilizce-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "E7.2.R1",
+     "ad": "Sports: kısa ve basit metinleri anlama",
+     "soru": 1
+    },
+    {
+     "kod": "E7.3.R1",
+     "ad": "Biographies: belirli bilgileri bulma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.3.W1",
+     "ad": "Biographies: geçmiş olaylarla ilgili kısa rapor yazma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.4.R1",
+     "ad": "Wild Animals: geçmiş ve güncel olayları içeren basit metinleri anlama",
+     "soru": 1
+    },
+    {
+     "kod": "E7.4.W1",
+     "ad": "Wild Animals: yaban hayatını betimleyen yazı yazma",
+     "soru": 1
+    }
+   ],
+   "toplam": 5
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "E7.1.R1",
+     "ad": "Appearance and Personality: okuma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.2.W1",
+     "ad": "Sports: rutinler ve günlük aktiviteler hakkında yazma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.3.R1",
+     "ad": "Biographies: belirli bilgileri bulma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.3.W1",
+     "ad": "Biographies: kısa rapor yazma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.4.R2",
+     "ad": "Wild Animals: metinde yaban hayvanlarının isimlerini bulma",
+     "soru": 1
+    }
+   ],
+   "toplam": 5
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "E7.1.W1",
+     "ad": "Appearance and Personality: insanları karşılaştırmaya yönelik yazma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.2.R1",
+     "ad": "Sports: okuma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.3.R1",
+     "ad": "Biographies: belirli bilgileri bulma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.3.W1",
+     "ad": "Biographies: kısa rapor yazma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.4.R1",
+     "ad": "Wild Animals: okuma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.4.W1",
+     "ad": "Wild Animals: yaban hayatını betimleme",
+     "soru": 1
+    }
+   ],
+   "toplam": 6
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "E7.1.R1",
+     "ad": "Appearance and Personality: okuma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.3.R1",
+     "ad": "Biographies: belirli bilgileri bulma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.3.W1",
+     "ad": "Biographies: kısa rapor yazma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.4.R1",
+     "ad": "Wild Animals: geçmiş ve güncel olayları içeren basit metinleri anlama",
+     "soru": 1
+    },
+    {
+     "kod": "E7.4.R2",
+     "ad": "Wild Animals: metinde yaban hayvanlarının isimlerini bulma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.4.W1",
+     "ad": "Wild Animals: yaban hayatını betimleyen yazı yazma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.5.R1",
+     "ad": "Television: günlük rutinler ve tercihler hakkındaki basit metinleri anlama",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "E7.1.R1",
+     "ad": "Appearance and Personality: okuma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.2.W1",
+     "ad": "Sports: rutinler ve günlük aktiviteler hakkında yazma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.3.R1",
+     "ad": "Biographies: belirli bilgileri bulma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.3.W1",
+     "ad": "Biographies: kısa rapor yazma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.4.R1",
+     "ad": "Wild Animals: okuma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.4.R2",
+     "ad": "Wild Animals: yaban hayvanlarının isimlerini bulma",
+     "soru": 1
+    },
+    {
+     "kod": "E7.4.W1",
+     "ad": "Wild Animals: yaban hayatını betimleme",
+     "soru": 1
+    },
+    {
+     "kod": "E7.5.R2",
+     "ad": "Television: geçmiş olaylarla ilgili basit metinleri anlama",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  }
+ ],
+ "yeniKodlar": [],
+ "kapsamNotu": "7. sınıf İngilizce 2. yazılı: 5 senaryo (5-8 soru); Biographies ve Wild Animals her senaryoda, ayrıca Appearance and Personality, Sports, Television. Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027. E7.2.W1 ve E7.1.W1'in tema etiketleri sayfadan çıkarım olup kesin değildir."
+}

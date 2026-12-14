@@ -1,0 +1,16 @@
+{"pk":"11-matematik","durum":"okul",
+ "kaynak":[
+  {"ad":"11. Sınıf Matematik 1. Dönem 2. Yazılı (2026-2027) - ykskocum.com (MEB ODSGM tablosuna atıf)","url":"https://ykskocum.com/oyss/11-sinif-matematik-1-donem-2-yazili/"},
+  {"ad":"11. Sınıf Matematik Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)","url":"https://www.bilimsenligi.com/11-sinif-matematik-ortak-yazili-konu-soru-dagilimi.html/"},
+  {"ad":"11. Sınıf Matematik MEB Ortak Sınav Konu Soru Dağılım Tablosu 2026-2027 (basarisiralamalari.com)","url":"https://www.basarisiralamalari.com/11-sinif-matematik-ortak-sinav-konulari-ve-soru-dagilimi/"},
+  {"ad":"Öğrenme çıktıları: MEB TYMM 11. sınıf matematik 2. tema ve 3. tema","url":"https://tymm.meb.gov.tr/matematik-dersi/unite/297"}],
+ "senaryolar":[
+  {"ad":"Senaryo 1","dagilim":[{"kod":"MAT.11.1.1","ad":"İki nicel değişkenli veri","soru":1},{"kod":"MAT.11.2.1","ad":"Dörtgenlerin özellikleri","soru":1},{"kod":"MAT.11.2.2","ad":"Özel dörtgenler arası ilişkiler","soru":1},{"kod":"MAT.11.2.3","ad":"Çokgenleri sınıflandırma","soru":1},{"kod":"MAT.11.2.4","ad":"Dışbükey çokgenlerin özellikleri","soru":2},{"kod":"MAT.11.2.5","ad":"Çokgen problemleri","soru":1},{"kod":"MAT.11.3.1","ad":"Trigonometrik fonksiyonların nitel özellikleri","soru":2}]},
+  {"ad":"Senaryo 2","dagilim":[{"kod":"MAT.11.2.1","soru":2},{"kod":"MAT.11.2.2","soru":1},{"kod":"MAT.11.2.4","soru":3},{"kod":"MAT.11.2.5","soru":2},{"kod":"MAT.11.3.1","soru":1}]},
+  {"ad":"Senaryo 3","dagilim":[{"kod":"MAT.11.1.1","soru":2},{"kod":"MAT.11.2.1","soru":1},{"kod":"MAT.11.2.2","soru":1},{"kod":"MAT.11.2.3","soru":1},{"kod":"MAT.11.2.4","soru":3},{"kod":"MAT.11.2.5","soru":2}]},
+  {"ad":"Senaryo 4","dagilim":[{"kod":"MAT.11.1.2","soru":1},{"kod":"MAT.11.2.1","soru":1},{"kod":"MAT.11.2.2","soru":1},{"kod":"MAT.11.2.4","soru":1},{"kod":"MAT.11.2.5","soru":3}]},
+  {"ad":"Senaryo 5","dagilim":[{"kod":"MAT.11.1.1","soru":1},{"kod":"MAT.11.2.2","soru":1},{"kod":"MAT.11.2.3","soru":1},{"kod":"MAT.11.2.4","soru":2},{"kod":"MAT.11.2.5","soru":2}]},
+  {"ad":"Senaryo 6","dagilim":[{"kod":"MAT.11.1.1","soru":1},{"kod":"MAT.11.2.1","soru":1},{"kod":"MAT.11.2.4","soru":1},{"kod":"MAT.11.2.5","soru":3},{"kod":"MAT.11.3.1","soru":1}]},
+  {"ad":"Senaryo 7","dagilim":[{"kod":"MAT.11.1.1","soru":1},{"kod":"MAT.11.2.1","soru":1},{"kod":"MAT.11.2.2","soru":1},{"kod":"MAT.11.2.4","soru":1},{"kod":"MAT.11.2.5","soru":1},{"kod":"MAT.11.3.1","soru":1}]}],
+ "yeniKodlar":["MAT.11.2.2","MAT.11.2.3","MAT.11.2.4","MAT.11.2.5","MAT.11.3.1"],
+ "kapsamNotu":"2. yazılı: 1. yazılıdan devam MAT.11.1.1, 11.1.2, 11.2.1 + yeni 11.2.2-11.2.5 (Geometrik Şekiller teması devamı) ve 11.3.1 (trigonometrik fonksiyonlar nitel özellikleri). Toplam soru S1-S7: 9,9,10,7,7,7,6. İki bağımsız site (ykskocum, bilimsenligi, basarisiralamalari) aynı tabloyu veriyor; resmî ODSGM PDF'i doğrudan açılamadı."}

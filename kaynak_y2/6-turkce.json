@@ -1,0 +1,316 @@
+{
+ "pk": "6-turkce",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "6. Sınıf Türkçe Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/6-sinif-turkce-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "T.O.6.5",
+     "ad": "Bilinmeyen söz varlığının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.6",
+     "ad": "Metnin yüzey anlamını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.10",
+     "ad": "Metin içi karşılaştırma yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.16",
+     "ad": "Bilgilendirici metinde anahtar kelimeleri belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.6.7",
+     "ad": "Yaratıcı yazı yazma",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.6.21",
+     "ad": "Yazım ve noktalama kurallarını uygulama",
+     "soru": 1
+    }
+   ],
+   "toplam": 6
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "T.O.6.5",
+     "ad": "Bilinmeyen söz varlığının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.7",
+     "ad": "Görselle iletilen anlamı belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.8",
+     "ad": "Basit çıkarım yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.11",
+     "ad": "Metinler arası karşılaştırma yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.18",
+     "ad": "Şiirin biçim özelliklerini belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.6.9",
+     "ad": "Yazısında karşılaştırma yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.6.21",
+     "ad": "Yazım ve noktalama kurallarını uygulama",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "T.O.6.6",
+     "ad": "Metnin yüzey anlamını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.8",
+     "ad": "Basit çıkarım yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.9",
+     "ad": "Üst düzey çıkarım yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.10",
+     "ad": "Metin içi karşılaştırma yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.12",
+     "ad": "Metindeki unsurları sınıflandırma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.21",
+     "ad": "Metinden hareketle söz varlığını geliştirme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.6.7",
+     "ad": "Yaratıcı yazı yazma",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "T.O.6.5",
+     "ad": "Bilinmeyen söz varlığının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.7",
+     "ad": "Görselle iletilen anlamı belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.9",
+     "ad": "Üst düzey çıkarım yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.16",
+     "ad": "Bilgilendirici metinde anahtar kelimeleri belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.18",
+     "ad": "Şiirin biçim özelliklerini belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.6.9",
+     "ad": "Yazısında karşılaştırma yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.6.10",
+     "ad": "Yazısında sınıflandırma yapma",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "T.O.6.6",
+     "ad": "Metnin yüzey anlamını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.7",
+     "ad": "Görselle iletilen anlamı belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.9",
+     "ad": "Üst düzey çıkarım yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.11",
+     "ad": "Metinler arası karşılaştırma yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.18",
+     "ad": "Şiirin biçim özelliklerini belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.19",
+     "ad": "Bilgilendirici metinde düşünceyi geliştirme yollarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.6.7",
+     "ad": "Yaratıcı yazı yazma",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.6.21",
+     "ad": "Yazım ve noktalama kurallarını uygulama",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "T.O.6.6",
+     "ad": "Metnin yüzey anlamını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.7",
+     "ad": "Görselle iletilen anlamı belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.9",
+     "ad": "Üst düzey çıkarım yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.12",
+     "ad": "Metindeki unsurları sınıflandırma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.18",
+     "ad": "Şiirin biçim özelliklerini belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.21",
+     "ad": "Metinden hareketle söz varlığını geliştirme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.6.11",
+     "ad": "Yorumunu yazılı olarak ifade etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.6.17",
+     "ad": "Yazısında düşünceyi geliştirme yollarını kullanma",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 7",
+   "dagilim": [
+    {
+     "kod": "T.O.6.5",
+     "ad": "Bilinmeyen söz varlığının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.6",
+     "ad": "Metnin yüzey anlamını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.9",
+     "ad": "Üst düzey çıkarım yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.10",
+     "ad": "Metin içi karşılaştırma yapma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.12",
+     "ad": "Metindeki unsurları sınıflandırma",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.18",
+     "ad": "Şiirin biçim özelliklerini belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.6.19",
+     "ad": "Bilgilendirici metinde düşünceyi geliştirme yollarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.6.17",
+     "ad": "Yazısında düşünceyi geliştirme yollarını kullanma",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.6.21",
+     "ad": "Yazım ve noktalama kurallarını uygulama",
+     "soru": 1
+    }
+   ],
+   "toplam": 9
+  }
+ ],
+ "yeniKodlar": [],
+ "kapsamNotu": "6. sınıf Türkçe 2. yazılı: 7 senaryo (6-9 soru); okuma (söz varlığı, çıkarım, karşılaştırma, şiir) ve yazma kazanımları. Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027."
+}

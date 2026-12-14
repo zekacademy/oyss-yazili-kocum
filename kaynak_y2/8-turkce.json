@@ -1,0 +1,351 @@
+{
+ "pk": "8-turkce",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "8. Sınıf Türkçe Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/8-sinif-turkce-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "T.8.3.5",
+     "ad": "Bağlamdan bilinmeyen kelime ve kelime gruplarının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.7",
+     "ad": "Metindeki söz sanatlarını tespit etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.14",
+     "ad": "Metinle ilgili soruları cevaplama",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.16",
+     "ad": "Metnin konusunu belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.17",
+     "ad": "Metnin ana fikrini/ana duygusunu belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.19",
+     "ad": "Metne uygun başlık belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.4",
+     "ad": "Yazma stratejilerini uygulama",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.18",
+     "ad": "Cümlenin ögelerini ayırt etme",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "T.8.3.5",
+     "ad": "Bilinmeyen kelime ve kelime gruplarının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.7",
+     "ad": "Metindeki söz sanatlarını tespit etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.15",
+     "ad": "Metinle ilgili sorular sorma",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.17",
+     "ad": "Metnin ana fikrini/ana duygusunu belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.18",
+     "ad": "Metindeki yardımcı fikirleri belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.19",
+     "ad": "Metne uygun başlık belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.20",
+     "ad": "Hikâye unsurlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.1",
+     "ad": "Şiir yazma",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.18",
+     "ad": "Cümlenin ögelerini ayırt etme",
+     "soru": 1
+    }
+   ],
+   "toplam": 9
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "T.8.3.5",
+     "ad": "Bilinmeyen kelime ve kelime gruplarının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.7",
+     "ad": "Metindeki söz sanatlarını tespit etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.14",
+     "ad": "Metinle ilgili soruları cevaplama",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.17",
+     "ad": "Metnin ana fikrini/ana duygusunu belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.20",
+     "ad": "Hikâye unsurlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.24",
+     "ad": "Metindeki gerçek ve kurgusal unsurları ayırt etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.3",
+     "ad": "Hikâye edici metin yazma",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.9",
+     "ad": "Yazılarında anlatım biçimlerini kullanma",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "T.8.3.5",
+     "ad": "Bilinmeyen kelime ve kelime gruplarının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.6",
+     "ad": "Deyim, atasözü ve özdeyişlerin metne katkısını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.9",
+     "ad": "Fiilimsilerin cümledeki işlevlerini kavrama",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.11",
+     "ad": "Metindeki anlatım biçimlerini belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.20",
+     "ad": "Hikâye unsurlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.22",
+     "ad": "Metinde ele alınan sorunlara farklı çözümler üretme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.25",
+     "ad": "Okuduklarıyla ilgili çıkarımlarda bulunma",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.6",
+     "ad": "Bir işi işlem basamaklarına göre yazma",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.18",
+     "ad": "Cümlenin ögelerini ayırt etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.19",
+     "ad": "Cümle türlerini tanıma",
+     "soru": 1
+    }
+   ],
+   "toplam": 10
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "T.8.3.5",
+     "ad": "Bilinmeyen kelime ve kelime gruplarının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.6",
+     "ad": "Deyim, atasözü ve özdeyişlerin metne katkısını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.7",
+     "ad": "Metindeki söz sanatlarını tespit etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.14",
+     "ad": "Metinle ilgili soruları cevaplama",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.22",
+     "ad": "Metinde ele alınan sorunlara farklı çözümler üretme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.24",
+     "ad": "Metindeki gerçek ve kurgusal unsurları ayırt etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.25",
+     "ad": "Okuduklarıyla ilgili çıkarımlarda bulunma",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.4",
+     "ad": "Yazma stratejilerini uygulama",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.19",
+     "ad": "Cümle türlerini tanıma",
+     "soru": 1
+    }
+   ],
+   "toplam": 9
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "T.8.3.5",
+     "ad": "Bilinmeyen kelime ve kelime gruplarının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.14",
+     "ad": "Metinle ilgili soruları cevaplama",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.25",
+     "ad": "Okuduklarıyla ilgili çıkarımlarda bulunma",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.26",
+     "ad": "Metin türlerini ayırt etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.35",
+     "ad": "Metindeki iş ve işlem basamaklarını kavrama",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.2",
+     "ad": "Bilgilendirici metin yazma",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.19",
+     "ad": "Cümle türlerini tanıma",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.12",
+     "ad": "Kısa metinler yazma",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 7",
+   "dagilim": [
+    {
+     "kod": "T.8.3.7",
+     "ad": "Metindeki söz sanatlarını tespit etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.14",
+     "ad": "Metinle ilgili soruları cevaplama",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.25",
+     "ad": "Okuduklarıyla ilgili çıkarımlarda bulunma",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.3.26",
+     "ad": "Metin türlerini ayırt etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.9",
+     "ad": "Yazılarında anlatım biçimlerini kullanma",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.12",
+     "ad": "Kısa metinler yazma",
+     "soru": 1
+    },
+    {
+     "kod": "T.8.4.19",
+     "ad": "Cümle türlerini tanıma",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  }
+ ],
+ "yeniKodlar": [],
+ "kapsamNotu": "8. sınıf Türkçe 2. yazılı: 7 senaryo (7-10 soru); okuma (söz varlığı, söz sanatları, çıkarım, metin türleri), yazma ve dil bilgisi (cümlenin ögeleri, cümle türleri, fiilimsiler). Okul geneli ortak sınav (sayfa kapsamı açıkça belirtmiyor). Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027."
+}

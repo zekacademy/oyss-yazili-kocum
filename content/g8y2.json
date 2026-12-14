@@ -1,0 +1,35 @@
+{
+ "sinif": 8,
+ "baslik": "8. Sınıf Matematik 1. Dönem 2. Yazılı Konu Kitapçığı",
+ "dosya_ad": "8-Sinif-Matematik-1-Donem-2-Yazili-Konu-Kitapcigi",
+ "ust": "8. SINIF MATEMATİK · 1. DÖNEM 2. YAZILI",
+ "alt": "1. Dönem 2. Ortak Yazılı",
+ "kapak_alt": "MEB 2026-2027 1. dönem 2. yazılı konu-soru dağılım tablosuna göre hazırlanmıştır.",
+ "konular": [
+  {
+   "ad": "Kareköklü İfadelerde İşlemler (Çarpma, Bölme, Toplama, Çıkarma)",
+   "kod": "M.8.1.3.4 – M.8.1.3.5"
+  },
+  {
+   "ad": "Doğal Sayı Yapan Çarpanlar ve Ondalık Kökler",
+   "kod": "M.8.1.3.6 – M.8.1.3.7"
+  },
+  {
+   "ad": "Gerçek Sayılar ve Basit Cebirsel İfadeler",
+   "kod": "M.8.1.3.8 · M.8.2.1.1"
+  },
+  {
+   "ad": "Grafik Yorumlama ve Grafik Dönüşümleri",
+   "kod": "M.8.4.1.1 – M.8.4.1.2"
+  },
+  {
+   "ad": "Basit Olasılık",
+   "kod": "M.8.5.1.1 – M.8.5.1.5"
+  },
+  {
+   "ad": "Hızlı Tekrar + Deneme Yazılısı + Cevap Anahtarı",
+   "kod": ""
+  }
+ ],
+ "ders_alt": "2. YAZILIYA HAZIRLIK"
+}

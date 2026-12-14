@@ -1,0 +1,211 @@
+{
+ "pk": "7-sosyal-bilgiler",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "7. Sınıf Sosyal Bilgiler Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/7-sinif-sosyal-bilgiler-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "SB.7.2.1",
+     "ad": "Küreselleşmenin insan ve toplum hayatına etkisi",
+     "soru": 1
+    },
+    {
+     "kod": "SB.7.2.2",
+     "ad": "Bölgesel ve küresel sorunların çözümünde ülkemizin rolü",
+     "soru": 2
+    },
+    {
+     "kod": "SB.7.3.1",
+     "ad": "Osmanlı Devleti'nin cihan devleti hâline gelmesini sağlayan politikalar",
+     "soru": 2
+    },
+    {
+     "kod": "SB.7.3.2",
+     "ad": "Osmanlı Devleti'nin uyguladığı yenilikler",
+     "soru": 1
+    }
+   ],
+   "toplam": 6
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "SB.7.1.3",
+     "ad": "Millî meseleler karşısında Türk toplumunun tutum ve davranışları",
+     "soru": 1
+    },
+    {
+     "kod": "SB.7.2.2",
+     "ad": "Bölgesel ve küresel sorunların çözümünde ülkemizin rolü",
+     "soru": 2
+    },
+    {
+     "kod": "SB.7.3.1",
+     "ad": "Osmanlı Devleti'nin cihan devleti hâline gelmesini sağlayan politikalar",
+     "soru": 2
+    },
+    {
+     "kod": "SB.7.3.2",
+     "ad": "Osmanlı Devleti'nin uyguladığı yenilikler",
+     "soru": 2
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "SB.7.1.2",
+     "ad": "Özel gereksinimli bireyler için fırsat eşitliği",
+     "soru": 1
+    },
+    {
+     "kod": "SB.7.1.3",
+     "ad": "Millî meseleler karşısında Türk toplumunun tutum ve davranışları",
+     "soru": 1
+    },
+    {
+     "kod": "SB.7.2.2",
+     "ad": "Bölgesel ve küresel sorunların çözümünde ülkemizin rolü",
+     "soru": 2
+    },
+    {
+     "kod": "SB.7.3.1",
+     "ad": "Osmanlı Devleti'nin cihan devleti hâline gelmesini sağlayan politikalar",
+     "soru": 2
+    },
+    {
+     "kod": "SB.7.3.2",
+     "ad": "Osmanlı Devleti'nin uyguladığı yenilikler",
+     "soru": 2
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "SB.7.1.3",
+     "ad": "Millî meseleler karşısında Türk toplumunun tutum ve davranışları",
+     "soru": 1
+    },
+    {
+     "kod": "SB.7.2.1",
+     "ad": "Küreselleşmenin insan ve toplum hayatına etkisi",
+     "soru": 1
+    },
+    {
+     "kod": "SB.7.2.2",
+     "ad": "Bölgesel ve küresel sorunların çözümünde ülkemizin rolü",
+     "soru": 2
+    },
+    {
+     "kod": "SB.7.3.1",
+     "ad": "Osmanlı Devleti'nin cihan devleti hâline gelmesini sağlayan politikalar",
+     "soru": 2
+    }
+   ],
+   "toplam": 6
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "SB.7.1.2",
+     "ad": "Özel gereksinimli bireyler için fırsat eşitliği",
+     "soru": 1
+    },
+    {
+     "kod": "SB.7.2.1",
+     "ad": "Küreselleşmenin insan ve toplum hayatına etkisi",
+     "soru": 1
+    },
+    {
+     "kod": "SB.7.2.2",
+     "ad": "Bölgesel ve küresel sorunların çözümünde ülkemizin rolü",
+     "soru": 2
+    },
+    {
+     "kod": "SB.7.3.1",
+     "ad": "Osmanlı Devleti'nin cihan devleti hâline gelmesini sağlayan politikalar",
+     "soru": 2
+    }
+   ],
+   "toplam": 6
+  },
+  {
+   "ad": "Senaryo 6",
+   "dagilim": [
+    {
+     "kod": "SB.7.1.3",
+     "ad": "Millî meseleler karşısında Türk toplumunun tutum ve davranışları",
+     "soru": 1
+    },
+    {
+     "kod": "SB.7.2.1",
+     "ad": "Küreselleşmenin insan ve toplum hayatına etkisi",
+     "soru": 1
+    },
+    {
+     "kod": "SB.7.2.2",
+     "ad": "Bölgesel ve küresel sorunların çözümünde ülkemizin rolü",
+     "soru": 2
+    },
+    {
+     "kod": "SB.7.3.1",
+     "ad": "Osmanlı Devleti'nin cihan devleti hâline gelmesini sağlayan politikalar",
+     "soru": 2
+    },
+    {
+     "kod": "SB.7.3.2",
+     "ad": "Osmanlı Devleti'nin uyguladığı yenilikler",
+     "soru": 2
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 7",
+   "dagilim": [
+    {
+     "kod": "SB.7.1.1",
+     "ad": "Gruplarda ve sosyal hayatta etkili iletişimin önemi",
+     "soru": 1
+    },
+    {
+     "kod": "SB.7.2.1",
+     "ad": "Küreselleşmenin insan ve toplum hayatına etkisi",
+     "soru": 1
+    },
+    {
+     "kod": "SB.7.2.2",
+     "ad": "Bölgesel ve küresel sorunların çözümünde ülkemizin rolü",
+     "soru": 2
+    },
+    {
+     "kod": "SB.7.3.1",
+     "ad": "Osmanlı Devleti'nin cihan devleti hâline gelmesini sağlayan politikalar",
+     "soru": 2
+    },
+    {
+     "kod": "SB.7.3.2",
+     "ad": "Osmanlı Devleti'nin uyguladığı yenilikler",
+     "soru": 2
+    }
+   ],
+   "toplam": 8
+  }
+ ],
+ "yeniKodlar": [],
+ "kapsamNotu": "7. sınıf Sosyal Bilgiler 2. yazılı: 7 senaryo (6-8 soru); 'Birlikte Yaşamak', 'Evimiz Dünya' (küreselleşme, küresel sorunlar) ve 'Ortak Mirasımız' (Osmanlı politikaları ve yenilikleri) öğrenme alanları. Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027. Sayfada tablo görsel; metin senaryo listelerinden alındı."
+}

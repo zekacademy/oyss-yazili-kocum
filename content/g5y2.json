@@ -1,0 +1,34 @@
+{
+ "sinif": 5,
+ "alt": "1. Dönem 2. Ortak Yazılı",
+ "ust": "5. SINIF MATEMATİK · 1. DÖNEM 2. YAZILI",
+ "baslik": "5. Sınıf Matematik 1. Dönem 2. Yazılı Konu Kitapçığı",
+ "dosya_ad": "5-Sinif-Matematik-1-Donem-2-Yazili-Konu-Kitapcigi",
+ "kapak_alt": "MEB 2026-2027 1. dönem 2. yazılı konu-soru dağılım tablosuna göre hazırlanmıştır.",
+ "konular": [
+  {
+   "ad": "Çok Basamaklı Sayıları Okuma ve Yazma",
+   "kod": "MAT.5.1.1"
+  },
+  {
+   "ad": "Doğal Sayılarla Gerçek Yaşam Problemleri",
+   "kod": "MAT.5.1.2"
+  },
+  {
+   "ad": "Dikdörtgenin Çevresi ve Kenar Uzunlukları",
+   "kod": "MAT.5.4.1"
+  },
+  {
+   "ad": "Dikdörtgenin Alanı",
+   "kod": "MAT.5.4.2"
+  },
+  {
+   "ad": "Devam Eden Konular: Çokgenler, Çember ve Üçgen İnşası",
+   "kod": "MAT.5.3.5 · 5.3.6 · 5.3.7"
+  },
+  {
+   "ad": "Hızlı Tekrar + Deneme Yazılısı + Cevap Anahtarı",
+   "kod": ""
+  }
+ ]
+}

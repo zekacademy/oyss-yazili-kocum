@@ -1,0 +1,159 @@
+{
+ "pk": "6-matematik",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "6. Sınıf Matematik Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com; sayfa MEB tablosuna bağlantı veriyor)",
+   "url": "https://www.bilimsenligi.com/6-sinif-matematik-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "MAT.6.1.5",
+     "ad": "Ondalık gösterimleri çözümleme (basamak değeri, kesirlerle)",
+     "soru": 1
+    },
+    {
+     "kod": "MAT.6.1.6",
+     "ad": "Kesir-bölme ilişkisi",
+     "soru": 1
+    },
+    {
+     "kod": "MAT.6.1.7",
+     "ad": "Kesir, ondalık ve yüzde ile dört işlem içeren problemler",
+     "soru": 2
+    },
+    {
+     "kod": "MAT.6.1.8",
+     "ad": "Uzunluk ölçme",
+     "soru": 1
+    },
+    {
+     "kod": "MAT.6.5.1",
+     "ad": "Kategorik ve nicel (kesikli) veri dağılımları",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "MAT.6.1.6",
+     "ad": "Kesir-bölme ilişkisi",
+     "soru": 1
+    },
+    {
+     "kod": "MAT.6.1.7",
+     "ad": "Kesir, ondalık ve yüzde ile dört işlem içeren problemler",
+     "soru": 2
+    },
+    {
+     "kod": "MAT.6.1.8",
+     "ad": "Uzunluk ölçme",
+     "soru": 2
+    },
+    {
+     "kod": "MAT.6.5.1",
+     "ad": "Kategorik ve nicel (kesikli) veri dağılımları",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "MAT.6.1.5",
+     "ad": "Ondalık gösterimleri çözümleme (basamak değeri, kesirlerle)",
+     "soru": 1
+    },
+    {
+     "kod": "MAT.6.1.6",
+     "ad": "Kesir-bölme ilişkisi",
+     "soru": 1
+    },
+    {
+     "kod": "MAT.6.1.7",
+     "ad": "Kesir, ondalık ve yüzde ile dört işlem içeren problemler",
+     "soru": 2
+    },
+    {
+     "kod": "MAT.6.1.8",
+     "ad": "Uzunluk ölçme",
+     "soru": 1
+    },
+    {
+     "kod": "MAT.6.5.1",
+     "ad": "Kategorik ve nicel (kesikli) veri dağılımları",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "MAT.6.6.1",
+     "ad": "Deneysel olasılık (gözleme dayalı)",
+     "soru": 1
+    },
+    {
+     "kod": "MAT.6.1.6",
+     "ad": "Kesir-bölme ilişkisi",
+     "soru": 1
+    },
+    {
+     "kod": "MAT.6.1.7",
+     "ad": "Kesir, ondalık ve yüzde ile dört işlem içeren problemler",
+     "soru": 2
+    },
+    {
+     "kod": "MAT.6.1.8",
+     "ad": "Uzunluk ölçme",
+     "soru": 2
+    },
+    {
+     "kod": "MAT.6.5.1",
+     "ad": "Kategorik ve nicel (kesikli) veri dağılımları",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "MAT.6.1.5",
+     "ad": "Ondalık gösterimleri çözümleme (basamak değeri, kesirlerle)",
+     "soru": 2
+    },
+    {
+     "kod": "MAT.6.1.6",
+     "ad": "Kesir-bölme ilişkisi",
+     "soru": 1
+    },
+    {
+     "kod": "MAT.6.1.7",
+     "ad": "Kesir, ondalık ve yüzde ile dört işlem içeren problemler",
+     "soru": 2
+    },
+    {
+     "kod": "MAT.6.1.8",
+     "ad": "Uzunluk ölçme",
+     "soru": 1
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [
+  "MAT.6.1.6",
+  "MAT.6.1.7",
+  "MAT.6.1.8",
+  "MAT.6.5.1"
+ ],
+ "kapsamNotu": "2. yazılı Sayılar ve Nicelikler (1) temasının ikinci yarısını (MAT.6.1.5-6.1.8), Veri (MAT.6.5.1) ve Olasılık (MAT.6.6.1, yalnız Senaryo 4) çıktılarını kapsar; MAT.6.1.1-6.1.4 hiçbir senaryoda yok. MAT.6.1.5 ve MAT.6.6.1 1. yazılıda da vardı (devam eden). Tablo bilimsenligi.com'dan alındı, ODSGM'den doğrudan doğrulanamadı; kazanım adları sayfadaki ifadelerdir."
+}

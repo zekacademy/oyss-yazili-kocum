@@ -1,0 +1,184 @@
+{
+ "pk": "6-din-kulturu",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "6. Sınıf Din Kültürü Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/6-sinif-din-kulturu-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "DKAB.6.1.2",
+     "ad": "Vahyin gönderiliş amacı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.1.4",
+     "ad": "Felak suresi ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.2.1",
+     "ad": "Ramazan ayı: oruç ve Kur'an ayı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.2.3",
+     "ad": "Orucun insana kazandırdıkları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.2.4",
+     "ad": "İftar duası ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.3.1",
+     "ad": "Doğru sözlü olmak",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.6.3.2",
+     "ad": "Merhamet kavramı",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "DKAB.6.2.1",
+     "ad": "Ramazan ayı: oruç ve Kur'an ayı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.2.3",
+     "ad": "Orucun insana kazandırdıkları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.6.2.4",
+     "ad": "İftar duası ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.3.1",
+     "ad": "Doğru sözlü olmak",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.6.3.2",
+     "ad": "Merhamet kavramı",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "DKAB.6.1.2",
+     "ad": "Vahyin gönderiliş amacı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.1.3",
+     "ad": "İlahi kitaplar",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.2.1",
+     "ad": "Ramazan ayı: oruç ve Kur'an ayı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.2.3",
+     "ad": "Orucun insana kazandırdıkları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.6.2.4",
+     "ad": "İftar duası ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.3.1",
+     "ad": "Doğru sözlü olmak",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "DKAB.6.1.3",
+     "ad": "İlahi kitaplar",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.1.4",
+     "ad": "Felak suresi ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.2.3",
+     "ad": "Orucun insana kazandırdıkları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.3.1",
+     "ad": "Doğru sözlü olmak",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.6.3.2",
+     "ad": "Merhamet kavramı",
+     "soru": 1
+    }
+   ],
+   "toplam": 6
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "DKAB.6.1.2",
+     "ad": "Vahyin gönderiliş amacı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.1.4",
+     "ad": "Felak suresi ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.2.1",
+     "ad": "Ramazan ayı: oruç ve Kur'an ayı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.6.2.3",
+     "ad": "Orucun insana kazandırdıkları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.6.2.4",
+     "ad": "İftar duası ve anlamı",
+     "soru": 1
+    }
+   ],
+   "toplam": 6
+  }
+ ],
+ "yeniKodlar": [],
+ "kapsamNotu": "6. sınıf Din Kültürü 2. yazılı: 5 senaryo (6-8 soru); Vahiy ve ilahi kitaplar, Ramazan/oruç, doğru sözlülük ve merhamet. Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027."
+}

@@ -1,0 +1,199 @@
+{
+ "pk": "6-ingilizce",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "6. Sınıf İngilizce Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/6-sinif-ingilizce-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "ENG.6.1.R3",
+     "ad": "School Life: dikkatli okuma ve anlam oluşturma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.1.G1",
+     "ad": "School Life: hedef dil bilgisi",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.2.R3",
+     "ad": "Classroom Life: dikkatli okuma ve anlam oluşturma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.2.W3",
+     "ad": "Classroom Life: modele dayalı yazma içeriğini düzenleme",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.3.R2",
+     "ad": "Personal Life: hızlı okuma yoluyla bilgiye ulaşma",
+     "soru": 1
+    }
+   ],
+   "toplam": 5
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "ENG.6.1.R2",
+     "ad": "School Life: hızlı okuma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.1.G1",
+     "ad": "School Life: hedef dil bilgisi",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.2.R3",
+     "ad": "Classroom Life: dikkatli okuma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.3.V1",
+     "ad": "Personal Life: hedef kelime bilgisi",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.3.W4",
+     "ad": "Personal Life: bireysel yazılı içerik oluşturma",
+     "soru": 1
+    }
+   ],
+   "toplam": 5
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "ENG.6.1.R3",
+     "ad": "School Life: dikkatli okuma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.1.V1",
+     "ad": "School Life: hedef kelime bilgisi",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.2.R2",
+     "ad": "Classroom Life: hızlı okuma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.2.W4",
+     "ad": "Classroom Life: bireysel yazılı içerik oluşturma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.3.R2",
+     "ad": "Personal Life: hızlı okuma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.3.G1",
+     "ad": "Personal Life: hedef dil bilgisi",
+     "soru": 1
+    }
+   ],
+   "toplam": 6
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "ENG.6.1.R2",
+     "ad": "School Life: hızlı okuma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.1.W3",
+     "ad": "School Life: modele dayalı yazma içeriğini düzenleme",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.2.R2",
+     "ad": "Classroom Life: hızlı okuma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.2.V1",
+     "ad": "Classroom Life: hedef kelime bilgisi",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.2.G1",
+     "ad": "Classroom Life: hedef dil bilgisi",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.3.R3",
+     "ad": "Personal Life: dikkatli okuma ve anlam oluşturma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.3.V1",
+     "ad": "Personal Life: hedef kelime bilgisi",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "ENG.6.1.R2",
+     "ad": "School Life: hızlı okuma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.1.V1",
+     "ad": "School Life: hedef kelime bilgisi",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.2.R2",
+     "ad": "Classroom Life: hızlı okuma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.2.R3",
+     "ad": "Classroom Life: dikkatli okuma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.2.V1",
+     "ad": "Classroom Life: hedef kelime bilgisi",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.3.R2",
+     "ad": "Personal Life: hızlı okuma",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.3.G1",
+     "ad": "Personal Life: hedef dil bilgisi",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.6.3.W3",
+     "ad": "Personal Life: modele dayalı yazma içeriğini düzenleme",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  }
+ ],
+ "yeniKodlar": [],
+ "kapsamNotu": "6. sınıf İngilizce 2. yazılı: 5 senaryo (5-8 soru); temalar School Life, Classroom Life, Personal Life. Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027. Not: sayfadaki kod yapısı 5. sınıf sayfasıyla birebir aynı (sayfa 6. sınıf koduyla yazılmış)."
+}

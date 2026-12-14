@@ -1,0 +1,38 @@
+{
+ "sinif": 7,
+ "alt": "1. Dönem 2. Ortak Yazılı",
+ "ust": "7. SINIF MATEMATİK · 1. DÖNEM 2. YAZILI",
+ "dosya_ad": "7-Sinif-Matematik-1-Donem-2-Yazili-Konu-Kitapcigi",
+ "baslik": "7. Sınıf Matematik 1. Dönem 2. Yazılı Konu Kitapçığı",
+ "kapak_alt": "MEB 2026-2027 1. dönem 2. yazılı konu-soru dağılım tablosuna göre hazırlanmıştır.",
+ "konular": [
+  {
+   "ad": "Rasyonel Sayılarla Problemler (hızlı tekrar)",
+   "kod": "MAT.7.1.4"
+  },
+  {
+   "ad": "Eş Küplerle Yapılar ve Görünümleri",
+   "kod": "MAT.7.4.1"
+  },
+  {
+   "ad": "Dikdörtgenler Prizmasının Yüzey Alanı",
+   "kod": "MAT.7.4.2"
+  },
+  {
+   "ad": "Hacim: Eş Nesneler ve Hacim Bağıntısı",
+   "kod": "MAT.7.4.3 · 7.4.4"
+  },
+  {
+   "ad": "Hacim ve Sıvı Ölçme Birimleri",
+   "kod": "MAT.7.4.5"
+  },
+  {
+   "ad": "Yüzey Alanı ve Hacim Problemleri · Veri ile Çalışma ve Yorum",
+   "kod": "MAT.7.4.6 · 7.6.1 · 7.6.2"
+  },
+  {
+   "ad": "Hızlı Tekrar + Deneme Yazılısı + Cevap Anahtarı",
+   "kod": ""
+  }
+ ]
+}

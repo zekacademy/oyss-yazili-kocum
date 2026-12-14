@@ -1,0 +1,227 @@
+{
+ "pk": "9-ingilizce",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "9. Sınıf İngilizce Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/9-sinif-ingilizce-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "ENG.8.1.R3",
+     "ad": "Revision",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.1.R2",
+     "ad": "School Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.2.V1",
+     "ad": "Classroom Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.2.G1",
+     "ad": "Classroom Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.2.W3",
+     "ad": "Classroom Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.3.R3",
+     "ad": "Physical Appearance and Personality",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.3.V1",
+     "ad": "Physical Appearance and Personality",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.3.W3",
+     "ad": "Physical Appearance and Personality",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "ENG.8.8.R3",
+     "ad": "Revision",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.1.V1",
+     "ad": "School Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.2.R2",
+     "ad": "Classroom Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.2.V1",
+     "ad": "Classroom Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.2.W4",
+     "ad": "Classroom Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.3.G1",
+     "ad": "Physical Appearance and Personality",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "ENG.8.3.G1",
+     "ad": "Revision",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.1.R3",
+     "ad": "School Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.2.R2",
+     "ad": "Classroom Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.2.V1",
+     "ad": "Classroom Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.2.G1",
+     "ad": "Classroom Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.3.R2",
+     "ad": "Physical Appearance and Personality",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.3.V1",
+     "ad": "Physical Appearance and Personality",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.3.W4",
+     "ad": "Physical Appearance and Personality",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "ENG.8.6.V1",
+     "ad": "Revision",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.1.R2",
+     "ad": "School Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.2.R3",
+     "ad": "Classroom Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.2.G1",
+     "ad": "Classroom Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.2.W4",
+     "ad": "Classroom Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.3.V1",
+     "ad": "Physical Appearance and Personality",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.3.G1",
+     "ad": "Physical Appearance and Personality",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "ENG.8.4.R3",
+     "ad": "Revision",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.1.V1",
+     "ad": "School Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.2.R3",
+     "ad": "Classroom Life",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.3.V1",
+     "ad": "Physical Appearance and Personality",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.3.G1",
+     "ad": "Physical Appearance and Personality",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.3.W3",
+     "ad": "Physical Appearance and Personality",
+     "soru": 1
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [
+  "ENG.9.2.R2",
+  "ENG.9.2.R3",
+  "ENG.9.2.V1",
+  "ENG.9.2.G1",
+  "ENG.9.2.W3",
+  "ENG.9.2.W4",
+  "ENG.9.3.R2",
+  "ENG.9.3.R3",
+  "ENG.9.3.V1",
+  "ENG.9.3.G1",
+  "ENG.9.3.W3",
+  "ENG.9.3.W4"
+ ],
+ "kapsamNotu": "2. yazılı Revision, School Life (1. yazılıyla ortak) ile yeni Classroom Life ve Physical Appearance and Personality temalarını kapsar; senaryo toplamları 8,6,8,7,6. Ad sütunu tema adıdır (sayfa kazanım adı vermiyor). bilimsenligi.com'dan, ODSGM'den doğrulanamadı."
+}

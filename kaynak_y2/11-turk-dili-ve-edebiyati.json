@@ -1,0 +1,158 @@
+{
+ "pk": "11-turk-dili-ve-edebiyati",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "11. Sınıf Türk Dili ve Edebiyatı Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/11-sinif-turk-dili-ve-edebiyati-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "TDE2.3 (Bir Diyeceğim Var!)",
+     "ad": "Metinleri çözümleme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE4.3",
+     "ad": "Yazma (kural uygulama)",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.2 (Kültür Yolculuğu)",
+     "ad": "Metinlerde anlam oluşturma",
+     "soru": 2
+    },
+    {
+     "kod": "TDE2.3 (Kültür Yolculuğu)",
+     "ad": "Metinleri çözümleme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.4 (Kültür Yolculuğu)",
+     "ad": "Okuma sürecini değerlendirme",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "TDE2.2 (Bir Diyeceğim Var!)",
+     "ad": "Metinlerde anlam oluşturma",
+     "soru": 1
+    },
+    {
+     "kod": "TDE4.3",
+     "ad": "Yazma (kural uygulama)",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.3 (Kültür Yolculuğu)",
+     "ad": "Metinleri çözümleme",
+     "soru": 2
+    },
+    {
+     "kod": "TDE2.4 (Kültür Yolculuğu)",
+     "ad": "Okuma sürecini değerlendirme",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "TDE2.2 (Bir Diyeceğim Var!)",
+     "ad": "Metinlerde anlam oluşturma",
+     "soru": 1
+    },
+    {
+     "kod": "TDE4.3",
+     "ad": "Yazma (kural uygulama)",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.2 (Kültür Yolculuğu)",
+     "ad": "Metinlerde anlam oluşturma",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.3 (Kültür Yolculuğu)",
+     "ad": "Metinleri çözümleme",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "TDE2.2 (Bir Diyeceğim Var!)",
+     "ad": "Metinlerde anlam oluşturma",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.3 (Bir Diyeceğim Var!)",
+     "ad": "Metinleri çözümleme",
+     "soru": 1
+    },
+    {
+     "kod": "TDE4.3",
+     "ad": "Yazma (kural uygulama)",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.2 (Kültür Yolculuğu)",
+     "ad": "Metinlerde anlam oluşturma",
+     "soru": 2
+    },
+    {
+     "kod": "TDE2.3 (Kültür Yolculuğu)",
+     "ad": "Metinleri çözümleme",
+     "soru": 2
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "TDE2.2 (Bir Diyeceğim Var!)",
+     "ad": "Metinlerde anlam oluşturma",
+     "soru": 2
+    },
+    {
+     "kod": "TDE4.3",
+     "ad": "Yazma (kural uygulama)",
+     "soru": 1
+    },
+    {
+     "kod": "TDE2.2 (Kültür Yolculuğu)",
+     "ad": "Metinlerde anlam oluşturma",
+     "soru": 2
+    },
+    {
+     "kod": "TDE2.3 (Kültür Yolculuğu)",
+     "ad": "Metinleri çözümleme",
+     "soru": 2
+    },
+    {
+     "kod": "TDE2.4 (Kültür Yolculuğu)",
+     "ad": "Okuma sürecini değerlendirme",
+     "soru": 1
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [
+  "TDE2.2 (Kültür Yolculuğu)",
+  "TDE2.3 (Kültür Yolculuğu)",
+  "TDE2.4 (Kültür Yolculuğu)"
+ ],
+ "kapsamNotu": "2. yazılı 'Bir Diyeceğim Var!' (1. yazılıyla ortak) ve yeni 'Kültür Yolculuğu' temalarını kapsar; toplamlar 6,5,5,7,8. Tablo yalnızca bilimsenligi.com'dan alındı, ODSGM'den doğrulanamadı; sayfadaki '–' hücreler soru verilmeyen senaryodur."
+}

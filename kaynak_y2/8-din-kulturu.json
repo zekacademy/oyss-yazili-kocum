@@ -1,0 +1,204 @@
+{
+ "pk": "8-din-kulturu",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "8. Sınıf Din Kültürü Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/8-sinif-din-kulturu-ortak-yazili-konu-soru-dagilimi.html/"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "DKAB.8.1.2",
+     "ad": "İnsanın iradesi ve kader",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.1.5",
+     "ad": "Hz. Musa (a.s.)",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.2.1",
+     "ad": "Paylaşma ve yardımlaşmanın önemi",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.2.2",
+     "ad": "Zekât ve sadaka ibadeti",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.2.3",
+     "ad": "Zekât, infak ve sadakanın faydaları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.2.5",
+     "ad": "Maun suresi ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.3.1",
+     "ad": "Din, birey ve toplum",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "DKAB.8.1.1",
+     "ad": "Kader ve kaza inancı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.1.3",
+     "ad": "Kaderle ilgili kavramlar",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.2.2",
+     "ad": "Zekât ve sadaka ibadeti",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.8.2.3",
+     "ad": "Zekât, infak ve sadakanın faydaları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.8.2.4",
+     "ad": "Hz. Şuayb (a.s.)",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.2.5",
+     "ad": "Maun suresi ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.3.1",
+     "ad": "Din, birey ve toplum",
+     "soru": 1
+    }
+   ],
+   "toplam": 9
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "DKAB.8.1.4",
+     "ad": "Kader ve kazayla ilgili yanlış anlayışlar",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.1.6",
+     "ad": "Ayetelkürsi ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.2.1",
+     "ad": "Paylaşma ve yardımlaşmanın önemi",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.2.2",
+     "ad": "Zekât ve sadaka ibadeti",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.2.3",
+     "ad": "Zekât, infak ve sadakanın faydaları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.8.2.5",
+     "ad": "Maun suresi ve anlamı",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "DKAB.8.1.1",
+     "ad": "Kader ve kaza inancı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.1.2",
+     "ad": "İnsanın iradesi ve kader",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.2.1",
+     "ad": "Paylaşma ve yardımlaşmanın önemi",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.2.2",
+     "ad": "Zekât ve sadaka ibadeti",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.8.2.3",
+     "ad": "Zekât, infak ve sadakanın faydaları",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.2.4",
+     "ad": "Hz. Şuayb (a.s.)",
+     "soru": 1
+    }
+   ],
+   "toplam": 7
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "DKAB.8.1.3",
+     "ad": "Kaderle ilgili kavramlar",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.1.4",
+     "ad": "Kader ve kazayla ilgili yanlış anlayışlar",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.1.6",
+     "ad": "Ayetelkürsi ve anlamı",
+     "soru": 1
+    },
+    {
+     "kod": "DKAB.8.2.2",
+     "ad": "Zekât ve sadaka ibadeti",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.8.2.3",
+     "ad": "Zekât, infak ve sadakanın faydaları",
+     "soru": 2
+    },
+    {
+     "kod": "DKAB.8.2.4",
+     "ad": "Hz. Şuayb (a.s.)",
+     "soru": 1
+    }
+   ],
+   "toplam": 8
+  }
+ ],
+ "yeniKodlar": [],
+ "kapsamNotu": "8. sınıf Din Kültürü 2. yazılı: 5 senaryo (7-9 soru); Kader inancı, Zekât-sadaka-infak (her senaryoda), Hz. Şuayb/Musa, Maun suresi, Ayetelkürsi, din-birey-toplum. Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027."
+}

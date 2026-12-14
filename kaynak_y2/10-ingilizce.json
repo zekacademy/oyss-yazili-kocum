@@ -1,0 +1,222 @@
+{
+ "pk": "10-ingilizce",
+ "durum": "okul",
+ "kaynak": [
+  {
+   "ad": "10. Sınıf İngilizce MEB Ortak Sınav Konu Soru Dağılım Tablosu 2026-2027 (basarisiralamalari.com)",
+   "url": "https://www.basarisiralamalari.com/?p=258810"
+  }
+ ],
+ "senaryolar": [
+  {
+   "ad": "Senaryo 1",
+   "dagilim": [
+    {
+     "kod": "ENG.9.1.V1",
+     "ad": "Revision 1",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.5.R2",
+     "ad": "Revision 2",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.1.R3",
+     "ad": "School Life & Education",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.2.G1",
+     "ad": "Classroom Life & Learning",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.3.V1",
+     "ad": "Personal Life and Well-being",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.3.W3",
+     "ad": "Personal Life and Well-being",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 2",
+   "dagilim": [
+    {
+     "kod": "ENG.9.4.R3",
+     "ad": "Revision 1",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.8.V1",
+     "ad": "Revision 2",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.1.V1",
+     "ad": "School Life & Education",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.2.R2",
+     "ad": "Classroom Life & Learning",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.2.G1",
+     "ad": "Classroom Life & Learning",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.3.G1",
+     "ad": "Personal Life and Well-being",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.3.W4",
+     "ad": "Personal Life and Well-being",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 3",
+   "dagilim": [
+    {
+     "kod": "ENG.9.1.V1",
+     "ad": "Revision 1",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.5.W3",
+     "ad": "Revision 2",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.1.R2",
+     "ad": "School Life & Education",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.1.G1",
+     "ad": "School Life & Education",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.2.R3",
+     "ad": "Classroom Life & Learning",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.2.V1",
+     "ad": "Classroom Life & Learning",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.2.W4",
+     "ad": "Classroom Life & Learning",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.3.R3",
+     "ad": "Personal Life and Well-being",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 4",
+   "dagilim": [
+    {
+     "kod": "ENG.9.4.R3",
+     "ad": "Revision 1",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.9.5.W4",
+     "ad": "Revision 2",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.1.R3",
+     "ad": "School Life & Education",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.2.R2",
+     "ad": "Classroom Life & Learning",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.2.V1",
+     "ad": "Classroom Life & Learning",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.2.W3",
+     "ad": "Classroom Life & Learning",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.3.R2",
+     "ad": "Personal Life and Well-being",
+     "soru": 1
+    }
+   ]
+  },
+  {
+   "ad": "Senaryo 5",
+   "dagilim": [
+    {
+     "kod": "ENG.9.5.R2",
+     "ad": "Revision 2",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.1.V1",
+     "ad": "School Life & Education",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.2.R3",
+     "ad": "Classroom Life & Learning",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.3.R3",
+     "ad": "Personal Life and Well-being",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.3.G1",
+     "ad": "Personal Life and Well-being",
+     "soru": 1
+    },
+    {
+     "kod": "ENG.10.3.W3",
+     "ad": "Personal Life and Well-being",
+     "soru": 1
+    }
+   ]
+  }
+ ],
+ "yeniKodlar": [
+  "ENG.10.2.R2",
+  "ENG.10.2.R3",
+  "ENG.10.2.V1",
+  "ENG.10.2.G1",
+  "ENG.10.2.W3",
+  "ENG.10.2.W4",
+  "ENG.10.3.R2",
+  "ENG.10.3.R3",
+  "ENG.10.3.V1",
+  "ENG.10.3.G1",
+  "ENG.10.3.W3",
+  "ENG.10.3.W4"
+ ],
+ "kapsamNotu": "2. yazılı Revision 1-2, School Life & Education (1. yazılıyla ortak) ile yeni Classroom Life & Learning ve Personal Life and Well-being temalarını kapsar; toplamlar 6,7,8,7,6. Ad sütunu tema adıdır. Yalnızca basarisiralamalari.com'dan alındı (bilimsenligi.com sayfası izin nedeniyle okunamadı), ODSGM'den doğrulanamadı; kaynakta ENG.9.8.V1 ve ENG.10.3.W4 açıklamaları yarım."
+}
