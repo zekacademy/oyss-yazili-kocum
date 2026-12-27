@@ -131,6 +131,8 @@ def build(arg, check=True):
 {body}
 </body></html>"""
     doc = tema(doc, ders)
+    if ders == "İNGİLİZCE":  # Türkçe büyük harf dönüşümü İngilizce sözcükleri bozar (WİLD); etiketler olduğu gibi yazılır
+        doc = doc.replace("</head>", "<style>.kutu > .et{text-transform:none;letter-spacing:.02em}</style></head>", 1)
     out_html = ROOT / f"out/{key}.html"
     out_html.write_text(doc, encoding="utf-8")
     pdf = ROOT / ("out/" + meta.get("dosya_ad", f"{n}-Sinif-{dosya}-1-Donem-1-Yazili-Hazirlik") + ".pdf")
