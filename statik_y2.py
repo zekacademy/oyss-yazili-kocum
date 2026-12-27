@@ -35,9 +35,16 @@ KOD = json.loads(re.search(r"window\.OYK_KOD=(\{.*?\});</script>", idx, re.S).gr
 cal = Y2.get("cal", {}); ulke = cal.get("ulke", {}); okul = cal.get("okul", ["2027-01-04", "2027-01-15"])
 x0, x1 = datetime.date.fromisoformat(okul[0]), datetime.date.fromisoformat(okul[1])
 OKUL = f"{x0.day}–{x1.day} {AY[x1.month-1]} {x1.year}"
+oyss = cal.get("oyss", {})
+KARNE = fmt(cal.get("karne", "2027-01-22"))
+SAAT = "Ders saati: günde tek sınav varsa 2. ders saati, iki sınav varsa 2. ve 4. ders saati (40 dakika; okul değiştirebilir)."
 def tarih(g, s):
     d = ulke.get(f"{g}:{s}")
-    return (f"{fmt(d)} (ülke geneli ortak sınav)", True) if d else (f"{OKUL} arası, okulun duyurduğu gün (okul geneli ortak yazılı)", False)
+    if d: return (f"{fmt(d)} (ülke geneli ortak sınav)", True)
+    o = oyss.get(f"{g}:{s}")
+    if o: return (f"{fmt(o)} (ortak yazılı, MEB OYSS takvimi)", True)
+    return (f"okulun duyurduğu gün (1. dönem {KARNE} günü sona erer)", False)
+SOZ = lambda s: s not in ("matematik", "fen-bilimleri", "fizik", "kimya", "biyoloji")
 
 def y1(g, s=None):
     p = R / (f"{g}-sinif-{s}-1-donem-1-ortak-yazili" if s else f"{g}-sinif-1-donem-1-ortak-yazili") / "index.html"
@@ -106,13 +113,13 @@ for g in range(5, 13):
         app = f"/#p-{g}-{s}-1-2"
         title = f"{g}. Sınıf {n} 1. Dönem 2. Yazılı: Konular, Senaryolar ve Hazırlık 2026-2027 | OYSS Koçum"
         desc = f"{g}. sınıf {n} 1. dönem 2. ortak yazılı ({t.split(' (')[0]}): " + (f"{len(sc)} senaryo ve konu–soru dağılımı, " if sc else "") + \
-               ", ".join(x for x in ["konu kitapçığı" if K else "", "formül kartı" if F else "", "son gün çalışması" if SG else "", "genel tekrar videoları" if vids else ""] if x) + \
+               ", ".join(x for x in ["konu kitapçığı" if K else "", ("özet kartı" if SOZ(s) else "formül kartı") if F else "", "son gün çalışması" if SG else "", "genel tekrar videoları" if vids else ""] if x) + \
                (f". Konular: {', '.join(konu[:6])}" if konu else "")
         m_ = [f'<span class="chip">{"Ortaokul" if g <= 8 else "Lise"} · {g}. sınıf</span><span class="chip">2. yazılı: {e(t.split(" (")[0])}</span><span class="chip">Ücretsiz</span>',
               f"<h1>{g}. Sınıf {e(n)} 1. Dönem 2. Ortak Yazılı</h1>",
               f'<p class="lead">{e(g)}. sınıf {e(n)} 2. yazılısı {e(t)} yapılır. Aşağıda 2. yazılının konu–soru dağılımı, hazırlık PDF\'leri ve genel tekrar videoları var.</p>',
               f'<div class="cta"><a class="btn" href="{app}">2. yazılıya çalışmaya başla →</a><a class="btn g" href="/{g}-sinif-{s}-1-donem-1-ortak-yazili/">1. yazılı (arşiv)</a></div>' if y1(g, s) else f'<div class="cta"><a class="btn" href="{app}">2. yazılıya çalışmaya başla →</a></div>']
-        pdfs = [(SG, "Son Gün 2. Yazılı Çalışması", "5-6 sayfa: MEB nasıl sorar, nasıl puanlar, 100 için ne yazmalı."), (F, "Formül kartı", "Tek sayfada 2. yazılı kapsamındaki bütün formüller ve kurallar."),
+        pdfs = [(SG, "Son Gün 2. Yazılı Çalışması", "5-6 sayfa: MEB nasıl sorar, nasıl puanlar, 100 için ne yazmalı."), (F, "Özet kartı" if SOZ(s) else "Formül kartı", "Tek sayfada 2. yazılı kapsamındaki kavramlar, kurallar ve cevap kalıpları." if SOZ(s) else "Tek sayfada 2. yazılı kapsamındaki bütün formüller ve kurallar."),
                 (K and K.get("f"), "2. yazılı konu kitapçığı", f"{K.get('n')} sayfa: yeni konular, 1. yazılı konularından hızlı tekrar, deneme yazılısı ve cevap anahtarı." if K else ""),
                 (f"kitap/kod/{pk}-kodlamali-ozet.pdf" if pk in KOD else None, "Kodlamalı özet (1. yazılı konuları)", "Akılda kalıcı kodlamalarla 1. yazılı konularının özeti.")]
         pdfs = [x for x in pdfs if x[0]]
@@ -143,7 +150,7 @@ for g in range(5, 13):
     main = (f'<span class="chip">{"Ortaokul" if g <= 8 else "Lise"} · {g}. sınıf</span><span class="chip">Ücretsiz</span><h1>{g}. Sınıf 1. Dönem 2. Ortak Yazılı Hazırlık</h1>'
             f'<p class="lead">{g}. sınıf 2. ortak yazılılarına ders ders hazırlan: konu–soru dağılımı, konu kitapçıkları, formül kartları, son gün çalışmaları ve genel tekrar videoları.</p>'
             f'<div class="cta"><a class="btn" href="/#s{g}">{g}. sınıf çalışma sayfasını aç →</a>' + (f'<a class="btn g" href="/{g}-sinif-1-donem-1-ortak-yazili/">1. yazılı (arşiv)</a>' if y1(g) else "") + "</div>"
-            f'<h2>{g}. sınıf 2. ortak yazılı takvimi</h2><ol class="k">{lst}</ol><p style="font-size:14px;color:#6b7a70">Okul geneli 2. yazılılar {OKUL} arasında yapılır; günü ve ders saatini okulun duyurur. 1. dönem {fmt(cal.get("karne","2027-01-22"))} günü sona erer.</p>'
+            f'<h2>{g}. sınıf 2. ortak yazılı takvimi</h2><ol class="k">{lst}</ol><p style="font-size:14px;color:#6b7a70">{("Tarihler MEB’in OYSS 1. dönem 2. ortak yazılı uygulama takvimindendir (22.12.2026). " + SAAT) if g not in (8, 12) else f"{g}. sınıflar MEB’in OYSS takviminde yer almaz; yazılı günlerini okulun duyurur."} Mazeret sınavları 11–19 Ocak 2027. 1. dönem {KARNE} günü sona erer.</p>'
             f'<h2>Diğer sınıflar</h2><div class="ln">' + "".join(f'<a href="/{gg}-sinif-1-donem-2-ortak-yazili/">{gg}. sınıf</a>' for gg in range(5, 13) if gg != g and subjects(gg)) + "</div>")
     made.append(page(f"{g}-sinif-1-donem-2-ortak-yazili", f"{g}. Sınıf 1. Dönem 2. Ortak Yazılı Hazırlık 2026-2027 | OYSS Koçum",
                      f"{g}. sınıf 1. dönem 2. ortak yazılı: ders ders tarih, konu–soru dağılımı, konu kitapçıkları, formül kartları, son gün çalışmaları ve genel tekrar videoları.",
@@ -164,15 +171,19 @@ tp = R / "ortak-yazili-takvimi-2026-2027/index.html"
 if tp.exists():
     t = tp.read_text(encoding="utf-8")
     t = re.sub(r"<!--y2cal-->.*?<!--/y2cal-->", "", t, flags=re.S)
-    rows = "".join(f'<tr><td>{fmt(d)}</td><td>{e(SN[k.split(":")[1]])} (ülke geneli)</td><td><a href="/{k.split(":")[0]}-sinif-{k.split(":")[1]}-1-donem-2-ortak-yazili/">{k.split(":")[0]}. sınıf</a></td></tr>' for k, d in sorted(ulke.items(), key=lambda x: x[1]))
+    grp = {}
+    for k, d in list(ulke.items()) + list(oyss.items()):
+        g_, s_ = k.split(":"); grp.setdefault((d, s_, k in ulke), []).append(int(g_))
+    rows = "".join(f'<tr><td>{fmt(d)}</td><td>{e(SN[s_])}{" (ülke geneli)" if u else ""}</td><td>' + ", ".join(f'<a href="/{g_}-sinif-{s_}-1-donem-2-ortak-yazili/">{g_}. sınıf</a>' for g_ in sorted(gs)) + '</td></tr>' for (d, s_, u), gs in sorted(grp.items(), key=lambda x: (x[0][0], 0 if x[0][2] else 1, x[0][1])))
     gl = " · ".join(f'<a href="/{g}-sinif-1-donem-2-ortak-yazili/">{g}. sınıf</a>' for g in range(5, 13) if (R / f"{g}-sinif-1-donem-2-ortak-yazili/index.html").exists())
-    blk = (f'<!--y2cal--><h2>1. Dönem 2. Ortak Yazılı Takvimi</h2><p class="lead">Ülke geneli 2. ortak yazılılar aşağıdaki günlerde; diğer bütün dersler okul geneli ortak yazılı olarak <b>{OKUL}</b> arasında, okulun duyurduğu gün ve ders saatinde yapılır. 1. dönem {fmt(cal.get("karne","2027-01-22"))} günü sona erer.</p>'
-           f'<div class="tb"><table><thead><tr><th>Tarih</th><th>Ders</th><th>Sınıf</th></tr></thead><tbody>{rows}<tr><td>{OKUL}</td><td>Diğer dersler (okul geneli)</td><td>{gl}</td></tr></tbody></table></div>'
+    blk = (f'<!--y2cal--><h2>1. Dönem 2. Ortak Yazılı Takvimi</h2><p class="lead">MEB’in resmî takvimine göre 1. dönem 2. ortak yazılılar <b>{OKUL}</b> arasında, 5-6-7 ve 9-10-11. sınıflarda aşağıdaki günlerde yapılır. 7. sınıf Türkçe ve 9. sınıf Matematik ülke geneli ortak sınavdır. {SAAT} 7. ve 11. sınıf İngilizce ile 8. ve 12. sınıfların yazılıları OYSS kapsamında değildir; günü okul belirler. Mazeret sınavları 11–19 Ocak 2027. 1. dönem {KARNE} günü sona erer.</p>'
+           f'<div class="tb"><table><thead><tr><th>Tarih</th><th>Ders</th><th>Sınıf</th></tr></thead><tbody>{rows}<tr><td>Okulun duyurduğu gün</td><td>8. ve 12. sınıflar, 7. ve 11. sınıf İngilizce</td><td>{gl}</td></tr></tbody></table></div>'
            + ('<p style="font-size:14px;color:#6b7a70">Kaynak: ' + " · ".join(f'<a href="{e(k["url"])}" rel="nofollow noopener" target="_blank">{e(k["ad"])}</a>' for k in cal.get("kaynak", [])) + "</p>" if cal.get("kaynak") else "")
            + '<h2>1. Dönem 1. Ortak Yazılı Takvimi (tamamlandı)</h2><!--/y2cal-->')
     t = re.sub(r"(<main class=\"w\"><nav class=\"bc\">.*?</nav>)", lambda m: m.group(1) + blk, t, count=1, flags=re.S)
     t = t.replace("<title>Ortak Yazılı Takvimi 2026-2027: 1. Dönem 1. Yazılı Tarihleri (5-11. Sınıf) | OYSS Koçum</title>", "<title>Ortak Yazılı Takvimi 2026-2027: 1. Dönem 2. Yazılı Tarihleri (5-12. Sınıf) | OYSS Koçum</title>")
     t = t.replace('content="2026-2027 1. dönem 1. ortak yazılı tarihleri:', 'content="2026-2027 1. dönem 2. ortak yazılı tarihleri: 5 Ocak 2027 7. sınıf Türkçe, 6 Ocak 2027 9. sınıf Matematik (ülke geneli), diğer dersler 4–15 Ocak 2027 okul geneli. 1. yazılı tarihleri:')
+    t = t.replace("diğer dersler 4–15 Ocak 2027 okul geneli.", "diğer dersler MEB OYSS takvimine göre 4–12 Ocak 2027 arasında ders ders.")
     tp.write_text(t, encoding="utf-8")
 
 # ---- sitemap

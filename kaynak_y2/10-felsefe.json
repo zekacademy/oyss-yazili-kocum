@@ -5,6 +5,14 @@
   {
    "ad": "10. Sınıf Felsefe Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
    "url": "https://www.bilimsenligi.com/10-sinif-felsefe-ortak-yazili-konu-soru-dagilimi.html/"
+  },
+  {
+   "ad": "10. Sınıf Felsefe MEB Ortak Sınav Konu Soru Dağılım Tablosu 2026-2027 (basarisiralamalari.com)",
+   "url": "https://www.basarisiralamalari.com/10-sinif-felsefe-ortak-sinav-konulari-ve-soru-dagilimi/"
+  },
+  {
+   "ad": "MEB TYMM Felsefe Dersi Öğretim Programı 10. sınıf (çıktı metinleri)",
+   "url": "https://tymm.meb.gov.tr/ogretim-programlari/felsefe-dersi/12"
   }
  ],
  "senaryolar": [
@@ -13,27 +21,27 @@
    "dagilim": [
     {
      "kod": "FEL.10.1.1",
-     "ad": "Felsefenin anlamı, gelişim süreci ve işlevi",
+     "ad": "Felsefenin anlamını, gelişim sürecini ve işlevini sorgulayabilme",
      "soru": 1
     },
     {
      "kod": "FEL.10.2.1",
-     "ad": "Düşünme ve dil ilişkisi",
+     "ad": "Düşünme ve dil ilişkisini yapılandırabilme",
      "soru": 1
     },
     {
      "kod": "FEL.10.2.2",
-     "ad": "Mantık ve argümantasyon",
+     "ad": "Mantığın temel kavramlarını ve argümantasyon sürecini yorumlayabilme",
      "soru": 1
     },
     {
      "kod": "FEL.10.3.1",
-     "ad": "Varlık felsefesi",
+     "ad": "Varlık felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
      "soru": 3
     },
     {
      "kod": "FEL.10.4.1",
-     "ad": "Bilgi felsefesi",
+     "ad": "Bilgi felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
      "soru": 1
     }
    ]
@@ -43,27 +51,27 @@
    "dagilim": [
     {
      "kod": "FEL.10.1.1",
-     "ad": "Felsefenin anlamı, gelişim süreci ve işlevi",
+     "ad": "Felsefenin anlamını, gelişim sürecini ve işlevini sorgulayabilme",
      "soru": 1
     },
     {
      "kod": "FEL.10.2.1",
-     "ad": "Düşünme ve dil ilişkisi",
+     "ad": "Düşünme ve dil ilişkisini yapılandırabilme",
      "soru": 1
     },
     {
      "kod": "FEL.10.2.2",
-     "ad": "Mantık ve argümantasyon",
+     "ad": "Mantığın temel kavramlarını ve argümantasyon sürecini yorumlayabilme",
      "soru": 2
     },
     {
      "kod": "FEL.10.3.1",
-     "ad": "Varlık felsefesi",
+     "ad": "Varlık felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
      "soru": 2
     },
     {
      "kod": "FEL.10.4.1",
-     "ad": "Bilgi felsefesi",
+     "ad": "Bilgi felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
      "soru": 1
     }
    ]
@@ -73,22 +81,22 @@
    "dagilim": [
     {
      "kod": "FEL.10.1.1",
-     "ad": "Felsefenin anlamı, gelişim süreci ve işlevi",
+     "ad": "Felsefenin anlamını, gelişim sürecini ve işlevini sorgulayabilme",
      "soru": 1
     },
     {
      "kod": "FEL.10.2.2",
-     "ad": "Mantık ve argümantasyon",
+     "ad": "Mantığın temel kavramlarını ve argümantasyon sürecini yorumlayabilme",
      "soru": 2
     },
     {
      "kod": "FEL.10.3.1",
-     "ad": "Varlık felsefesi",
+     "ad": "Varlık felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
      "soru": 2
     },
     {
      "kod": "FEL.10.4.1",
-     "ad": "Bilgi felsefesi",
+     "ad": "Bilgi felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
      "soru": 1
     }
    ]
@@ -98,22 +106,22 @@
    "dagilim": [
     {
      "kod": "FEL.10.1.1",
-     "ad": "Felsefenin anlamı, gelişim süreci ve işlevi",
+     "ad": "Felsefenin anlamını, gelişim sürecini ve işlevini sorgulayabilme",
      "soru": 1
     },
     {
      "kod": "FEL.10.2.2",
-     "ad": "Mantık ve argümantasyon",
+     "ad": "Mantığın temel kavramlarını ve argümantasyon sürecini yorumlayabilme",
      "soru": 2
     },
     {
      "kod": "FEL.10.3.1",
-     "ad": "Varlık felsefesi",
+     "ad": "Varlık felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
      "soru": 2
     },
     {
      "kod": "FEL.10.4.1",
-     "ad": "Bilgi felsefesi",
+     "ad": "Bilgi felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
      "soru": 2
     }
    ]
@@ -123,22 +131,22 @@
    "dagilim": [
     {
      "kod": "FEL.10.1.1",
-     "ad": "Felsefenin anlamı, gelişim süreci ve işlevi",
+     "ad": "Felsefenin anlamını, gelişim sürecini ve işlevini sorgulayabilme",
      "soru": 1
     },
     {
      "kod": "FEL.10.2.2",
-     "ad": "Mantık ve argümantasyon",
+     "ad": "Mantığın temel kavramlarını ve argümantasyon sürecini yorumlayabilme",
      "soru": 2
     },
     {
      "kod": "FEL.10.3.1",
-     "ad": "Varlık felsefesi",
+     "ad": "Varlık felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
      "soru": 3
     },
     {
      "kod": "FEL.10.4.1",
-     "ad": "Bilgi felsefesi",
+     "ad": "Bilgi felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
      "soru": 2
     }
    ]
@@ -148,5 +156,5 @@
   "FEL.10.3.1",
   "FEL.10.4.1"
  ],
- "kapsamNotu": "2. yazılı 1. yazılıdaki FEL.10.1.1, 10.2.1, 10.2.2'yi ve yeni Varlık (10.3.1) ile Bilgi (10.4.1) felsefesini kapsar; toplamlar 7,7,6,7,8. Tablo yalnızca bilimsenligi.com'dan alındı, ODSGM'den doğrulanamadı; sayfadaki '–' hücreler soru verilmeyen senaryodur. Kazanım adları kısa/özet."
+ "kapsamNotu": "2. yazılı 1. yazılıdaki FEL.10.1.1, 10.2.1, 10.2.2'yi ve yeni Varlık (10.3.1) ile Bilgi (10.4.1) felsefesini kapsar; toplamlar 7,7,6,7,8. Tablo iki bağımsız sitede (bilimsenligi.com, basarisiralamalari.com) birebir aynı; ODSGM'den doğrulanamadı. Çıktı adları tymm.meb.gov.tr'deki tam metinlerdir; '–' hücreler soru verilmeyen senaryodur."
 }

@@ -5,6 +5,10 @@
   {
    "ad": "5. Sınıf Sosyal Bilgiler Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
    "url": "https://www.bilimsenligi.com/5-sinif-sosyal-bilgiler-ortak-yazili-konu-soru-dagilimi.html/"
+  },
+  {
+   "ad": "5. Sınıf Sosyal Bilgiler MEB Ortak Sınav Konu Soru Dağılım Tablosu 2026-2027 (basarisiralamalari.com)",
+   "url": "https://www.basarisiralamalari.com/5-sinif-sosyal-bilimler-ortak-sinav-konulari-ve-soru-dagilimi/"
   }
  ],
  "senaryolar": [
@@ -226,6 +230,11 @@
    "toplam": 8
   }
  ],
- "yeniKodlar": [],
- "kapsamNotu": "5. sınıf Sosyal Bilgiler 2. yazılı: 7 senaryo (6-8 soru); ağırlık 2. tema (Doğal ve beşerî çevre: değişim, afetler, komşu devletler) ve 3.1 ortak miras. Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027. Sayfada tablo görsel olarak verilmiş, metin senaryo listelerinden alındı."
+ "yeniKodlar": [
+  "SB.5.2.2",
+  "SB.5.2.3",
+  "SB.5.2.4",
+  "SB.5.3.1"
+ ],
+ "kapsamNotu": "5. sınıf Sosyal Bilgiler 2. yazılı: 7 senaryo (6-8 soru). 7 senaryonun tamamı basarisiralamalari.com tablosuyla birebir teyit edildi (26.12.2026). 1. yazılı kodları SB.5.1.1, 5.1.2, 5.1.3, 5.2.1 (aynı sayfa); yeni kodlar 5.2.2, 5.2.3, 5.2.4, 5.3.1. Resmî ODSGM PDF'i doğrudan açılamadı; iki ikincil kaynak MEB tablosunu aktarıyor. 2026-2027."
 }

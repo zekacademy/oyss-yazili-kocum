@@ -5,6 +5,10 @@
   {
    "ad": "8. Sınıf İngilizce Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
    "url": "https://www.bilimsenligi.com/8-sinif-ingilizce-ortak-yazili-konu-soru-dagilimi.html/"
+  },
+  {
+   "ad": "8. Sınıf İngilizce MEB Ortak Sınav Konu Soru Dağılım Tablosu 2026-2027 (basarisiralamalari.com)",
+   "url": "https://www.basarisiralamalari.com/8-sinif-ingilizce-ortak-sinav-konulari-ve-soru-dagilimi/"
   }
  ],
  "senaryolar": [
@@ -184,6 +188,14 @@
    "toplam": 8
   }
  ],
- "yeniKodlar": [],
- "kapsamNotu": "8. sınıf İngilizce 2. yazılı: 5 senaryo (5-8 soru); üniteler Friendship, Teen Life, In The Kitchen, On The Phone, The Internet. Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027. Sayfa tabloyu senaryo sütunlarıyla veriyor; ülke/okul geneli açıkça belirtilmemiş."
+ "yeniKodlar": [
+  "E8.3.R1",
+  "E8.3.R2",
+  "E8.3.W1",
+  "E8.4.R1",
+  "E8.4.W1",
+  "E8.5.R1",
+  "E8.5.R2"
+ ],
+ "kapsamNotu": "8. sınıf İngilizce 2. yazılı: 5 senaryo (5-8 soru); üniteler Friendship, Teen Life, In The Kitchen, On The Phone, The Internet. 1. yazılı yalnız Friendship ve Teen Life (E8.1.*, E8.2.*) kapsıyordu; yeniKodlar = Ünite 3-4-5 çıktıları. E8.5.W1 tabloda var ama hiçbir senaryoda soru almıyor. Tablo bilimsenligi.com ve basarisiralamalari.com'da birebir aynı (26.12.2026 kontrol); resmî ODSGM/MEB PDF'i (rize.meb.gov.tr ksdt/ing8.pdf) bu ortamdan açılamadı. Okul geneli sınav."
 }

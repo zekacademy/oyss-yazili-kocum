@@ -30,7 +30,11 @@ REPO = pathlib.Path(A.repo)
 IDX = REPO / "index.html"
 
 DERS = {"Matematik": ("matematik", "g{n}"), "Fen-Bilimleri": ("fen-bilimleri", "fen{n}"),
-        "Fizik": ("fizik", "fiz{n}"), "Kimya": ("kimya", "kim{n}"), "Biyoloji": ("biyoloji", "biy{n}")}
+        "Fizik": ("fizik", "fiz{n}"), "Kimya": ("kimya", "kim{n}"), "Biyoloji": ("biyoloji", "biy{n}"),
+        "Turkce": ("turkce", "tr{n}"), "Turk-Dili-ve-Edebiyati": ("turk-dili-ve-edebiyati", "tde{n}"),
+        "Sosyal-Bilgiler": ("sosyal-bilgiler", "sos{n}"), "Ingilizce": ("ingilizce", "ing{n}"),
+        "Din-Kulturu": ("din-kulturu", "din{n}"), "Inkilap-Tarihi": ("inkilap-tarihi", "ink{n}"),
+        "Tarih": ("tarih", "tar{n}"), "Cografya": ("cografya", "cog{n}"), "Felsefe": ("felsefe", "fel{n}")}
 
 s = IDX.read_text(encoding="utf-8")
 m = re.search(r"<script>window\.OYK_Y2=(\{.*?\});</script>", s, re.S)
@@ -72,6 +76,10 @@ def qpdf(src, dst):
 OVR = {
  "g5y2":  [(4,2,4),(0,5,8),(1,9,12),(2,13,15),(3,16,17),(5,18,23)],
  "fen6y2":[(0,2,3),(1,3,7),(2,8,9),(3,10,16),(4,17,21),(5,22,25)],
+ "fen8y2":[(0,2,3),(1,4,8),(2,9,12),(3,13,14),(4,15,17),(5,18,21),(6,22,26)],
+ "g9y2":  [(0,2,5),(1,6,10),(2,11,15),(3,16,19),(4,20,25)],
+ "tr6y2": [(0,2,5),(1,6,9),(2,10,12),(3,13,14),(4,15,16),(5,17,19),(6,20,26)],
+ "din11y2":[(0,2,3),(1,4,7),(2,8,10),(3,11,12),(4,13,15),(5,16,18),(6,19,25)],
 }
 
 def bolumler(pdf, key):

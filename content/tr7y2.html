@@ -1,0 +1,864 @@
+<style>
+.okuma{border:1px solid var(--line);border-left:3px solid var(--g);background:var(--g-ll);padding:2.4mm 4mm 2mm;margin:2.4mm 0;font-size:9.9pt;line-height:1.58;break-inside:avoid;border-radius:0 2mm 2mm 0}
+.okuma .ob{display:block;font-weight:800;font-size:7.6pt;letter-spacing:.09em;text-transform:uppercase;color:var(--g-d);margin-bottom:1mm}
+.okuma p{text-indent:5mm;margin:0 0 .3em}
+.okuma p.ni{text-indent:0}
+.okuma .kaynak{font-size:7.6pt;color:var(--mute);text-align:right;margin-top:.6mm}
+.siir{font-style:italic;line-height:1.7;margin:0;padding-left:6mm}
+.siir span{font-style:normal;font-size:7.6pt;color:var(--mute);display:inline-block;width:6mm;margin-left:-6mm}
+.pl{margin-top:1.2mm;padding:1.2mm 2.6mm;border:1px dashed var(--line);border-radius:1.6mm;font-size:8.8pt;background:#fff}
+.pl b{color:var(--g-d)}
+.cizgi{height:44mm;background:repeating-linear-gradient(to bottom,transparent 0,transparent 7.2mm,var(--line) 7.2mm,var(--line) 7.5mm);margin:1.5mm 0}
+.cizgi.u{height:150mm}
+.cizgi.k{height:36mm}
+.tam td,.tam th{vertical-align:top}
+.mini{font-size:8.8pt}
+.konu,.ozet,.deneme,.anahtar{font-size:9.4pt;line-height:1.43}
+.konu table,.ozet table{font-size:8.9pt}
+.okuma{font-size:9.4pt!important;line-height:1.5!important}
+.ornek .soru,.ornek .cozum{padding-top:2mm!important;padding-bottom:2mm!important}
+.konu h3{margin:3.5mm 0 2mm}
+.konu .kutu{margin:2.2mm 0;padding:2.6mm 3.8mm}
+.ornek{break-inside:auto;margin:3mm 0}
+.ornek .soru{break-inside:avoid}
+.ornek .adim{break-inside:avoid}
+.dsoru{break-inside:auto}
+.deneme .dsoru{break-inside:avoid}
+.dsoru .okuma{break-inside:avoid}
+.anahtar .dsoru{margin-bottom:2.5mm}
+.ozet{font-size:9pt;line-height:1.38}
+.ozet .kutu{padding:2mm 3.2mm;margin:1.6mm 0}
+</style>
+
+<!-- ===================== 0. SINAVI TANI ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">0</div><div class="ad"><h2>Sınavı Tanı: 5 Ocak 2027 Ortak Yazılısı</h2><div class="kod">7. sınıf Türkçe · ülke geneli 1. dönem 2. ortak yazılı · MEB kılavuzu (25 Aralık 2026)</div></div></div>
+
+  <p>Bu yazılı, okulunun hazırladığı bir sınav değil; <b>bütün Türkiye'de aynı gün, aynı saatte</b> yapılan ortak bir sınavdır. Sorular MEB tarafından hazırlanır ve kılavuzdaki yedi öğrenme çıktısından birer soru gelir. Bu kitapçık o yedi çıktıyı tek tek anlatır, her biri için özgün metinler ve çözümlü yazılı soruları verir; sonda kılavuzla birebir aynı yapıda bir deneme yazılısı bulacaksın.</p>
+
+  <table class="tam sol">
+    <tr><th style="width:30%">Sınav bilgisi</th><th>Ayrıntı</th></tr>
+    <tr><td><b>Tarih</b></td><td>5 Ocak 2027 Salı (mazeret sınavı: 15 Ocak 2027)</td></tr>
+    <tr><td><b>Saat</b></td><td>Tam gün ve sabahçı gruplar 10.30–11.10 · öğlenci gruplar 14.30–15.10</td></tr>
+    <tr><td><b>Süre · soru</b></td><td>40 dakika · 7 açık uçlu soru (çoktan seçmeli yok)</td></tr>
+    <tr><td><b>Puanlar</b></td><td>1 soru 10 puan, 2 soru 12 puan, 3 soru 14 puan, 1 soru 24 puan = 100</td></tr>
+    <tr><td><b>Cevaplar</b></td><td>Soru kâğıdının üzerine, <b>siyah kurşun kalemle</b> yazılır.</td></tr>
+    <tr><td><b>Dinleme-konuşma</b></td><td>Yazılı kâğıtta yer almaz; ders öğretmenince ayrıca uygulanır.</td></tr>
+  </table>
+
+  <h3>Hangi çıktıdan kaç soru?</h3>
+  <table class="tam sol">
+    <tr><th style="width:15%">Kod</th><th>Öğrenme çıktısı</th><th style="width:11%">Soru</th><th style="width:15%">Kitapçıkta</th></tr>
+    <tr><td><b>T.O.7.4</b></td><td>Bilinmeyen söz varlığı unsurlarının anlamını tahmin edebilme</td><td>1</td><td>Bölüm 1</td></tr>
+    <tr><td><b>T.O.7.8</b></td><td>Metnin derin anlamına yönelik üst düzey çıkarım yapabilme</td><td>1</td><td>Bölüm 2</td></tr>
+    <tr><td><b>T.O.7.15</b></td><td>Bilgilendirici metinde anahtar kelimeleri belirleyebilme</td><td>1</td><td>Bölüm 3</td></tr>
+    <tr><td><b>T.O.7.18</b></td><td>Bilgilendirici metinde düşünceyi geliştirme yollarını belirleyebilme</td><td>1</td><td>Bölüm 4</td></tr>
+    <tr><td><b>T.O.7.19</b></td><td>Metindeki söz sanatlarını belirleyebilme</td><td>1</td><td>Bölüm 5</td></tr>
+    <tr><td><b>T.O.7.20</b></td><td>Metinde kullanılan ikna etme tekniklerini belirleyebilme</td><td>1</td><td>Bölüm 6</td></tr>
+    <tr><td><b>T.Y.7.1</b></td><td>Yazma sürecini yönetebilme</td><td>1</td><td>Bölüm 7</td></tr>
+  </table>
+  <p class="mini">Kılavuz puan türlerini verir; hangi sorunun kaç puan olduğu sınav kâğıdında yazar. Yazma sorusunun en uzun cevabı istediği için 24 puanlık soru olması çok olasıdır.</p>
+
+  <div class="ikili">
+    <div class="kutu formul"><span class="et">Türkçe açık uçlu cevap formülü: C-K-A</span>
+      <ul>
+        <li><b>C · Cevap:</b> Sorulanı ilk cümlede açıkça söyle.</li>
+        <li><b>K · Kanıt:</b> Metinden kelime, cümle ya da dize göster ("Metinde '…' deniyor.").</li>
+        <li><b>A · Açıklama:</b> Kanıtın cevabını neden desteklediğini bir cümleyle bağla.</li>
+      </ul>
+      <p>Kanıtsız cevap çoğu zaman yarım puan alır.</p></div>
+    <div class="kutu dikkat"><span class="et">Soru fiilleri ne ister?</span>
+      <ul>
+        <li><b>Belirleyiniz / bulunuz:</b> metindeki öğeyi aynen yaz.</li>
+        <li><b>Açıklayınız:</b> nedenini ya da nasılını cümleyle anlat.</li>
+        <li><b>Gerekçesiyle yazınız:</b> cevap + "çünkü …".</li>
+        <li><b>Metinden örnek veriniz:</b> tırnak içinde alıntı yap.</li>
+        <li><b>Tahmin ediniz:</b> anlamı yaz, ipucunu göster.</li>
+      </ul></div>
+  </div>
+</section>
+
+<!-- ===================== 1. T.O.7.4 ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">1</div><div class="ad"><h2>Bilinmeyen Kelimelerin Anlamını Tahmin Etme</h2><div class="kod">T.O.7.4 · Bilinmeyen söz varlığı unsurlarının anlamını tahmin edebilme</div></div></div>
+
+  <p>Okurken anlamını bilmediğin bir kelimeye rastladığında hemen sözlüğe koşmak zorunda değilsin. Kelime yalnız değildir; çevresindeki cümleler ona <b>ipucu</b> taşır. Usta okur önce bu ipuçlarından anlamı tahmin eder, sonra tahminini cümlede deneyerek ya da sözlükle doğrular. Yazılıda senden istenen tam da budur: <span class="vurgu">anlamı yazmak + hangi ipucundan bulduğunu göstermek</span>.</p>
+
+  <div class="kutu tanim"><span class="et">Söz varlığı unsurları</span>
+    <p>Bir dilin söz varlığı yalnız kelimelerden oluşmaz: <b>kelimeler</b> (ihtimam, vakur), <b>deyimler</b> (eli ayağına dolaşmak), <b>atasözleri</b> (Damlaya damlaya göl olur), <b>terimler</b> (fotosentez, özne), <b>ikilemeler</b> (yavaş yavaş, eğri büğrü), <b>kalıp sözler</b> (Geçmiş olsun, Kolay gelsin). Soru bunlardan herhangi birini sorabilir.</p></div>
+
+  <h3>Bağlamdaki altı ipucu</h3>
+  <table class="tam sol">
+    <tr><th style="width:20%">İpucu türü</th><th style="width:30%">İşaret</th><th>Örnek (ipucu koyu)</th></tr>
+    <tr><td><b>Tanım</b></td><td>"… demektir", "… denir", iki nokta</td><td>Kervansaray, <b>yolcuların ve hayvanlarının konakladığı büyük han</b> demektir.</td></tr>
+    <tr><td><b>Eş anlam</b></td><td>"yani", "başka bir deyişle", virgülle açıklama</td><td>Ekip işini titizlikle, <b>yani en küçük ayrıntıya özen göstererek</b> yaptı.</td></tr>
+    <tr><td><b>Zıt anlam</b></td><td>"ama, fakat, oysa, aksine"</td><td>Kardeşi çok konuşkandı; o ise <b>aksine</b> suskun ve ketumdu.</td></tr>
+    <tr><td><b>Örnek</b></td><td>"gibi, örneğin, mesela"</td><td>Masada <b>kuru incir, ceviz, fındık gibi</b> kuruyemişler vardı.</td></tr>
+    <tr><td><b>Durum / duygu</b></td><td>Olayın gidişi, karakterin tepkisi</td><td>Saatlerce yürümekten bîtap düşmüş, <b>bir adım daha atacak gücü kalmamıştı</b>.</td></tr>
+    <tr><td><b>Kök + ek</b></td><td>Tanıdık kök, yapım eki</td><td><b>yol</b>+daş = yolculuk arkadaşı · <b>tarif</b>+siz = anlatılamayan</td></tr>
+  </table>
+
+  <div class="kutu ipucu"><span class="et">Tahmini doğrulama: yerine koyma testi</span>
+    <p>Tahmin ettiğin anlamı kelimenin yerine koy ve cümleyi yeniden oku. "Ekip yavruların yolunu <s>ihtimamla</s> <b>özenle</b> açıyordu." Cümle anlamını koruyorsa tahminin doğrudur. Deyimlerde kelimelerin tek tek anlamına değil, <b>bütünün mecaz anlamına</b> bak: "eli ayağına dolaşmak" birinin elinin gerçekten ayağına dolanması değildir.</p></div>
+
+  <div class="okuma"><span class="ob">Okuma metni · Kumsalda İlk Yolculuk</span>
+    <p>Ada sabahın erken saatinde kumsala indiğinde gönüllüler çoktan işe koyulmuştu. Gece boyunca yumurtadan çıkan yavru kaplumbağalar denize doğru ilerliyor, ekip onların yolunu ihtimamla açıyordu: Her yavrunun önündeki çöpü tek tek topluyor, kumdaki derin ayak izlerini bile düzeltiyorlardı. Ekibin başındaki Nermin Hanım, yılların verdiği tecrübeyle hiç telaşlanmadan konuşuyordu. Sesi vakurdu ama sert değildi; herkes onu saygıyla dinliyordu.</p>
+    <p>Bir yavru yönünü şaşırıp ışıklı kafeye doğru döndüğünde Ada'nın eli ayağına dolaştı; ne yapacağını bilemeden olduğu yerde kaldı. Nermin Hanım ise ivedilikle harekete geçti, yavruyu avucuna alıp kıyıya taşıdı. "Işık onların pusulasını bozar." dedi. "Denizin parıltısı yerine lambaya giderler, sonra bîtap düşüp kumda kalırlar." Gün ağarırken son yavru da köpüklerin arasında kayboldu. Ada yorgundu ama içinde tarifsiz bir ferahlık vardı.</p>
+    <div class="kaynak">Özgün metin · OYSS Yazılı Koçum</div></div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Yazılı tarzı · Eş anlam ipucu</span></div>
+      <p>Metne göre aşağıdaki soruları cevaplayınız.</p>
+      <div class="alt-soru"><b class="h">a)</b> "ihtimamla" kelimesinin anlamını tahmin ediniz.</div>
+      <div class="alt-soru"><b class="h">b)</b> Tahmininizi hangi ipucuna dayandırdığınızı metinden göstererek yazınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>a)</b> "İhtimamla" = <b>özenle, büyük bir dikkat ve itinayla</b>.</div></div>
+      <div class="adim"><span class="n">2</span><div><b>b)</b> İki noktadan sonra gelen açıklama ipucudur: "Her yavrunun önündeki çöpü tek tek topluyor, kumdaki derin ayak izlerini bile düzeltiyorlardı." Çöpü <i>tek tek</i> toplamak ve izleri <i>bile</i> düzeltmek özen gösterildiğini anlatır.</div></div>
+      <span class="cevap">Örnek cevap: İhtimam "özen" demektir; çünkü ekip çöpleri tek tek topluyor, ayak izlerini bile düzeltiyor.</span>
+      <div class="pl"><b>Puanlama (6 p):</b> anlam 3 p ("özen, dikkat, itina" kabul) · metinden ipucu cümlesi 2 p · ipucu ile anlam arasındaki bağ 1 p. Yalnız "dikkatli" yazıp kanıt göstermeyen 3 p alır.</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Yazılı tarzı · Zıt anlam ve durum ipucu</span></div>
+      <p>"Sesi <b>vakurdu</b> ama sert değildi; herkes onu saygıyla dinliyordu." cümlesindeki koyu kelimenin anlamını tahmin ediniz. Tahmininize yardım eden iki ipucunu yazınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Anlam: <b>ağırbaşlı, saygı uyandıran, ciddi ve sakin</b>.</div></div>
+      <div class="adim"><span class="n">2</span><div>İpucu 1 (zıtlık): "<b>ama</b> sert değildi" ifadesi kelimenin sertliğe yakın ama ondan farklı bir ciddiyet anlattığını gösterir. İpucu 2 (durum): "herkes onu <b>saygıyla</b> dinliyordu" sesin saygı uyandırdığını gösterir. Ayrıca "hiç telaşlanmadan konuşuyordu" sakinliği destekler.</div></div>
+      <span class="cevap">Örnek cevap: Vakur "ağırbaşlı, saygı uyandıran" demektir. "Ama sert değildi" ve "herkes onu saygıyla dinliyordu" ifadeleri bunu gösterir.</span>
+      <div class="pl"><b>Puanlama (6 p):</b> anlam 2 p · her ipucu 2 p (ipucunu yazıp nasıl yardım ettiğini söylemezse 1 p).</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Deyim ve karşılaştırma</span></div>
+      <p>Metinde yavru yönünü şaşırınca Ada ile Nermin Hanım farklı tepkiler veriyor.</p>
+      <div class="alt-soru"><b class="h">a)</b> "eli ayağına dolaşmak" deyiminin metindeki anlamını yazınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> "ivedilikle" kelimesinin anlamını tahmin ediniz ve iki kişinin tepkisini bu iki söz varlığı unsuruna dayanarak karşılaştırınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>a)</b> Telaştan ve heyecandan ne yapacağını bilememek. İpucu hemen arkasında: "ne yapacağını bilemeden olduğu yerde kaldı".</div></div>
+      <div class="adim"><span class="n">2</span><div><b>b)</b> "İvedilikle" = <b>hemen, vakit kaybetmeden</b> (ipucu: yavruyu hemen avucuna alıp taşıması). Ada telaşlanıp donup kalırken Nermin Hanım vakit kaybetmeden ve sakin biçimde harekete geçmiştir; deneyimi ona soğukkanlılık kazandırmıştır.</div></div>
+      <span class="cevap">a) Telaştan ne yapacağını bilememek · b) İvedilikle = hemen; Ada donup kalır, Nermin Hanım hemen ve sakince davranır.</span>
+      <div class="pl"><b>Puanlama (8 p):</b> deyim anlamı 2 p · "ivedilikle" anlamı 2 p · karşılaştırmada Ada'nın tepkisi 2 p, Nermin Hanım'ın tepkisi 2 p.</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Kök-ek ve yeni bağlam</span></div>
+      <p>I. "Ada yorgundu ama içinde <b>tarifsiz</b> bir ferahlık vardı."<br>II. "Köşedeki çay ocağının <b>müdavimi</b> olan yaşlı adam, yirmi yıldır her sabah aynı masaya oturduğu için çaycı onun çayını sormadan getirirdi."</p>
+      <div class="alt-soru"><b class="h">a)</b> I. cümledeki koyu kelimenin anlamını, kelimenin yapısından yararlanarak açıklayınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> II. cümledeki koyu kelimenin anlamını tahmin edip ipucunu yazınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>a)</b> tarif (anlatma, tanımlama) + <b>-siz</b> (yokluk eki) → "anlatılamayacak kadar, tanımlanamayan". Ada'nın ferahlığı sözle anlatılamayacak kadar büyüktür.</div></div>
+      <div class="adim"><span class="n">2</span><div><b>b)</b> Müdavim = <b>bir yere sürekli, düzenli olarak giden kimse</b>. İpucu: "yirmi yıldır her sabah aynı masaya oturduğu için" ve çaycının çayı sormadan getirmesi.</div></div>
+      <span class="cevap">a) Anlatılamayacak kadar (tarif + -siz) · b) Bir yerin sürekli gideni; ipucu "yirmi yıldır her sabah"</span>
+      <div class="pl"><b>Puanlama (6 p):</b> a) kök 1 p, ekin görevi 1 p, anlam 1 p · b) anlam 2 p, ipucu 1 p.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 2. T.O.7.8 ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">2</div><div class="ad"><h2>Metnin Derin Anlamına Yönelik Çıkarım</h2><div class="kod">T.O.7.8 · Metnin derin anlamına yönelik üst düzey çıkarım yapabilme</div></div></div>
+
+  <p>Her metnin iki katmanı vardır. <b>Yüzey anlam</b> metinde açıkça yazandır: "Kerem saati saatçiye götürdü." <b>Derin anlam</b> ise yazılmayan ama ipuçlarıyla sezdirilendir: "Saat Kerem için bir eşya değil, dedesinin hatırasıdır." Derin anlamı bulmak için metindeki ipuçlarını kendi bilgi ve deneyiminle birleştirirsin. Buna <b>çıkarım</b> denir.</p>
+
+  <div class="sekil"><svg viewBox="0 0 560 92" width="520">
+    <rect x="4" y="16" width="150" height="56" rx="8" fill="#e8f6ee" stroke="#178a4e" stroke-width="1.4"/>
+    <text x="79" y="38" text-anchor="middle" font-family="Inter" font-size="12" font-weight="700" fill="#0f6638">Metindeki ipucu</text>
+    <text x="79" y="56" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#1d2a24">davranış, söz, ayrıntı</text>
+    <text x="172" y="50" text-anchor="middle" font-family="Inter" font-size="22" font-weight="700" fill="#178a4e">+</text>
+    <rect x="190" y="16" width="150" height="56" rx="8" fill="#eaf2fb" stroke="#2563a8" stroke-width="1.4"/>
+    <text x="265" y="38" text-anchor="middle" font-family="Inter" font-size="12" font-weight="700" fill="#2563a8">Ön bilgin</text>
+    <text x="265" y="56" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#1d2a24">hayat deneyimin</text>
+    <path d="M348 44 H386" stroke="#1d2a24" stroke-width="1.6"/><path d="M386 44 l-8 -5 v10 z" fill="#1d2a24"/>
+    <rect x="394" y="10" width="160" height="68" rx="8" fill="#fff" stroke="#178a4e" stroke-width="2"/>
+    <text x="474" y="36" text-anchor="middle" font-family="Inter" font-size="12.5" font-weight="800" fill="#0f6638">ÇIKARIM</text>
+    <text x="474" y="54" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#1d2a24">yazılmayan ama</text>
+    <text x="474" y="68" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#1d2a24">kanıtlanabilen anlam</text>
+  </svg></div>
+
+  <div class="ikili">
+    <div class="kutu tanim"><span class="et">Üst düzey çıkarım türleri</span>
+      <ul>
+        <li><b>Karakter çıkarımı:</b> davranışından kişinin özelliğini bulmak.</li>
+        <li><b>Neden-sonuç çıkarımı:</b> açıkça söylenmeyen nedeni bulmak.</li>
+        <li><b>Sembol çıkarımı:</b> bir nesnenin neyi temsil ettiğini bulmak.</li>
+        <li><b>İleti (mesaj) çıkarımı:</b> yazarın okura vermek istediği düşünce.</li>
+        <li><b>Söz çıkarımı:</b> bir konuşmanın gerçek anlamını bulmak.</li>
+      </ul></div>
+    <div class="kutu hata"><span class="et">Çıkarım ≠ uydurma</span>
+      <ul>
+        <li>Her çıkarım metindeki <b>bir ipucuna dayanmalıdır</b>.</li>
+        <li>Metinde açıkça yazanı tekrar etmek çıkarım değildir.</li>
+        <li>Metinle çelişen ya da metnin hiç değinmediği bir sonucu yazma.</li>
+        <li>Kalıp: "Metinde '…' denmesinden … anlaşılıyor."</li>
+      </ul></div>
+  </div>
+
+  <div class="okuma"><span class="ob">Okuma metni · Durmuş Saat</span>
+    <p>Kerem, dedesinden kalan saati çekmeceden çıkardığında akrep ile yelkovan yıllardır aynı yerde duruyordu. Saati çarşının en eski saatçisine götürdü. Halil Usta büyüteci gözüne takıp kapağı açtı, içine uzun uzun baktı.</p>
+    <p>— Yeni bir saat almak daha ucuza gelir evlat, dedi. Bunun parçaları artık bulunmuyor.</p>
+    <p>Kerem bir süre sustu. Sonra saati ustanın elinden nazikçe geri aldı.</p>
+    <p>— Ben onu zamanı öğrenmek için istemiyorum, dedi. Dedem her sabah kurardı. Tıkırtısını duyunca evin uyandığını anlardık.</p>
+    <p>Halil Usta büyüteci masaya bıraktı. Raftaki tozlu bir kutudan minicik bir çark çıkardı, avucunda tarttı.</p>
+    <p>— O zaman bu iş para işi değil, dedi. Bir hafta sonra gel.</p>
+    <p>Bir hafta sonra Kerem dükkânın kapısını açtığında içeriden tanıdık bir tıkırtı geliyordu. Ücreti sorduğunda usta başını salladı: "Sen saati her sabah kur, ücreti o olsun."</p>
+    <div class="kaynak">Özgün metin · OYSS Yazılı Koçum</div></div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Yazılı tarzı · Sembol çıkarımı</span></div>
+      <p>Saat, Kerem için neyi temsil etmektedir? Cevabınızı metinden iki kanıtla destekleyiniz.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>Cevap:</b> Saat, Kerem için <b>dedesinin hatırasını ve ailesinin eski günlerini</b> temsil eder; maddi değil manevi bir değeri vardır.</div></div>
+      <div class="adim"><span class="n">2</span><div><b>Kanıt 1:</b> "Ben onu zamanı öğrenmek için istemiyorum." Saati kullanım amacıyla istemediğini söyler. <b>Kanıt 2:</b> "Tıkırtısını duyunca evin uyandığını anlardık." Saatin sesi ona ailesiyle geçen sabahları hatırlatır.</div></div>
+      <span class="cevap">Örnek cevap: Saat dedesinin hatırasıdır. Kerem saati zamanı öğrenmek için istemediğini, tıkırtısıyla evin uyandığını söyler.</span>
+      <div class="pl"><b>Puanlama (6 p):</b> doğru sembol çıkarımı 2 p · her kanıt 2 p (alıntı 1 p + açıklama 1 p). "Saat zamanı gösterir" gibi yüzey cevap 0 p.</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Yazılı tarzı · Karakter çıkarımı</span></div>
+      <p>Halil Usta'nın kişilik özelliklerinden ikisini, davranışlarına dayanarak yazınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>Anlayışlı / duyarlı:</b> Kerem'in saati neden istediğini öğrenince fikrini değiştirir, "O zaman bu iş para işi değil" der. Karşısındakinin duygusunu önemser.</div></div>
+      <div class="adim"><span class="n">2</span><div><b>Cömert / çıkarsız:</b> Ücret almaz, karşılığında yalnızca saatin her sabah kurulmasını ister. <b>Ustalığına güvenen, emeğe saygılı:</b> parça bulunmadığı hâlde tozlu kutudan çark çıkarıp saati onarır.</div></div>
+      <span class="cevap">Örnek cevap: Halil Usta anlayışlıdır, çünkü Kerem'in duygusunu öğrenince "bu iş para işi değil" der. Cömerttir, çünkü ücret almaz.</span>
+      <div class="pl"><b>Puanlama (6 p):</b> her özellik 1 p + davranış kanıtı 2 p. Özellik yazıp kanıt göstermeyen yalnız 2 p alır.</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Söz ve ileti çıkarımı</span></div>
+      <div class="alt-soru"><b class="h">a)</b> "Sen saati her sabah kur, ücreti o olsun." sözüyle usta ne anlatmak istemiştir?</div>
+      <div class="alt-soru"><b class="h">b)</b> Metnin okura verdiği iletiyi (mesajı) bir cümleyle yazınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>a)</b> Usta, onarımın karşılığını parayla değil, saatin yaşatılmasıyla almak ister: Kerem dedesinin alışkanlığını sürdürürse hatıra da yaşamaya devam eder. Bu söz ustanın da hatıranın değerini anladığını gösterir.</div></div>
+      <div class="adim"><span class="n">2</span><div><b>b)</b> <b>Eşyaların manevi değeri, maddi değerinden çok daha büyük olabilir; insanları anlamak, parasal hesaptan daha değerlidir.</b></div></div>
+      <span class="cevap">a) Hatırayı yaşatmak en büyük ödemedir · b) Manevi değer, maddi değerden büyük olabilir.</span>
+      <div class="pl"><b>Puanlama (8 p):</b> a) sözün mecazi anlamı 3 p + metinle bağı 1 p · b) genel, yargı bildiren ileti cümlesi 4 p (yalnız olayı özetleyen cevap 1 p).</div>
+    </div>
+  </div>
+
+  <div class="kutu ipucu"><span class="et">İleti cümlesi nasıl yazılır?</span>
+    <p>İleti, olayın özeti değil, herkese uyan <b>genel bir yargıdır</b>. "Kerem saati tamir ettirdi." özettir; "Hatıralar, eşyaları paha biçilmez kılar." iletidir. Kişi adı kullanma, geniş zamanla yaz ("…dır, … olabilir").</p></div>
+</section>
+
+<!-- ===================== 3. T.O.7.15 ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">3</div><div class="ad"><h2>Bilgilendirici Metinde Anahtar Kelimeler</h2><div class="kod">T.O.7.15 · Bilgilendirici metinde anahtar kelimeleri belirleyebilme</div></div></div>
+
+  <p><b>Bilgilendirici metin</b>, okura bir konu hakkında doğru ve açık bilgi vermek amacıyla yazılır: ansiklopedi maddesi, haber, ders kitabı metni, bilimsel yazı. Nesneldir; terimler, sayılar, başlık ve ara başlıklar içerir. Böyle bir metni anlamanın en kısa yolu <b>anahtar kelimeleri</b> bulmaktır.</p>
+
+  <div class="kutu tanim"><span class="et">Anahtar kelime</span>
+    <p>Metnin <b>konusunu ve ana düşüncesini taşıyan</b>, metinden çıkarıldığında anlamın eksik kaldığı kelime ya da kelime grubudur. Anahtar kelimeler bir araya getirildiğinde metnin iskeleti ortaya çıkar; özet ve not çıkarmak bu iskeletle yapılır.</p></div>
+
+  <div class="ikili">
+    <div class="kutu formul"><span class="et">Anahtar kelimeyi bulmanın 5 yolu</span>
+      <ol style="margin:.2em 0;padding-left:5mm">
+        <li><b>Başlık ve ara başlıklara</b> bak.</li>
+        <li><b>Tekrar eden</b> kelimeleri ve onların eş anlamlılarını işaretle.</li>
+        <li>Koyu, italik yazılan ya da tanımı yapılan <b>terimleri</b> bul.</li>
+        <li>Paragrafların <b>ilk ve son cümlelerini</b> dikkatle oku.</li>
+        <li>"Neyi anlatıyor? Nasıl? Neden?" sorularının cevabındaki kelimeleri seç.</li>
+      </ol></div>
+    <div class="kutu hata"><span class="et">Anahtar kelime DEĞİLDİR</span>
+      <ul>
+        <li>Bağlaç ve ilgeçler: <i>ve, ama, için, gibi</i></li>
+        <li>Herhangi bir metinde olabilecek genel kelimeler: <i>bazen, çok, şey, ilginç</i></li>
+        <li>Yalnız bir kez geçen süsleyici ayrıntılar</li>
+        <li>Metnin konusuyla bağı zayıf örnekler</li>
+      </ul></div>
+  </div>
+
+  <div class="okuma"><span class="ob">Bilgilendirici metin · Arıların Dans Dili</span>
+    <p>Bal arıları, buldukları çiçeklerin yerini kovandaki arkadaşlarına <b>dansla</b> anlatır. Bu iletişim yolunu ayrıntılı olarak inceleyen Avusturyalı bilim insanı Karl von Frisch, çalışmalarıyla 1973'te Nobel Ödülü'nü paylaşmıştır.</p>
+    <p>Besin kaynağı kovana yakınsa işçi arı küçük daireler çizerek <b>dairesel dans</b> yapar. Bu dans "Yakında çiçek var, çevreyi arayın." anlamına gelir. Kaynak uzaktaysa arı <b>salınım dansı</b> yapar: Düz bir çizgi üzerinde karnını sağa sola sallayarak ilerler, sonra bir yandan dönüp başa gelir ve aynı çizgiyi tekrarlar.</p>
+    <p>Salınım dansı iki bilgi taşır. Düz çizginin dikey doğrultuyla yaptığı açı, besin kaynağının <b>güneşe göre yönünü</b> gösterir. Salınımın süresi ise <b>uzaklık</b> hakkında bilgi verir: Salınım ne kadar uzun sürerse kaynak o kadar uzaktadır. Kovandaki diğer arılar dansçının yakınında durarak bu bilgileri alır ve doğrudan çiçeklere uçar.</p>
+    <div class="kaynak">Özgün metin · OYSS Yazılı Koçum</div></div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Yazılı tarzı · Belirleme + gerekçe</span></div>
+      <div class="alt-soru"><b class="h">a)</b> Metnin anahtar kelimelerinden beşini yazınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> Seçtiğiniz kelimelerden ikisinin neden anahtar kelime olduğunu açıklayınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>a)</b> bal arısı · dans · dairesel dans · salınım dansı · yön (güneş) · uzaklık. (Herhangi beşi; "Karl von Frisch" da kabul edilebilir ama konuyu taşıyan kelimeler önceliklidir.)</div></div>
+      <div class="adim"><span class="n">2</span><div><b>b)</b> <b>"Dans"</b> başlıkta geçer ve metin boyunca tekrar eder; metnin konusu budur. <b>"Salınım dansı"</b> koyu yazılmış bir terimdir ve üçüncü paragrafın tamamı onun taşıdığı bilgileri anlatır; çıkarılırsa metnin ana bilgisi kaybolur.</div></div>
+      <span class="cevap">Örnek cevap: bal arısı, dans, dairesel dans, salınım dansı, uzaklık · "Dans" başlıkta ve her paragrafta geçer…</span>
+      <div class="pl"><b>Puanlama (8 p):</b> a) her doğru kelime 1 p (5 p) · b) iki gerekçeden biri 2 p, diğeri 1 p ("çok geçiyor" tek başına 1 p; tekrar + konuyla bağ birlikte tam puan).</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Yazılı tarzı · Kavram haritası</span></div>
+      <p>Aşağıdaki kavram haritasında boş bırakılan yerleri metindeki anahtar kelimelerle doldurunuz (cevaplar çözümdedir).</p>
+      <div class="sekil"><svg viewBox="0 0 560 150" width="520">
+        <rect x="200" y="6" width="160" height="30" rx="6" fill="#e8f6ee" stroke="#178a4e" stroke-width="1.6"/>
+        <text x="280" y="26" text-anchor="middle" font-family="Inter" font-size="12" font-weight="700" fill="#0f6638">Arıların dans dili</text>
+        <path d="M250 36 L120 62 M310 36 L430 62" stroke="#1d2a24" stroke-width="1.3"/>
+        <rect x="30" y="62" width="180" height="30" rx="6" fill="#fff" stroke="#2563a8" stroke-width="1.4"/>
+        <text x="120" y="82" text-anchor="middle" font-family="Inter" font-size="11.5" fill="#2563a8" font-weight="700">(1) ………………</text>
+        <rect x="340" y="62" width="180" height="30" rx="6" fill="#fff" stroke="#2563a8" stroke-width="1.4"/>
+        <text x="430" y="82" text-anchor="middle" font-family="Inter" font-size="11.5" fill="#2563a8" font-weight="700">(2) ………………</text>
+        <path d="M120 92 V110 M400 92 L360 110 M460 92 L500 110" stroke="#1d2a24" stroke-width="1.3"/>
+        <rect x="40" y="110" width="160" height="30" rx="6" fill="#f4fbf7" stroke="#178a4e"/>
+        <text x="120" y="130" text-anchor="middle" font-family="Inter" font-size="11" fill="#1d2a24">kaynak yakında</text>
+        <rect x="282" y="110" width="130" height="30" rx="6" fill="#f4fbf7" stroke="#178a4e"/>
+        <text x="347" y="130" text-anchor="middle" font-family="Inter" font-size="11" fill="#1d2a24">açı → (3) …………</text>
+        <rect x="422" y="110" width="134" height="30" rx="6" fill="#f4fbf7" stroke="#178a4e"/>
+        <text x="489" y="130" text-anchor="middle" font-family="Inter" font-size="11" fill="#1d2a24">süre → (4) …………</text>
+      </svg></div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>(1) dairesel dans · (2) salınım dansı · (3) yön (güneşe göre) · (4) uzaklık. Harita, metnin bütün bilgisini dört anahtar kelimeyle özetler.</div></div>
+      <div class="pl"><b>Puanlama (4 p):</b> her kutu 1 p.</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Anahtar kelimelerle özet</span></div>
+      <p>Metindeki anahtar kelimeleri kullanarak metni en fazla iki cümleyle özetleyiniz. Kullandığınız anahtar kelimelerin altını çiziniz.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>Örnek özet: <u>Bal arıları</u> çiçeklerin yerini <u>dansla</u> anlatır; kaynak yakınsa <u>dairesel dans</u>, uzaksa <u>salınım dansı</u> yaparlar. Salınım dansındaki açı kaynağın güneşe göre <u>yönünü</u>, salınımın süresi ise <u>uzaklığını</u> gösterir.</div></div>
+      <div class="pl"><b>Puanlama (6 p):</b> en az 4 anahtar kelime 2 p · iki dans türü doğru 2 p · yön ve uzaklık bilgisi 2 p. Özette ayrıntı (Nobel yılı) olması puan kazandırmaz; iki cümleyi aşan özetten 1 p düşülür.</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Yazılı tarzı · Eleme</span></div>
+      <p>Bir öğrenci metnin anahtar kelimeleri olarak şunları yazmış: <i>dans, bazen, kovan, salınım dansı, ilginç, güneş</i>. Bunlardan hangileri anahtar kelime olamaz? Nedenini açıklayınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>"bazen"</b> ve <b>"ilginç"</b> anahtar kelime olamaz: Her metinde kullanılabilecek genel kelimelerdir, metnin konusu hakkında bilgi taşımazlar (üstelik "ilginç" metinde hiç geçmez, yoruma dayanır). "Kovan" ve "güneş" konuyla bağlantılıdır; "güneş" yön bilgisinin dayanağı olduğu için anahtar sayılır.</div></div>
+      <span class="cevap">bazen, ilginç · konuya özgü bilgi taşımazlar</span>
+      <div class="pl"><b>Puanlama (4 p):</b> iki kelime 1'er p · gerekçe 2 p.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 4. T.O.7.18 ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">4</div><div class="ad"><h2>Düşünceyi Geliştirme Yolları</h2><div class="kod">T.O.7.18 · Bilgilendirici metinde düşünceyi geliştirme yollarını belirleyebilme</div></div></div>
+
+  <p>"Ağaçlar kenti serinletir." yalnızca bir iddiadır. Yazar okuru inandırmak için düşünceyi <b>geliştirir</b>: tanım yapar, örnek verir, karşılaştırır, sayı kullanır, uzman sözü aktarır. Bunlara <b>düşünceyi geliştirme yolları</b> denir. Yazılıda yolu bulup <b>gerekçesini</b> yazman istenir.</p>
+
+  <table class="tam sol">
+    <tr><th style="width:19%">Yol</th><th style="width:27%">Nasıl tanırım? (işaretler)</th><th>Örnek cümle</th></tr>
+    <tr><td><b>Tanımlama</b></td><td>"… denir, … demektir, … -dır" yapısıyla bir kavram açıklanır.</td><td>Erozyon, toprağın rüzgâr ve su etkisiyle aşınıp taşınmasıdır.</td></tr>
+    <tr><td><b>Örneklendirme</b></td><td>"örneğin, mesela, … gibi"; somut bir durum gösterilir.</td><td>Bazı hayvanlar kışı uykuda geçirir; örneğin boz ayılar inlerine çekilir.</td></tr>
+    <tr><td><b>Karşılaştırma</b></td><td>İki varlığın benzer/farklı yönleri; "-e göre, daha, oysa, ise, gibi".</td><td>Kuyruklu yıldız buzdan ve tozdan oluşur; göktaşı ise çoğunlukla kaya ve metaldir.</td></tr>
+    <tr><td><b>Tanık gösterme</b></td><td>Bir uzmanın, ünlü birinin ya da kaynağın sözü aktarılır; tırnak, "… der/belirtir".</td><td>Atatürk'ün dediği gibi "Hayatta en hakiki mürşit ilimdir, fendir."</td></tr>
+    <tr><td><b>Sayısal verilerden yararlanma</b></td><td>Sayı, oran, yüzde, istatistik kullanılır.</td><td>Ankete katılan 200 öğrencinin 150'si (%75) her gün kitap okuyor.</td></tr>
+    <tr><td><b>Benzetme</b></td><td>Bilinmeyen bir şey bilinen bir şeye benzetilerek açıklanır.</td><td>Kalp, vücuda kan pompalayan bir motor gibi çalışır.</td></tr>
+  </table>
+
+  <div class="ikili">
+    <div class="kutu dikkat"><span class="et">Karıştırılanlar</span>
+      <ul>
+        <li><b>Karşılaştırma ↔ benzetme:</b> Karşılaştırmada iki şeyin gerçek özellikleri ölçülür (daha sıcak, daha büyük). Benzetmede açıklamak için bir şey başka bir şeye <i>benzetilir</i> (motor gibi).</li>
+        <li><b>Tanık gösterme ↔ örneklendirme:</b> Birinin <i>sözü</i> aktarılıyorsa tanık göstermedir; bir <i>olay ya da varlık</i> gösteriliyorsa örneklendirmedir.</li>
+        <li>Bir cümlede birden fazla yol olabilir: "Asfalt 52 °C, çimen 31 °C" hem sayısal veri hem karşılaştırmadır.</li>
+      </ul></div>
+    <div class="kutu ipucu"><span class="et">Her yolun okura katkısı</span>
+      <ul>
+        <li><b>Tanım:</b> kavramı netleştirir.</li>
+        <li><b>Örnek:</b> soyut düşünceyi somutlaştırır.</li>
+        <li><b>Karşılaştırma:</b> farkı belirgin kılar.</li>
+        <li><b>Tanık:</b> düşünceyi güvenilir kılar.</li>
+        <li><b>Sayısal veri:</b> nesnellik ve inandırıcılık katar.</li>
+        <li><b>Benzetme:</b> zor konuyu kolay anlaşılır yapar.</li>
+      </ul></div>
+  </div>
+
+  <div class="okuma"><span class="ob">Bilgilendirici metin · Uyku: Beynin Gece Mesaisi</span>
+    <p class="ni"><b>(1)</b> Uyku, vücudun ve beynin dinlendiği, bilincin geçici olarak azaldığı doğal bir dinlenme hâlidir. <b>(2)</b> Ancak uyurken beyin tamamen durmaz; gün içinde öğrendiklerimizi düzenler ve kalıcı hâle getirir. <b>(3)</b> Beyin bu açıdan, gün boyu masaya yığılan kâğıtları gece sessizce dosyalayan titiz bir kâtip gibidir. <b>(4)</b> Örneğin akşam ezberlenen bir şiirin dizeleri, iyi bir uykudan sonra sabah çok daha kolay hatırlanır. <b>(5)</b> Az uyuyan bir öğrenci ise ertesi gün derse odaklanmakta zorlanır, öğrendiğini çabuk unutur. <b>(6)</b> Bir okulda yapılan ankette, gece en az 9 saat uyuyan öğrencilerin %80'i derste dikkatini toplayabildiğini söylerken bu oran 7 saatten az uyuyanlarda %35'te kalmıştır. <b>(7)</b> Okulun rehber öğretmeni de "Uykudan çalınan saat, ertesi günün dersinden çalınmış olur." diyerek bu sonuca dikkat çekmiştir.</p>
+    <div class="kaynak">Özgün metin; anket verileri örnek amaçlıdır · OYSS Yazılı Koçum</div></div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Yazılı tarzı · Belirleme + gerekçe</span></div>
+      <p>Metindeki numaralı cümlelerden 1, 3, 4 ve 7'de hangi düşünceyi geliştirme yolunun kullanıldığını gerekçesiyle yazınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>(1) Tanımlama:</b> "Uyku … doğal bir dinlenme hâlidir." Uykunun ne olduğu açıklanıyor.</div></div>
+      <div class="adim"><span class="n">2</span><div><b>(3) Benzetme:</b> Beyin, kâğıtları dosyalayan bir kâtibe "gibi" edatıyla benzetiliyor; zor bir süreç tanıdık bir görüntüyle açıklanıyor.</div></div>
+      <div class="adim"><span class="n">3</span><div><b>(4) Örneklendirme:</b> "Örneğin" ile akşam ezberlenen şiir somut bir durum olarak veriliyor.</div></div>
+      <div class="adim"><span class="n">4</span><div><b>(7) Tanık gösterme:</b> Rehber öğretmenin sözü tırnak içinde aktarılıyor; düşünce güvenilir bir kişiye dayandırılıyor.</div></div>
+      <span class="cevap">1 tanımlama · 3 benzetme · 4 örneklendirme · 7 tanık gösterme</span>
+      <div class="pl"><b>Puanlama (8 p):</b> her cümle 2 p = yol 1 p + gerekçe 1 p. Gerekçesiz doğru yol yalnız 1 p alır.</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Yazılı tarzı · Sayısal veri yorumlama</span></div>
+      <div class="alt-soru"><b class="h">a)</b> 6. cümlede hangi iki yol birlikte kullanılmıştır?</div>
+      <div class="alt-soru"><b class="h">b)</b> İki grup arasındaki fark kaç puandır? Bu verinin metnin ana düşüncesine katkısını açıklayınız.</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>a)</b> <b>Sayısal verilerden yararlanma</b> (%80, %35, 9 saat, 7 saat) ve <b>karşılaştırma</b> (iyi uyuyanlar ile az uyuyanlar karşılaştırılıyor; "… iken" yapısı).</div></div>
+      <div class="adim"><span class="n">2</span><div><b>b)</b> <span class="m">80 − 35 = 45</span> puanlık fark vardır. Bu veri, "yeterli uyku öğrenmeyi ve dikkati destekler" düşüncesini somut ve ölçülebilir biçimde kanıtlar; okura yalnız iddia değil, sonuç sunarak inandırıcılığı artırır.</div></div>
+      <span class="cevap">a) Sayısal veri + karşılaştırma · b) 45 puan; düşünceyi nesnel olarak kanıtlar</span>
+      <div class="pl"><b>Puanlama (6 p):</b> a) iki yol 1'er p · b) işlem ve sonuç 2 p, katkının açıklanması 2 p.</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Üretme</span></div>
+      <p>"Düzenli spor yapmak sağlığı korur." düşüncesini <b>örneklendirme</b> ve <b>karşılaştırma</b> yollarıyla geliştiren birer cümle yazınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>Örneklendirme:</b> Örneğin her gün yarım saat yürüyen biri merdivenleri nefes nefese kalmadan çıkabilir.</div></div>
+      <div class="adim"><span class="n">2</span><div><b>Karşılaştırma:</b> Düzenli spor yapan bir öğrenci, günün çoğunu oturarak geçiren arkadaşına göre beden eğitimi dersinde daha az yorulur.</div></div>
+      <div class="pl"><b>Puanlama (4 p):</b> her cümle 2 p = istenen yolun doğru kullanımı 1 p + düşünceyle ilgili olması 1 p.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 5. T.O.7.19 ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">5</div><div class="ad"><h2>Söz Sanatları</h2><div class="kod">T.O.7.19 · Metindeki söz sanatlarını belirleyebilme</div></div></div>
+
+  <p>Söz sanatları, anlatımı etkili ve akılda kalıcı yapmak için kelimelerin gerçek anlamları dışında kullanılmasıdır. Yazılıda sanatı <b>bulman</b>, <b>adlandırman</b> ve <b>gerekçesini yazman</b> beklenir.</p>
+
+  <div class="kutu tanim"><span class="et">1 · Benzetme (teşbih)</span>
+    <p>Aralarında ortak özellik bulunan iki varlıktan zayıf olanı, o özellikte güçlü olana benzetmektir. Benzetmenin dört öğesi vardır:</p>
+    <table class="tam sol mini" style="margin:1mm 0">
+      <tr><th>Öğe</th><th>Açıklama</th><th>"Kar, pamuk <b>gibi</b> yumuşak yağıyordu."</th></tr>
+      <tr><td><b>Benzeyen</b></td><td>Özelliği zayıf olan, benzetilen şey</td><td>kar</td></tr>
+      <tr><td><b>Kendisine benzetilen</b></td><td>Özelliği güçlü olan</td><td>pamuk</td></tr>
+      <tr><td><b>Benzetme yönü</b></td><td>Ortak özellik</td><td>yumuşaklık</td></tr>
+      <tr><td><b>Benzetme edatı</b></td><td>gibi, kadar, sanki, tıpkı, misali, -ce</td><td>gibi</td></tr>
+    </table>
+    <p>Benzeyen ile kendisine benzetilen mutlaka bulunur; yön ve edat söylenmeyebilir: "Annem bir melektir." (benzeyen: annem, benzetilen: melek)</p></div>
+
+  <div class="ikili">
+    <div class="kutu tanim"><span class="et">2 · Kişileştirme (teşhis)</span>
+      <p>İnsan dışındaki varlıklara (hayvan, bitki, eşya, doğa olayı, kavram) <b>insana özgü özellikler</b> vermektir: düşünmek, ağlamak, gülmek, beklemek, kırılmak, sabretmek.</p>
+      <p class="mini">"Yaşlı çınar, gelip geçenlere hüzünle bakıyordu."</p></div>
+    <div class="kutu tanim"><span class="et">3 · Konuşturma (intak)</span>
+      <p>İnsan dışındaki varlıkları <b>konuşturmaktır</b>. Konuşan varlığa insan özelliği verildiği için <b>her konuşturmada kişileştirme de vardır</b>; tersi her zaman doğru değildir.</p>
+      <p class="mini">"Dere, taşlara 'Yol verin, denize geç kalıyorum.' dedi."</p></div>
+  </div>
+  <div class="ikili">
+    <div class="kutu tanim"><span class="et">4 · Abartma (mübalağa)</span>
+      <p>Bir durumu, olayı ya da özelliği olduğundan çok büyük ya da çok küçük göstermektir.</p>
+      <p class="mini">"Seni bekleye bekleye yollarda bin yıl eskidim." · "Bir damla suda boğuldu."</p></div>
+    <div class="kutu ipucu"><span class="et">Yanında tanı: karşıtlık</span>
+      <p>Anlamca zıt kavramları bir arada kullanarak anlatımı güçlendirmek (karşıtlık, tezat): "Dışı gülüyordu, içi ağlıyordu." </p></div>
+  </div>
+
+  <div class="okuma"><span class="ob">Şiir · Kasabada Sabah</span>
+    <div class="siir">
+      <span>1</span>Rüzgâr pencereme vurdu sabahın erken saatinde,<br>
+      <span>2</span>"Kalk," dedi, "dağlar seni çoktan bekliyor."<br>
+      <span>3</span>Gökyüzü engin bir deniz gibi mavi,<br>
+      <span>4</span>Bulutlar beyaz yelkenler sanki, salınıyor.<br>
+      <span>5</span>Yaşlı köprü sırtında taşır kasabayı,<br>
+      <span>6</span>Bin yıldır yorulmaz, bir gün olsun şikâyet etmez;<br>
+      <span>7</span>Ben bu sabahı kalbime öyle bir yerleştirdim ki<br>
+      <span>8</span>Dünyanın bütün denizleri sığsa yine de yetmez.</div>
+    <div class="kaynak">Özgün şiir · OYSS Yazılı Koçum</div></div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Yazılı tarzı · Benzetme öğeleri</span></div>
+      <p>Şiirin 3. dizesindeki benzetmenin öğelerini yazınız. 4. dizede başka bir benzetme var mıdır? Gerekçesini yazınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div>3. dize: benzeyen <b>gökyüzü</b> · kendisine benzetilen <b>deniz</b> · benzetme yönü <b>maviliği (ve enginliği)</b> · edat <b>gibi</b>.</div></div>
+      <div class="adim"><span class="n">2</span><div>Evet. 4. dizede <b>bulutlar</b> (benzeyen) <b>beyaz yelkenlere</b> (benzetilen) "sanki" edatıyla benzetilmiştir; ortak yön beyazlık ve süzülerek hareket etmedir.</div></div>
+      <span class="cevap">Gökyüzü · deniz · mavilik · gibi — 4. dize: bulutlar → yelkenler (sanki)</span>
+      <div class="pl"><b>Puanlama (6 p):</b> 3. dizede dört öğe 1'er p · 4. dizedeki benzetmeyi bulma 1 p + gerekçe (iki öğe + edat) 1 p.</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Yazılı tarzı · Kişileştirme ve konuşturma</span></div>
+      <div class="alt-soru"><b class="h">a)</b> 1. ve 2. dizelerde hangi söz sanatları vardır? Gerekçesiyle yazınız.</div>
+      <div class="alt-soru"><b class="h">b)</b> 5. ve 6. dizelerdeki kişileştirmeyi gösteriniz. Bu dizelerde konuşturma var mıdır?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>a)</b> <b>Konuşturma:</b> Rüzgâr "Kalk," diyerek konuşturulmuştur. <b>Kişileştirme:</b> Konuşmak insana özgü olduğu için rüzgâra insan özelliği verilmiştir; ayrıca "dağlar seni bekliyor" ifadesinde dağlar beklemek eylemiyle kişileştirilmiştir.</div></div>
+      <div class="adim"><span class="n">2</span><div><b>b)</b> Köprünün "yorulmaz, şikâyet etmez" denerek sabırlı bir insan gibi gösterilmesi kişileştirmedir. Köprü konuşmadığı için <b>konuşturma yoktur</b>.</div></div>
+      <span class="cevap">a) Konuşturma + kişileştirme (rüzgâr, dağlar) · b) Kişileştirme var, konuşturma yok</span>
+      <div class="pl"><b>Puanlama (6 p):</b> a) iki sanat 1'er p + gerekçeler 2 p · b) kişileştirme kanıtı 1 p · konuşturma olmadığını belirtme 1 p.</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Abartma</span></div>
+      <p>Şiirin hangi dizelerinde abartma sanatı vardır? Dizelerden kanıt göstererek açıklayınız ve abartmanın şiire katkısını yazınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>6. dize:</b> "Bin yıldır yorulmaz" köprünün yaşı ve dayanıklılığı olduğundan çok büyük gösterilmiştir.</div></div>
+      <div class="adim"><span class="n">2</span><div><b>7–8. dizeler:</b> Sabaha duyulan sevginin "dünyanın bütün denizleri sığsa yine de yetmez" denecek kadar büyük gösterilmesi abartmadır.</div></div>
+      <div class="adim"><span class="n">3</span><div><b>Katkı:</b> Şairin duygusunu güçlü ve etkileyici biçimde aktarır; okurda sabaha duyulan hayranlığın büyüklüğünü hissettirir.</div></div>
+      <div class="pl"><b>Puanlama (6 p):</b> iki yer 2'şer p (dize 1 + açıklama 1) · katkı 2 p.</div>
+    </div>
+  </div>
+
+  </section>
+
+<!-- ===================== 6. T.O.7.20 ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">6</div><div class="ad"><h2>İkna Etme Teknikleri</h2><div class="kod">T.O.7.20 · Metinde kullanılan ikna etme tekniklerini belirleyebilme</div></div></div>
+
+  <p>Reklam, kampanya afişi, okul meclisi konuşması ya da köşe yazısı seni bir düşünceyi kabul etmeye veya bir şey yapmaya yönlendirir. Bunun için <b>ikna etme teknikleri</b> kullanılır. Bu teknikleri tanıyan okur, abartılı ve yanıltıcı metinleri de fark eder.</p>
+
+  <table class="tam sol">
+    <tr><th style="width:24%">Teknik</th><th style="width:31%">Ne yapar?</th><th>Örnek</th></tr>
+    <tr><td><b>Kanıt / sayısal veri sunma</b></td><td>Mantığa seslenir; iddiayı ölçülebilir bilgiyle destekler.</td><td>"Ankete katılan 300 kişiden 240'ı bu öneriyi destekliyor."</td></tr>
+    <tr><td><b>Uzman görüşüne (güvenilir kaynağa) dayanma</b></td><td>Okur, konuyu bilen kişiye güvenir.</td><td>"Diş hekimleri günde iki kez fırçalamayı öneriyor."</td></tr>
+    <tr><td><b>Duygulara seslenme</b></td><td>Acıma, sevgi, korku, gurur, merak gibi duyguları harekete geçirir.</td><td>"Sokaktaki o minik kedi, bu kış senin bir kap mamana muhtaç."</td></tr>
+    <tr><td><b>Örnek olay / deneyim anlatma</b></td><td>Gerçek bir yaşantıyla düşünceyi somutlaştırır.</td><td>"Geçen yıl bisiklet kaskı bir arkadaşımızı ciddi bir yaralanmadan korudu."</td></tr>
+    <tr><td><b>Karşılaştırma (önce–sonra)</b></td><td>Önerinin farkını iki durumu yan yana koyarak gösterir.</td><td>"Geri dönüşümden önce bahçemiz çöp doluydu; şimdi tertemiz."</td></tr>
+    <tr><td><b>Tekrar ve slogan</b></td><td>Kısa, akılda kalan söz tekrar edilerek etki artırılır.</td><td>"Az tüket, çok düşün; az tüket, geleceği koru!"</td></tr>
+    <tr><td><b>Okura seslenme ve soru sorma</b></td><td>"Sen" diye hitap eder, düşündüren sorular sorar.</td><td>"Bir gün içmeye su bulamazsan ne yaparsın?"</td></tr>
+    <tr><td><b>Çoğunluğa uyma</b></td><td>"Herkes yapıyor" duygusuyla katılımı teşvik eder.</td><td>"Okuldaki her üç öğrenciden ikisi kampanyaya katıldı bile!"</td></tr>
+  </table>
+
+  <div class="kutu dikkat"><span class="et">Eleştirel okur gözü: ikna mı, kandırma mı?</span>
+    <p>Etkili ikna <b>doğru ve kaynağı belli</b> bilgiye dayanır. Şunlar dikkat ister: kaynağı belirtilmeyen sayılar ("uzmanlar diyor ki" ama hangi uzman?), gerçekleşmesi imkânsız vaatler ("bir haftada dahi olun"), yalnızca korkutmaya dayanan anlatım. Yazılıda "Bu metne hangi açıdan güvenmezsiniz?" diye sorulabilir.</p></div>
+
+  <div class="okuma"><span class="ob">İkna edici metin · Musluğu Kapat, Geleceği Aç!</span>
+    <p class="ni"><b>(1)</b> Sevgili arkadaşlar, dişlerinizi fırçalarken musluğu açık bırakıyor musunuz? <b>(2)</b> Belki "Birkaç bardak sudan ne olur?" diyorsunuz. <b>(3)</b> Oysa geçen hafta okulumuzda yaptığımız ölçümde, fırçalama boyunca açık kalan bir musluktan iki dakikada yaklaşık 12 litre su aktığını gördük; musluğu kapatan arkadaşımız ise yalnızca yarım litre kullandı. <b>(4)</b> Su yönetimi alanında çalışan uzmanlar da küçük alışkanlıkların büyük tasarruf sağladığını vurguluyor. <b>(5)</b> Bir düşünün: Bugün boşa akan her damla, yarın kurumuş bir derenin, susuz kalmış bir tarlanın hikâyesi olabilir. <b>(6)</b> Okulumuzdaki sınıfların yarısı "Damla Takipçisi" kampanyamıza katıldı bile; sıra sizin sınıfınızda! <b>(7)</b> Unutmayın: Musluğu kapat, geleceği aç!</p>
+    <div class="kaynak">Özgün metin; ölçüm verisi örnek amaçlıdır · OYSS Yazılı Koçum</div></div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Yazılı tarzı · Belirleme + kanıt</span></div>
+      <p>Metinde kullanılan ikna etme tekniklerinden dördünü, ilgili cümle numarasını göstererek yazınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>(1) Okura seslenme / soru sorma:</b> "Sevgili arkadaşlar, … açık bırakıyor musunuz?"</div></div>
+      <div class="adim"><span class="n">2</span><div><b>(3) Sayısal veri + karşılaştırma:</b> 12 litre ile yarım litre karşılaştırılıyor.</div></div>
+      <div class="adim"><span class="n">3</span><div><b>(4) Uzman görüşüne dayanma:</b> "Su yönetimi alanında çalışan uzmanlar da … vurguluyor."</div></div>
+      <div class="adim"><span class="n">4</span><div><b>(5) Duygulara seslenme:</b> kurumuş dere, susuz tarla görüntüsüyle okurda üzüntü ve kaygı uyandırılıyor. Ayrıca <b>(6) çoğunluğa uyma</b>, <b>(7) slogan</b> da kabul edilir.</div></div>
+      <span class="cevap">Soru sorma (1) · sayısal veri (3) · uzman görüşü (4) · duygulara seslenme (5) · çoğunluğa uyma (6) · slogan (7)</span>
+      <div class="pl"><b>Puanlama (8 p):</b> her teknik 2 p = teknik adı 1 p + doğru cümle/kanıt 1 p.</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Yazılı tarzı · Veri + eleştirel okuma</span></div>
+      <div class="alt-soru"><b class="h">a)</b> 3. cümledeki verilere göre musluğu kapatan öğrenci, açık bırakana göre kaç litre daha az su kullanmıştır? Bu bilgi okuru nasıl etkiler?</div>
+      <div class="alt-soru"><b class="h">b)</b> 4. cümlenin ikna gücü nasıl artırılabilir?</div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>a)</b> <span class="m">12 − 0,5 = 11,5</span> litre. Fark çok büyük ve somut olduğu için okur, "küçük bir alışkanlığın" aslında ciddi bir israf olduğuna mantık yoluyla ikna olur.</div></div>
+      <div class="adim"><span class="n">2</span><div><b>b)</b> Uzmanın <b>adı ya da kurumu</b> belirtilmeli, sözü tırnak içinde aktarılmalı; kaynağı belirsiz "uzmanlar" ifadesi güveni zayıflatır.</div></div>
+      <span class="cevap">a) 11,5 L; mantığa seslenir · b) Uzmanın adı/kurumu ve sözü eklenmeli</span>
+      <div class="pl"><b>Puanlama (6 p):</b> a) işlem-sonuç 2 p + etkisi 1 p · b) kaynak belirtme önerisi 2 p + gerekçe 1 p.</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Reklamı değerlendirme</span></div>
+      <p>"<i>YıldızZeka</i> bilgi kartlarıyla tek gecede bütün dersleri öğren! Ünlü bir şarkıcı da kullanıyor. Hemen al, sınıfın birincisi ol!"<br>Bu reklamda hangi teknikler kullanılmıştır? Reklama neden temkinli yaklaşmalıyız?</p>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>Teknikler:</b> ünlü birine dayanma ("Ünlü bir şarkıcı da kullanıyor"), okura doğrudan seslenme ve kışkırtıcı vaat ("Hemen al, sınıfın birincisi ol!").</div></div>
+      <div class="adim"><span class="n">2</span><div><b>Temkin nedeni:</b> "Tek gecede bütün dersleri öğrenmek" gerçekçi olmayan, abartılı bir vaattir. Şarkıcı eğitimde <b>uzman değildir</b>; reklam kanıt sunmuyor.</div></div>
+      <div class="pl"><b>Puanlama (6 p):</b> iki teknik 1'er p · abartılı vaadi fark etme 2 p · ünlünün uzman olmadığını belirtme 2 p.</div>
+    </div>
+  </div>
+
+  </section>
+
+<!-- ===================== 7. T.Y.7.1 ===================== -->
+<section class="konu">
+  <div class="konu-bas"><div class="no">7</div><div class="ad"><h2>Yazma Sürecini Yönetme</h2><div class="kod">T.Y.7.1 · Yazma sürecini yönetebilme (planlama, taslak, düzeltme, son okuma)</div></div></div>
+
+  <p>İyi bir yazı ilk denemede ortaya çıkmaz. Yazarlar önce plan yapar, sonra hızlıca bir taslak yazar, ardından taslağı okuyup düzeltir ve en sonunda dikkatle son okumayı yapar. Bu adımlara <b>yazma süreci</b> denir. Yazılının en yüksek puanlı (büyük olasılıkla 24 puanlık) sorusu bu çıktıdan gelir. Sınavda 40 dakikan olduğu için süreci kısa ama eksiksiz yaşaman gerekir.</p>
+
+  <div class="sekil"><svg viewBox="0 0 600 120" width="560">
+    <g font-family="Inter" text-anchor="middle">
+      <rect x="4" y="22" width="126" height="56" rx="9" fill="#e8f6ee" stroke="#178a4e" stroke-width="1.6"/>
+      <text x="67" y="45" font-size="12.5" font-weight="800" fill="#0f6638">1 · Planlama</text>
+      <text x="67" y="63" font-size="10" fill="#1d2a24">konu · amaç · okur · plan</text>
+      <rect x="156" y="22" width="126" height="56" rx="9" fill="#e8f6ee" stroke="#178a4e" stroke-width="1.6"/>
+      <text x="219" y="45" font-size="12.5" font-weight="800" fill="#0f6638">2 · Taslak</text>
+      <text x="219" y="63" font-size="10" fill="#1d2a24">giriş · gelişme · sonuç</text>
+      <rect x="308" y="22" width="136" height="56" rx="9" fill="#e8f6ee" stroke="#178a4e" stroke-width="1.6"/>
+      <text x="376" y="45" font-size="12.5" font-weight="800" fill="#0f6638">3 · Düzeltme</text>
+      <text x="376" y="63" font-size="10" fill="#1d2a24">içerik · anlatım · dil</text>
+      <rect x="470" y="22" width="126" height="56" rx="9" fill="#fff" stroke="#178a4e" stroke-width="2"/>
+      <text x="533" y="45" font-size="12.5" font-weight="800" fill="#0f6638">4 · Son okuma</text>
+      <text x="533" y="63" font-size="10" fill="#1d2a24">yazım · noktalama</text>
+      <path d="M130 50 H150" stroke="#1d2a24" stroke-width="1.6"/><path d="M154 50 l-7 -4.5 v9 z" fill="#1d2a24"/>
+      <path d="M282 50 H302" stroke="#1d2a24" stroke-width="1.6"/><path d="M306 50 l-7 -4.5 v9 z" fill="#1d2a24"/>
+      <path d="M444 50 H464" stroke="#1d2a24" stroke-width="1.6"/><path d="M468 50 l-7 -4.5 v9 z" fill="#1d2a24"/>
+      <path d="M376 78 C376 108 219 108 219 82" fill="none" stroke="#2563a8" stroke-width="1.4" stroke-dasharray="4 3"/><path d="M219 80 l-4.5 8 h9 z" fill="#2563a8"/>
+      <text x="298" y="114" font-size="10" fill="#2563a8">gerekirse taslağa geri dön</text>
+      <text x="300" y="13" font-size="10" fill="#5b6b63">40 dakikalık sınavda yazma sorusu için önerilen süre: plan 3 dk · taslak/yazım 10 dk · düzeltme ve son okuma 2 dk</text>
+    </g>
+  </svg></div>
+
+  <h3>1. Planlama: yazmadan önce düşün</h3>
+  <div class="ikili">
+    <div class="kutu formul"><span class="et">Planlama soruları</span>
+      <ul>
+        <li><b>Konu:</b> Neyi yazacağım? Konuyu daralt ("Teknoloji" değil, "Ekran süresini dengelemek").</li>
+        <li><b>Amaç:</b> Bilgi mi vereceğim, ikna mı edeceğim, bir olay mı anlatacağım, betimleme mi yapacağım?</li>
+        <li><b>Hedef okur:</b> Kim okuyacak? (sınıf arkadaşlarım, okul bülteni, bir yetkili)</li>
+        <li><b>Metin türü:</b> deneme, mektup, hikâye, haber, bilgilendirici yazı…</li>
+        <li><b>Ana fikir:</b> Okurun aklında kalmasını istediğim tek cümle.</li>
+        <li><b>Yardımcı fikirler:</b> Ana fikri destekleyen 2–3 düşünce.</li>
+      </ul></div>
+    <div class="kutu tanim"><span class="et">Plan iskeleti (3 paragraf)</span>
+      <ul>
+        <li><b>Giriş (1 paragraf):</b> konuyu tanıt, dikkat çek (soru, kısa bir olay, çarpıcı bilgi); ana fikri sezdir.</li>
+        <li><b>Gelişme (1–2 paragraf):</b> her paragrafta bir yardımcı fikir; örnek, karşılaştırma, tanık, sayısal veri gibi düşünceyi geliştirme yolları kullan.</li>
+        <li><b>Sonuç (1 paragraf):</b> ana fikri pekiştir, bir öneri ya da çağrıyla bitir.</li>
+      </ul>
+      <p class="mini">Planı kâğıdın kenarına anahtar kelimelerle yaz.</p></div>
+  </div>
+
+  <h3>2. Taslak: akışı kesmeden yaz</h3>
+  <p>Planındaki sırayı izleyerek, akışı kesmeden yaz. Her paragrafı yeni satırda, girintiyle başlat. Paragraflar arasında <b>geçiş ifadeleri</b> kullan: <i>Öncelikle, bunun yanında, örneğin, öte yandan, bu nedenle, sonuç olarak.</i></p>
+
+  <h3>3. Düzeltme: okurun gözüyle oku</h3>
+  <table class="tam sol">
+    <tr><th style="width:22%">Kontrol alanı</th><th>Kendine sor</th></tr>
+    <tr><td><b>İçerik</b></td><td>Ana fikir açık mı? Konu dışına çıkan cümle var mı? Her yardımcı fikir desteklendi mi?</td></tr>
+    <tr><td><b>Düzen</b></td><td>Giriş-gelişme-sonuç var mı? Paragraflar mantıklı sırada mı? Geçişler akıcı mı?</td></tr>
+    <tr><td><b>Anlatım</b></td><td>Aynı kelimeyi gereksiz tekrar ettim mi? Cümleler anlaşılır mı? Gereksiz söz var mı (anlatım bozukluğu)?</td></tr>
+    <tr><td><b>Yazım-noktalama</b></td><td>Bağlaç olan "de/da", "ki", soru eki "mi" ayrı mı? Özel adlar büyük mü? Cümle sonu noktası, virgül, kesme işareti doğru mu?</td></tr>
+  </table>
+
+  <h3>4. Son okuma ve başlık</h3>
+  <p>Yazıyı baştan sona bir kez daha, bu kez yalnız <b>yazım-noktalama ve okunaklılık</b> için oku. Başlığı en sonda koymak çoğu zaman daha kolaydır: Başlık kısa, ilgi çekici ve konuyla ilgili olmalı; büyük harfle başlar, sonuna nokta konmaz.</p>
+
+  <div class="kutu formul"><span class="et">Değerlendirme ölçütleri (24 puanlık yazma sorusu için bizim önerdiğimiz dereceli puanlama)</span>
+    <table class="tam sol mini" style="margin:1mm 0 0">
+      <tr><th style="width:24%">Ölçüt</th><th>Tam puan için</th><th style="width:10%">Puan</th></tr>
+      <tr><td><b>Planlama</b></td><td>Konu, amaç, hedef okur ve ana fikir belirlenmiş; plan yazıya yansımış</td><td>4</td></tr>
+      <tr><td><b>Başlık</b></td><td>Konuyla ilgili, kısa, ilgi çekici; yazımı doğru</td><td>2</td></tr>
+      <tr><td><b>Giriş</b></td><td>Konuyu tanıtıyor, dikkat çekiyor</td><td>3</td></tr>
+      <tr><td><b>Gelişme</b></td><td>Ana fikir açık; yardımcı fikirler en az bir düşünceyi geliştirme yoluyla desteklenmiş</td><td>5</td></tr>
+      <tr><td><b>Sonuç</b></td><td>Ana fikri pekiştiriyor, yazıyı bağlıyor</td><td>2</td></tr>
+      <tr><td><b>Paragraf ve bütünlük</b></td><td>En az 3 paragraf; konu bütünlüğü, geçişler akıcı</td><td>3</td></tr>
+      <tr><td><b>Söz varlığı ve anlatım</b></td><td>Kelimeler yerinde, anlatım bozukluğu ve gereksiz tekrar yok</td><td>2</td></tr>
+      <tr><td><b>Yazım ve noktalama</b></td><td>Yazım kurallarına ve noktalama işaretlerine uyulmuş (her 2 hata −1, en fazla −3)</td><td>3</td></tr>
+      <tr><th colspan="2" style="text-align:right">Toplam</th><th>24</th></tr>
+    </table>
+    </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Yazılı tarzı · Planlama</span></div>
+      <p>Okul bülteninde yayımlanmak üzere "Teneffüste ekran mı, oyun mu?" konulu bir yazı yazacaksınız. Yazınızın planını konu, amaç, hedef okur, ana fikir ve iki yardımcı fikir başlıklarıyla hazırlayınız.</p>
+    </div>
+    <div class="cozum">
+      <table class="tam sol mini" style="margin:0">
+        <tr><td style="width:22%"><b>Konu</b></td><td>Teneffüslerde telefon yerine hareketli oyunları tercih etmek</td></tr>
+        <tr><td><b>Amaç</b></td><td>Okuru ikna etmek</td></tr>
+        <tr><td><b>Hedef okur</b></td><td>Okuldaki öğrenciler</td></tr>
+        <tr><td><b>Ana fikir</b></td><td>Teneffüste hareket etmek, ekrana bakmaktan daha çok dinlendirir.</td></tr>
+        <tr><td><b>Yardımcı fikirler</b></td><td>1) Hareket dikkati tazeler (örnek: ip atlama sonrası derse odaklanma). 2) Birlikte oynamak arkadaşlığı güçlendirir (karşılaştırma: ekran başında herkes yalnız).</td></tr>
+      </table>
+      <div class="pl"><b>Puanlama (6 p):</b> konu, amaç, okur, ana fikir 1'er p · iki yardımcı fikir 1'er p. Ana fikir yargı bildiren tam cümle değilse 0 p.</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Yazılı tarzı · Düzeltme</span></div>
+      <p>Aşağıdaki taslak paragrafta düzeltme aşamasında yakalanması gereken beş hatayı bulup düzeltiniz.</p>
+      <div class="okuma" style="margin:1.5mm 0"><p class="ni">Teneffüste bahçeye çıkmak bizi dinlendirir. Bahçede ip atlıyoruz, top oynuyoruz ve koşuyoruz da. Bu oyunlar dikkatimizi tazeler ve tazeler. Benim en sevdiğim yemek mantıdır. Ayşe ile ben geçen hafta bahçede saklambaç oynadıkmı hatırlamıyorum ama çok eğlenmiştik. bence herkes teneffüste dışarı çıkmalı</p></div>
+    </div>
+    <div class="cozum">
+      <div class="adim"><span class="n">1</span><div><b>Gereksiz tekrar:</b> "tazeler ve tazeler" → "tazeler" (anlatım).</div></div>
+      <div class="adim"><span class="n">2</span><div><b>Konu dışı cümle:</b> "Benim en sevdiğim yemek mantıdır." çıkarılmalı (konu bütünlüğü).</div></div>
+      <div class="adim"><span class="n">3</span><div><b>Soru eki:</b> "oynadıkmı" → "oynadık mı" (ayrı yazılır).</div></div>
+      <div class="adim"><span class="n">4</span><div><b>Büyük harf:</b> "bence" → "Bence" (cümle başı).</div></div>
+      <div class="adim"><span class="n">5</span><div><b>Noktalama:</b> Son cümlenin sonuna nokta konmalı: "… dışarı çıkmalı." (Ayrıca "da" bağlacı ayrı yazılmış, doğrudur.)</div></div>
+      <div class="pl"><b>Puanlama (5 p):</b> her doğru tespit + düzeltme 1 p (yalnız tespit 0,5 p).</div>
+    </div>
+  </div>
+
+  <div class="ornek">
+    <div class="soru">
+      <div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Yazılı tarzı · Tam yazma görevi (24 p)</span></div>
+      <p>Örnek 1'deki planı kullanarak "Teneffüste ekran mı, oyun mu?" konulu, başlıklı, en az üç paragraflı ve 120–180 kelimelik bir yazı yazınız. Yazınızda en az bir düşünceyi geliştirme yolu kullanınız.</p>
+    </div>
+    <div class="cozum">
+      <div class="okuma" style="margin:0 0 1.5mm;background:#fff"><span class="ob">Örnek cevap (yaklaşık 140 kelime)</span>
+        <p class="ni" style="text-align:center;font-weight:700">Zil Çaldığında Ekranı Değil, Bahçeyi Seç</p>
+        <p>Teneffüs zili çaldığında çoğumuzun eli hemen telefona gidiyor. Peki on dakikalık bu molayı gerçekten dinlenerek mi geçiriyoruz? Kısa videolar arasında geçen on dakikanın sonunda çoğu zaman daha yorgun hissediyoruz. Bence teneffüste hareket etmek, ekrana bakmaktan çok daha fazla dinlendirir.</p>
+        <p>Öncelikle hareket, yorulan zihnimizi tazeler. Örneğin geçen hafta ip atladığım teneffüsün ardından matematik dersinde soruları çok daha kolay çözdüm. Ekran başında geçen mola ise gözlerimizi ve dikkatimizi yormaya devam ediyor. Bunun yanında bahçede oynanan oyunlar arkadaşlıkları güçlendirir. Saklambaç oynayan on kişi birlikte güler, birlikte plan yapar; aynı sürede telefonuna bakan on kişi ise yan yana olsa da yalnızdır. Üstelik bahçede kurulan dostluklar, sınıfta da yardımlaşmayı kolaylaştırır.</p>
+        <p>Sonuç olarak teneffüs, bedenimizin ve zihnimizin nefes alma zamanıdır. Bir sonraki zilde telefonunu çantanda bırak, bahçeye çık, bir arkadaşını oyuna çağır ve farkı kendin gör. Göreceksin ki en iyi mola, ekrandan uzak olandır.</p>
+      </div>
+      <div class="pl"><b>Puanlama (24 p) bu cevap için:</b> planlama 4 (plan yazıya yansımış) · başlık 2 · giriş 3 (soru ile dikkat çekiyor, ana fikri veriyor) · gelişme 5 (örneklendirme + karşılaştırma) · sonuç 2 (çağrı) · paragraf/bütünlük 3 · anlatım 2 · yazım-noktalama 3 = <b>24</b>.</div>
+    </div>
+  </div>
+
+  <div class="kutu hata"><span class="et">Yazma sorusunda puan kaybettiren hatalar</span>
+    <ul>
+      <li>Başlık yazmamak ya da başlığın sonuna nokta koymak; tek uzun paragraf yazmak.</li>
+      <li>Konudan sapmak; istenen türü (ikna, bilgilendirme, mektup) dikkate almamak.</li>
+      <li>Son okumayı yapmamak: "de/da", "ki", "mi" yazımı, cümle başı büyük harf, cümle sonu noktası.</li>
+    </ul></div>
+</section>
+
+<!-- ===================== ÖZET ===================== -->
+<section class="ozet">
+  <div class="konu-bas"><div class="no">★</div><div class="ad"><h2>2. Yazılı Öncesi Hızlı Tekrar</h2><div class="kod">Yedi öğrenme çıktısının özeti · T.O.7.4 – T.Y.7.1</div></div></div>
+  <div class="ozet-grid">
+    <div class="kutu formul"><span class="et">1 · Bilinmeyen kelime (T.O.7.4)</span>
+      <ul><li>Bağlam ipuçları: tanım, eş anlam ("yani"), zıt anlam ("ama, oysa"), örnek ("gibi"), durum/duygu, kök + ek.</li><li>Tahmini yerine koyarak doğrula.</li><li>Cevap = anlam + metindeki ipucu.</li><li>Deyimde bütünün mecaz anlamı.</li></ul></div>
+    <div class="kutu formul"><span class="et">2 · Derin anlam (T.O.7.8)</span>
+      <ul><li>Çıkarım = metindeki ipucu + ön bilgi.</li><li>Türler: karakter, neden-sonuç, sembol, ileti, söz.</li><li>Her çıkarıma metinden kanıt.</li><li>İleti: kişi adı olmadan genel yargı.</li></ul></div>
+    <div class="kutu formul"><span class="et">3 · Anahtar kelime (T.O.7.15)</span>
+      <ul><li>Konu ve ana düşünceyi taşır; çıkarılınca anlam eksilir.</li><li>Başlık, tekrar, terim, ilk-son cümle.</li><li>Bağlaç, "bazen, ilginç" gibi genel kelimeler olmaz.</li><li>Özet ve kavram haritası anahtar kelimelerle yapılır.</li></ul></div>
+    <div class="kutu formul"><span class="et">4 · Düşünceyi geliştirme (T.O.7.18)</span>
+      <ul><li>Tanımlama (… -dır, denir) · örneklendirme (örneğin) · karşılaştırma (daha, -e göre, ise) · tanık gösterme (tırnaklı söz) · sayısal veri · benzetme (gibi).</li><li>Cevap = yol + gerekçe.</li></ul></div>
+    <div class="kutu formul"><span class="et">5 · Söz sanatları (T.O.7.19)</span>
+      <ul><li><b>Benzetme:</b> benzeyen, benzetilen, yön, edat (gibi, sanki, kadar).</li><li><b>Kişileştirme:</b> insan dışına insan özelliği.</li><li><b>Konuşturma:</b> insan dışını konuşturma (içinde kişileştirme de var).</li><li><b>Abartma:</b> olduğundan çok büyük/küçük gösterme.</li></ul></div>
+    <div class="kutu formul"><span class="et">6 · İkna teknikleri (T.O.7.20)</span>
+      <ul><li>Kanıt/sayısal veri · uzman görüşü · duygulara seslenme · örnek olay · karşılaştırma · tekrar/slogan · soru sorma, okura seslenme · çoğunluğa uyma.</li><li>Eleştirel bak: kaynak belli mi, vaat gerçekçi mi?</li></ul></div>
+    <div class="kutu formul"><span class="et">7 · Yazma süreci (T.Y.7.1)</span>
+      <ul><li>Planlama → taslak → düzeltme → son okuma.</li><li>Plan: konu, amaç, okur, tür, ana fikir, yardımcı fikirler.</li><li>Başlık + giriş + gelişme + sonuç; en az 3 paragraf.</li><li>Düzeltme: içerik, düzen, anlatım, yazım-noktalama.</li></ul></div>
+    <div class="kutu ipucu"><span class="et">Cevap formülü ve süre</span>
+      <ul><li><b>C-K-A:</b> Cevap → Kanıt (metinden) → Açıklama.</li><li>40 dk: altı okuma sorusu için yaklaşık 22–24 dk, yazma için 14–15 dk, kontrol 2 dk.</li></ul></div>
+  </div>
+  <div class="kutu hata"><span class="et">Yazılıda en sık yapılan hatalar</span>
+    <ul>
+      <li>Anlam tahmininde ipucunu yazmamak; sözlük anlamını ezberden yazıp metinle bağlamamak.</li>
+      <li>Çıkarım sorusunda metinde açıkça yazanı tekrar etmek ya da metinde dayanağı olmayan yorum yapmak.</li>
+      <li>Karşılaştırma ile benzetmeyi karıştırmak; konuşturmada yalnız "kişileştirme" yazmak.</li>
+      <li>İkna tekniğinin adını yazıp metinden cümle göstermemek.</li>
+      <li>Yazma sorusunda başlık, paragraf düzeni ve son okumayı ihmal etmek.</li>
+    </ul></div>
+</section>
+
+<!-- ===================== DENEME ===================== -->
+<section class="deneme">
+  <div class="deneme-ust"><div><h2>Deneme Yazılısı</h2><div class="bilgi">7. Sınıf Türkçe · 1. Dönem 2. Ortak Yazılı · Süre: 40 dk · 100 puan</div></div><div class="bilgi">Kılavuz yapısı: 7 açık uçlu soru, her çıktıdan 1</div>
+    <div class="kim"><span>Adı Soyadı:</span><span>Sınıfı / No:</span><span>Puan:</span></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">1.</span> Aşağıdaki metni okuyunuz ve soruları cevaplayınız.
+    <div class="okuma"><p>Mahallemizdeki kütüphane küçüktü ama müstesna bir yerdi; şehrin başka hiçbir yerinde bulamayacağınız eski haritalar ve el yazması defterler burada saklanırdı. Kütüphaneci Sabri Bey bu defterlere gözü gibi bakar, kimsenin onları özensizce taşımasına izin vermezdi. Öğrenciler ödevlerini hazırlarken bu kaynaklardan istifade eder, yani onlardan yararlanırdı. Kapanış saatine doğru salon sükûnete bürünür; yalnızca sayfa hışırtıları duyulurdu.</p></div>
+    <div class="alt-soru"><b class="h">a)</b> "müstesna" kelimesinin anlamını tahmin ediniz ve tahmininize yardım eden ipucunu yazınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> "sükûnet" kelimesinin anlamını metindeki ipucuna dayanarak yazınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> "gözü gibi bakmak" deyiminin metindeki anlamını yazınız. <span class="puan">4 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">14 puan</span><span class="no">2.</span> Aşağıdaki metni okuyunuz ve soruları cevaplayınız.
+    <div class="okuma"><span class="ob">Son Nöbet</span><p>Otuz yıl boyunca her akşam güneş batarken fener kulesinin yüz on iki basamağını çıkan Rıza Amca, bu akşam da merdivenleri aynı yavaşlıkla çıktı. Ertesi gün fener otomatik sisteme bağlanacak, ışık kendi kendine yanıp sönecekti. Kulenin tepesinde camları her zamanki gibi tek tek sildi, mercekteki tozu üfledi. Torunu Elif, "Dede, yarından sonra kimse silmeyecek ki bunları, neden uğraşıyorsun?" diye sordu. Rıza Amca bezini katlayıp cebine koydu: "Bu gece de bir gemi bu ışığa bakarak yolunu bulacak kızım. O gemi ışığı kimin yaktığını bilmeyecek; ama ben bileceğim." Sonra ışığı yaktı ve denize uzun uzun baktı.</p></div>
+    <div class="alt-soru"><b class="h">a)</b> Rıza Amca'nın işine bakışı nasıldır? Metinden bir kanıtla açıklayınız. <span class="puan">5 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> "O gemi ışığı kimin yaktığını bilmeyecek; ama ben bileceğim." sözünün derin anlamını açıklayınız. <span class="puan">5 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Metnin okura verdiği iletiyi bir cümleyle yazınız. <span class="puan">4 p</span></div>
+    <div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">10 puan</span><span class="no">3.</span> Aşağıdaki bilgilendirici metni okuyunuz ve soruları cevaplayınız.
+    <div class="okuma"><span class="ob">Göçmen Kuşlar Yolunu Nasıl Bulur?</span><p>Her sonbahar milyonlarca göçmen kuş, binlerce kilometre uzaktaki kışlak alanlarına uçar. Bilim insanları kuşların bu uzun yolculukta yönlerini birkaç farklı yolla bulduğunu belirlemiştir. Gündüz uçan kuşlar <b>güneşin konumundan</b>, gece uçanlar ise <b>yıldızlardan</b> yararlanır. Birçok kuş türü Dünya'nın <b>manyetik alanını</b> algılayabilir; bu yetenek, gökyüzü bulutluyken bile yönünü kaybetmemesini sağlar. Kuşlar ayrıca dağ sıraları, kıyı şeritleri ve nehirler gibi <b>yer şekillerini</b> tanıyarak rotalarını doğrular. Bu yolların bir arada kullanılması, göçü şaşırtıcı ölçüde isabetli kılar.</p></div>
+    <div class="alt-soru"><b class="h">a)</b> Metnin anahtar kelimelerinden dördünü yazınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Seçtiğiniz kelimelerden birinin neden anahtar kelime olduğunu açıklayınız. <span class="puan">2 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Anahtar kelimeleri kullanarak metni tek cümleyle özetleyiniz. <span class="puan">4 p</span></div>
+    <div class="bosluk k" style="height:11mm"></div></div>
+
+  <div class="dsoru"><span class="puan">14 puan</span><span class="no">4.</span> Aşağıdaki metni okuyunuz ve soruları cevaplayınız.
+    <div class="okuma"><p class="ni"><b>(I)</b> Kentsel ısı adası, bir kentin çevresindeki kırsal alanlardan daha sıcak olması durumudur. <b>(II)</b> Yaz öğlenlerinde güneş alan asfalt, ağaç gölgesindeki çimenden çok daha fazla ısınır. <b>(III)</b> Okulumuzdaki fen kulübünün haziran ayında yaptığı ölçümde, gölgedeki çimenin yüzey sıcaklığı 31 °C, güneş alan asfaltınki ise 52 °C bulundu. <b>(IV)</b> Ağaçlar bu açıdan kentin doğal klimaları gibidir. <b>(V)</b> Örneğin okul bahçesine dikilen birkaç çınar, birkaç yıl içinde öğle sıcağında sığınılacak gölgeli bir köşe oluşturur. <b>(VI)</b> Bir şehir plancısının dediği gibi "En ucuz serinletici, zamanında dikilmiş bir ağaçtır."</p></div>
+    <div class="alt-soru"><b class="h">a)</b> I, IV, V ve VI numaralı cümlelerde kullanılan düşünceyi geliştirme yollarını gerekçesiyle yazınız. <span class="puan">8 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> III numaralı cümledeki iki yüzey arasındaki sıcaklık farkını hesaplayınız. Bu verinin metnin ana düşüncesine katkısını yazınız. <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> VI numaralı cümlenin metne katkısı nedir? <span class="puan">3 p</span></div>
+    <div class="bosluk k" style="height:13mm"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">5.</span> Aşağıdaki dörtlüğü okuyunuz ve soruları cevaplayınız.
+    <div class="okuma"><div class="siir">
+      <span>1</span>Nehir, yorgun bir yolcu gibi akar ağır ağır,<br>
+      <span>2</span>Taş köprü sırtını vermiş, sabırla bekler;<br>
+      <span>3</span>"Geçin," der yolculara, "beni hiç düşünmeyin,"<br>
+      <span>4</span>Sırtından bir günde bin kervan geçer.</div></div>
+    <div class="alt-soru"><b class="h">a)</b> 1. dizedeki benzetmenin öğelerini yazınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> 2. dizedeki söz sanatını gerekçesiyle yazınız. <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> 3. dizede hangi söz sanatları vardır? Gerekçesiyle yazınız. <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">d)</b> 4. dizedeki söz sanatını yazınız. <span class="puan">2 p</span></div>
+    <div class="bosluk k" style="height:13mm"></div></div>
+
+  <div class="dsoru"><span class="puan">14 puan</span><span class="no">6.</span> Aşağıdaki konuşma metnini okuyunuz ve soruları cevaplayınız.
+    <div class="okuma"><span class="ob">Okul meclisi konuşması · Bahçeye Bir Kitap Kulübesi</span><p class="ni"><b>(1)</b> Arkadaşlar, teneffüslerde ne yapıyorsunuz? <b>(2)</b> Çoğumuz koridorlarda amaçsızca dolaşıyoruz. <b>(3)</b> Oysa bahçeye kuracağımız küçük bir kitap kulübesi bunu değiştirebilir. <b>(4)</b> Geçen ay yaptığımız ankete katılan 240 öğrenciden 180'i, elinin altında kitap olsa teneffüste okuyacağını söyledi. <b>(5)</b> Rehber öğretmenimiz de kısa okuma molalarının dikkati toplamaya yardım ettiğini belirtiyor. <b>(6)</b> Evdeki rafta tozlanan bir kitap, bir arkadaşınızın en sevdiği kitap olabilir. <b>(7)</b> Kitabını getir, kitabını götür; okulunu okuyan bir okul yap!</p></div>
+    <div class="alt-soru"><b class="h">a)</b> Metinde kullanılan ikna etme tekniklerinden dördünü, cümle numarasını göstererek yazınız. <span class="puan">8 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> 4. cümledeki veriyi yüzdeye çeviriniz ve bu tekniğin dinleyiciyi nasıl etkilediğini açıklayınız. <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Eleştirel bir dinleyici olarak 5. cümlenin daha inandırıcı olması için ne önerirsiniz? <span class="puan">3 p</span></div>
+    <div class="cizgi" style="height:105mm"></div></div>
+
+  <div class="dsoru" style="break-before:page"><span class="puan">24 puan</span><span class="no">7.</span> Okulunuzun bülteninde yayımlanmak üzere <b>"Doğayla bağımızı güçlendirmek için neler yapabiliriz?"</b> konulu bir yazı yazacaksınız.
+    <div class="alt-soru"><b class="h">a)</b> Yazmaya başlamadan önce yazınızın planını hazırlayınız: konu, amaç, hedef okur, ana fikir, iki yardımcı fikir ve kullanacağınız bir düşünceyi geliştirme yolu. <span class="puan">6 p</span></div>
+    <div class="cizgi k"></div>
+    <div class="alt-soru"><b class="h">b)</b> Planınıza uygun olarak başlıklı, en az üç paragraflı, 120–180 kelimelik bir yazı yazınız. Yazınızı bitirdikten sonra son okumasını yapmayı unutmayınız. <span class="puan">18 p</span></div>
+    <p class="mini" style="margin:0">Değerlendirme: başlık 2 · giriş 3 · gelişme 4 (en az bir düşünceyi geliştirme yolu) · sonuç 2 · paragraf ve bütünlük 3 · anlatım 2 · yazım-noktalama 2 = 18 p</p>
+    <div class="cizgi u"></div>
+  </div>
+</section>
+
+<!-- ===================== ANAHTAR ===================== -->
+<section class="anahtar">
+  <div class="konu-bas"><div class="no">✓</div><div class="ad"><h2>Cevap Anahtarı ve Puanlama</h2><div class="kod">Deneme yazılısının örnek cevapları ve puanlama ölçütleri</div></div></div>
+
+  <div class="dsoru"><span class="no">1.</span> <b>(12 p · T.O.7.4)</b>
+    <div class="adim"><span class="n">a</span><div>Müstesna = <b>eşsiz, benzeri olmayan, ayrıcalıklı</b>. İpucu: "şehrin başka hiçbir yerinde bulamayacağınız eski haritalar…" (anlam 2 p + ipucu 2 p).</div></div>
+    <div class="adim"><span class="n">b</span><div>Sükûnet = <b>sessizlik, durgunluk, sakinlik</b>. İpucu: "yalnızca sayfa hışırtıları duyulurdu" (anlam 2 p + ipucu 2 p).</div></div>
+    <div class="adim"><span class="n">c</span><div>Gözü gibi bakmak = <b>bir şeyi çok değerli sayıp büyük bir özenle korumak</b>; metindeki dayanağı "kimsenin onları özensizce taşımasına izin vermezdi" (4 p; yalnız "korumak" gibi eksik anlam 2 p).</div></div>
+    <span class="cevap">a) Eşsiz · b) Sessizlik · c) Çok özenle korumak</span></div>
+
+  <div class="dsoru"><span class="no">2.</span> <b>(14 p · T.O.7.8)</b>
+    <div class="adim"><span class="n">a</span><div>Rıza Amca işini <b>sorumluluk ve sevgiyle, son güne kadar özenle</b> yapar; işini bir görev bilinci olarak görür. Kanıt: Fener ertesi gün otomatiğe geçecek olmasına rağmen "camları her zamanki gibi tek tek sildi, mercekteki tozu üfledi." (çıkarım 2 p + kanıt 2 p + bağlantı 1 p)</div></div>
+    <div class="adim"><span class="n">b</span><div>Rıza Amca için işin değeri, başkalarının takdirinden değil <b>kendi vicdanından ve görevini iyi yapmanın iç huzurundan</b> gelir. Kimse bilmese de iyi bir iş yapmış olmanın mutluluğunu kendisi taşır. (derin anlam 3 p + metinle bağ 2 p)</div></div>
+    <div class="adim"><span class="n">c</span><div>Örnek: <b>İnsan, işini kimse görmese de özenle yapmalıdır; iyi yapılmış işin asıl ödülü iç huzurdur.</b> (genel yargı 4 p; olay özeti 1 p)</div></div>
+    <span class="cevap">a) Sorumluluk ve sevgi; son akşam da camları siler · b) Ödül vicdan ve iç huzurdur · c) İş, görülmese de özenle yapılmalı</span></div>
+
+  <div class="dsoru"><span class="no">3.</span> <b>(10 p · T.O.7.15)</b>
+    <div class="adim"><span class="n">a</span><div>göçmen kuş(lar), göç, yön bulma, güneş, yıldızlar, manyetik alan, yer şekilleri (herhangi dördü, 1'er p).</div></div>
+    <div class="adim"><span class="n">b</span><div>Örnek: "Manyetik alan" koyu yazılmış bir terimdir ve kuşların bulutlu havada bile yön bulmasını açıklayan temel bilgidir; çıkarılırsa metnin önemli bir bilgisi eksik kalır (2 p).</div></div>
+    <div class="adim"><span class="n">c</span><div>Örnek özet: <u>Göçmen kuşlar</u> uzun yolculuklarında <u>yönlerini</u> <u>güneş</u>, <u>yıldızlar</u>, Dünya'nın <u>manyetik alanı</u> ve <u>yer şekilleri</u> sayesinde bulur. (en az üç anahtar kelime 2 p + tek ve anlamlı cümle 2 p)</div></div></div>
+
+  <div class="dsoru"><span class="no">4.</span> <b>(14 p · T.O.7.18)</b>
+    <div class="adim"><span class="n">a</span><div><b>I tanımlama</b> ("… durumudur": kavram açıklanıyor) · <b>IV benzetme</b> (ağaçlar "klimalar gibi") · <b>V örneklendirme</b> ("Örneğin" ile somut durum) · <b>VI tanık gösterme</b> (şehir plancısının sözü tırnakla aktarılıyor). Her biri 2 p (yol 1 + gerekçe 1).</div></div>
+    <div class="adim"><span class="n">b</span><div><span class="m">52 − 31 = 21 °C</span> (1 p). Veri, "ağaçlar ve gölge kenti serinletir" düşüncesini ölçülebilir bir kanıtla destekler, metni nesnel ve inandırıcı kılar (2 p). (III'te sayısal veri ile karşılaştırma birlikte kullanılmıştır.)</div></div>
+    <div class="adim"><span class="n">c</span><div>Düşünceyi konunun uzmanı sayılan birinin sözüne dayandırarak <b>güvenilirliğini artırır</b> ve düşünceyi akılda kalıcı bir cümleyle pekiştirir (3 p).</div></div>
+    <span class="cevap">a) Tanımlama · benzetme · örneklendirme · tanık gösterme · b) 21 °C · c) Güvenilirlik</span></div>
+
+  <div class="dsoru"><span class="no">5.</span> <b>(12 p · T.O.7.19)</b>
+    <div class="adim"><span class="n">a</span><div>Benzeyen: <b>nehir</b> · benzetilen: <b>yolcu</b> · yön: <b>yorgunluk, ağır ağır akma</b> · edat: <b>gibi</b> (1'er p).</div></div>
+    <div class="adim"><span class="n">b</span><div><b>Kişileştirme:</b> Köprüye "sırtını vermek, sabırla beklemek" gibi insana özgü özellikler verilmiştir (sanat 1 + gerekçe 2).</div></div>
+    <div class="adim"><span class="n">c</span><div><b>Konuşturma</b> (köprü "Geçin," der) ve buna bağlı olarak <b>kişileştirme</b> (konuşmak insana özgüdür). (konuşturma 2 p + kişileştirme 1 p)</div></div>
+    <div class="adim"><span class="n">d</span><div><b>Abartma:</b> Bir günde bin kervan geçmesi olduğundan çok büyük gösterilmiştir (2 p).</div></div></div>
+
+  <div class="dsoru"><span class="no">6.</span> <b>(14 p · T.O.7.20)</b>
+    <div class="adim"><span class="n">a</span><div>(1) soru sorma / okura seslenme · (3) karşılaştırma (dolaşmak yerine okumak) · (4) sayısal veri · (5) uzman görüşüne dayanma · (6) duygulara seslenme · (7) slogan/tekrar. Herhangi dördü, her biri 2 p (teknik 1 + cümle 1).</div></div>
+    <div class="adim"><span class="n">b</span><div><span class="m">180 ÷ 240 × 100 = %75</span> (1 p). Somut sayı dinleyicinin mantığına seslenir; çoğunluğun istediğini göstererek öneriyi güçlü ve desteklenen bir fikir gibi sunar (2 p).</div></div>
+    <div class="adim"><span class="n">c</span><div>Rehber öğretmenin sözünü <b>tırnak içinde aynen aktarmak</b> ya da bu görüşü destekleyen <b>bir kaynak/araştırma göstermek</b>; dolaylı ve belirsiz aktarım güveni azaltır (3 p).</div></div></div>
+
+  <div class="dsoru"><span class="no">7.</span> <b>(24 p · T.Y.7.1)</b>
+    <div class="adim"><span class="n">a</span><div><b>Plan (6 p, her öğe 1 p):</b> Konu: öğrencilerin doğayla bağını güçlendirmek · Amaç: ikna etmek/öneri sunmak · Okur: okuldaki öğrenciler · Ana fikir: Doğayla bağ, küçük ve düzenli alışkanlıklarla güçlenir. · Yardımcı fikirler: 1) okul bahçesinde birlikte bitki yetiştirmek, 2) hafta sonu kısa doğa yürüyüşleri · Yol: örneklendirme.</div></div>
+    <div class="adim"><span class="n">b</span><div><b>Örnek yazı (18 p):</b> <i>Ekranlardan Başını Kaldır, Yaprağa Bak</i> — Günümüzün büyük kısmını okulda, evde ve ekran başında, yani kapalı mekânlarda geçiriyoruz. Oysa doğa, bizi dinlendiren ve düşündüren en eski öğretmenimiz. Doğayla bağımızı güçlendirmek için büyük işler değil, küçük ve düzenli alışkanlıklar yeterli. / Öncelikle okul bahçesini bir sınıf gibi kullanabiliriz. Örneğin her sınıf bir sıra fide dikip sulama nöbeti tutarsa, filizin her gün biraz büyüdüğünü görmek bize sabrı ve sorumluluğu öğretir. Toprağa dokunmak, sınıfta geçen yorucu bir dersin ardından zihnimizi de dinlendirir. Bunun yanında hafta sonları ailemizle kısa yürüyüşler yapabiliriz. Kuş seslerini dinlemek, yaprakların renk değiştirmesini izlemek, ekran başında geçen bir saatten çok daha fazla dinlendirir. Doğada geçirdiğimiz her saat, onu daha iyi tanımamızı ve korumak istememizi sağlar. / Sonuç olarak doğayı korumak için önce onu tanımalı ve sevmeliyiz. Bu hafta bir fide dik, bir ağacın altında on dakika dur; farkı kendin hissedeceksin.</div></div>
+    <div class="pl"><b>Puanlama b) 18 p:</b> başlık 2 · giriş 3 · gelişme 4 (örneklendirme ve karşılaştırma var) · sonuç 2 · paragraf ve bütünlük 3 · anlatım 2 · yazım-noktalama 2 (her 2 hata −1). İstenen kelime aralığının çok dışında kalan yazıdan 1–2 p düşülür; konu dışı yazı en fazla 4 p alır.</div></div>
+</section>

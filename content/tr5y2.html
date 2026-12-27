@@ -1,0 +1,390 @@
+<style>
+.okuma{border:1px solid var(--line);border-left:3px solid var(--g);background:var(--g-ll);padding:2.4mm 4mm 2mm;margin:2.4mm 0;font-size:9.9pt;line-height:1.58;break-inside:avoid;border-radius:0 2mm 2mm 0}
+.okuma .ob{display:block;font-weight:800;font-size:7.6pt;letter-spacing:.09em;text-transform:uppercase;color:var(--g-d);margin-bottom:1mm}
+.okuma p{text-indent:5mm;margin:0 0 .3em}
+.okuma p.ni{text-indent:0}
+.okuma .kaynak{font-size:7.6pt;color:var(--mute);text-align:right;margin-top:.6mm}
+.siir{font-style:italic;line-height:1.7;margin:0;padding-left:6mm}
+.siir span{font-style:normal;font-size:7.6pt;color:var(--mute);display:inline-block;width:6mm;margin-left:-6mm}
+.pl{margin-top:1.2mm;padding:1.2mm 2.6mm;border:1px dashed var(--line);border-radius:1.6mm;font-size:8.8pt;background:#fff}
+.pl b{color:var(--g-d)}
+.cizgi{height:44mm;background:repeating-linear-gradient(to bottom,transparent 0,transparent 7.2mm,var(--line) 7.2mm,var(--line) 7.5mm);margin:1.5mm 0}
+.cizgi.u{height:150mm}
+.cizgi.k{height:36mm}
+.tam td,.tam th{vertical-align:top}
+.mini{font-size:8.8pt}
+.konu,.ozet,.deneme,.anahtar{font-size:9.4pt;line-height:1.43}
+.konu table,.ozet table{font-size:8.9pt}
+.okuma{font-size:9.4pt!important;line-height:1.5!important}
+.ornek .soru,.ornek .cozum{padding-top:2mm!important;padding-bottom:2mm!important}
+.konu h3{margin:3.5mm 0 2mm}
+.konu .kutu{margin:2.2mm 0;padding:2.6mm 3.8mm}
+.ornek{break-inside:avoid;margin:3mm 0}
+.ornek .soru{break-inside:avoid}
+.ornek .adim{break-inside:avoid}
+.dsoru{break-inside:auto}
+.deneme .dsoru{break-inside:avoid}
+.dsoru .okuma{break-inside:avoid}
+.anahtar .dsoru{margin-bottom:2.5mm;break-inside:avoid}
+.ozet{font-size:9pt;line-height:1.38}
+.ozet .kutu{padding:2mm 3.2mm;margin:1.6mm 0}
+</style>
+
+<section class="konu">
+  <div class="konu-bas"><div class="no">0</div><div class="ad"><h2>Sınavı Tanı: 2. Ortak Yazılı</h2><div class="kod">5. sınıf Türkçe · 1. dönem · okul geneli · Ocak 2027</div></div></div>
+  <p>Bu yazılıda <b>açık uçlu</b> sorular gelir: bir metin, şiir ya da görsel betimlemesi okursun; cevabını kendi cümlelerinle yazarsın. Okulun, resmî konu-soru dağılımındaki <b>yedi senaryodan birini</b> kullanır. Hangisinin seçileceğini öğretmenin bilir; bu yüzden kitapçıkta yedi senaryonun <b>bütün çıktıları</b> anlatıldı.</p>
+  <table class="tam sol">
+    <tr><th style="width:12%">Kod</th><th>Öğrenme çıktısı</th><th style="width:30%">Geldiği senaryolar</th><th style="width:10%">Bölüm</th></tr>
+    <tr><td><b>T.O.5.5</b></td><td>Bilinmeyen kelimenin anlamını tahmin etme</td><td>2, 3, 7</td><td>1</td></tr>
+    <tr><td><b>T.O.5.20</b></td><td>Metinden hareketle söz varlığını geliştirme</td><td>1, 4, 6</td><td>1</td></tr>
+    <tr><td><b>T.O.5.6</b></td><td>Metnin yüzey anlamını belirleme</td><td>1, 2, 3, 5, 7</td><td>2</td></tr>
+    <tr><td><b>T.O.5.7</b></td><td>Görselle iletilen anlamı belirleme</td><td>4, 6</td><td>2</td></tr>
+    <tr><td><b>T.O.5.13</b></td><td>Öyküleyici metinde hikâye unsurlarını belirleme</td><td>1, 2, 3, 4, 5, 6, 7</td><td>3</td></tr>
+    <tr><td><b>T.O.5.11</b></td><td>Metindeki unsurları sınıflandırma</td><td>5, 6, 7</td><td>3</td></tr>
+    <tr><td><b>T.O.5.15</b></td><td>Anahtar kelimeleri belirleme</td><td>1, 2</td><td>4</td></tr>
+    <tr><td><b>T.O.5.18</b></td><td>Düşünceyi geliştirme yollarını belirleme</td><td>3, 4, 6, 7</td><td>4</td></tr>
+    <tr><td><b>T.O.5.17</b></td><td>Şiirin biçim özelliklerini belirleme</td><td>3, 4, 5, 7</td><td>5</td></tr>
+    <tr><td><b>T.O.5.19</b></td><td>Söz sanatlarını belirleme</td><td>1, 2, 3, 5, 6, 7</td><td>5</td></tr>
+    <tr><td><b>T.Y.5.5</b></td><td>Yaratıcı yazı yazma</td><td>1, 3, 5</td><td>6</td></tr>
+    <tr><td><b>T.Y.5.8</b></td><td>Yazısında sınıflandırma yapma</td><td>5, 6</td><td>6</td></tr>
+    <tr><td><b>T.Y.5.13</b></td><td>Yazıda söz varlığını kullanma</td><td>5, 6</td><td>6</td></tr>
+    <tr><td><b>T.Y.5.15</b></td><td>Uygun bağlantı ifadelerini kullanma</td><td>2, 4, 7</td><td>6</td></tr>
+    <tr><td><b>T.Y.5.16</b></td><td>Yazım ve noktalama kurallarını uygulama</td><td>2, 4, 7</td><td>6</td></tr>
+  </table>
+  <div class="ikili">
+    <div class="kutu formul"><span class="et">Tam puanlı cevap: C-K-A</span>
+      <ul><li><b>Cevap:</b> Sorulanı ilk cümlede söyle.</li><li><b>Kanıt:</b> Metinden kelime, cümle ya da dize göster.</li><li><b>Açıklama:</b> "Çünkü …" ile bağla.</li></ul></div>
+    <div class="kutu dikkat"><span class="et">Soru ne istiyor?</span>
+      <ul><li><b>Belirle / yaz:</b> istenen öğeyi söyle.</li><li><b>Açıkla:</b> nedenini ya da nasılını anlat.</li><li><b>Tahmin et:</b> anlamı yaz, ipucunu göster.</li><li><b>Sınıflandır:</b> gruplara ayır, gruba ad ver.</li></ul></div>
+  </div>
+</section>
+
+<section class="konu">
+  <div class="konu-bas"><div class="no">1</div><div class="ad"><h2>Söz Varlığı: Anlamı Tahmin Et, Sözcük Dağarcığını Büyüt</h2><div class="kod">T.O.5.5 · T.O.5.20</div></div></div>
+  <p>Bilmediğin bir kelimeye rastlayınca durma. Çevresindeki cümleler sana <b>ipucu</b> verir. Yazılıda hem <b>anlamı</b> hem de onu <b>nereden anladığını</b> yaz.</p>
+  <table class="tam sol">
+    <tr><th style="width:20%">İpucu</th><th style="width:28%">İşaret</th><th>Örnek</th></tr>
+    <tr><td><b>Açıklama / tanım</b></td><td>"… demektir", "yani"</td><td>Dedem çok <b>tutumlu</b>dur, yani parasını gereksiz yere harcamaz.</td></tr>
+    <tr><td><b>Zıt anlam</b></td><td>"ama, fakat, oysa"</td><td>Ablam çok <b>sabırlı</b>dır, oysa ben hemen sıkılırım.</td></tr>
+    <tr><td><b>Örnek</b></td><td>"gibi, örneğin"</td><td>Çantaya <b>azık</b> koyduk: peynir, ekmek, elma gibi.</td></tr>
+    <tr><td><b>Olayın gidişi</b></td><td>Kişinin davranışı</td><td><b>Bitkin</b> düşmüştü, yerinden kalkacak gücü yoktu.</td></tr>
+  </table>
+  <div class="kutu ipucu"><span class="et">Yerine koyma testi</span><p>Tahmin ettiğin anlamı kelimenin yerine koy ve cümleyi yeniden oku. Cümle anlamlı kalıyorsa tahminin büyük olasılıkla doğrudur.</p></div>
+
+  <h3>Söz varlığı nelerden oluşur?</h3>
+  <table class="tam sol">
+    <tr><th style="width:18%">Tür</th><th>Ne demek?</th><th style="width:36%">Örnek</th></tr>
+    <tr><td><b>Eş anlam</b></td><td>Yazılışı farklı, anlamı aynı</td><td>okul – mektep, hediye – armağan</td></tr>
+    <tr><td><b>Zıt anlam</b></td><td>Anlamca karşıt</td><td>geniş – dar, erken – geç</td></tr>
+    <tr><td><b>Deyim</b></td><td>Çoğunlukla mecaz anlamlı kalıplaşmış söz</td><td>etekleri zil çalmak (çok sevinmek)</td></tr>
+    <tr><td><b>Atasözü</b></td><td>Öğüt veren, atalardan kalan yargı</td><td>Damlaya damlaya göl olur.</td></tr>
+    <tr><td><b>İkileme</b></td><td>Anlatımı güçlendiren sözcük çifti</td><td>yavaş yavaş, eğri büğrü, az çok</td></tr>
+    <tr><td><b>Kalıp söz</b></td><td>Belli durumlarda söylenir</td><td>Geçmiş olsun. Kolay gelsin.</td></tr>
+    <tr><td><b>Sözcük ailesi</b></td><td>Aynı kökten türeyen sözcükler</td><td>göz → gözlük, gözlükçü, gözcü</td></tr>
+  </table>
+
+  <div class="okuma"><span class="ob">Okuma metni · Dedemin Atölyesi</span>
+    <p>Dedemin atölyesi, evin arkasındaki küçük bir odaydı. İçeri girince burnuma talaş kokusu gelirdi. Dedem işini büyük bir <b>itinayla</b> yapardı: Tahtayı önce ölçer, sonra bir daha ölçer, en sonunda keserdi. "İki kere ölç, bir kere kes." derdi. Ben ise sabırsızdım; çivileri yamuk çakınca yüzüm düşerdi. O zaman dedem gülümser, "Ağaç yaşken eğilir, şimdiden öğreneceksin." diyerek elimi tutardı. Bir ay sonra kendi ellerimle minik bir kuş evi yaptım. Onu dala asarken sevinçten etekleri zil çalan bendim.</p>
+    <div class="kaynak">Özgün metin · OYSS Yazılı Koçum</div></div>
+
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 1</span><span class="tur">Anlamı tahmin et</span></div>
+      <p>"itinayla" kelimesinin anlamını tahmin et ve ipucunu yaz.</p></div>
+    <div class="cozum"><span class="cevap">Örnek cevap: "Özenle" demektir; çünkü dedem tahtayı önce ölçüyor, sonra bir daha ölçüp kesiyor.</span>
+      <div class="pl"><b>Puanlama (10 p):</b> anlam 5 p (özen, dikkat) · metinden ipucu 3 p · anlamla ipucunu bağlama 2 p.</div></div></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 2</span><span class="tur">Deyim ve atasözü</span></div>
+      <div class="alt-soru"><b class="h">a)</b> "yüzü düşmek" ve "etekleri zil çalmak" deyimlerinin anlamlarını yaz.</div>
+      <div class="alt-soru"><b class="h">b)</b> "Ağaç yaşken eğilir." atasözü metinde ne anlatıyor?</div></div>
+    <div class="cozum"><div class="adim"><span class="n">a</span><div><b>Yüzü düşmek:</b> üzülmek, morali bozulmak. <b>Etekleri zil çalmak:</b> çok sevinmek.</div></div>
+      <div class="adim"><span class="n">b</span><div>İnsan bir beceriyi <b>küçük yaşta</b> daha kolay öğrenir; dedesi çocuğun şimdiden öğrenmesini istiyor.</div></div>
+      <div class="pl"><b>Puanlama (12 p):</b> her deyim 3 p · atasözünün anlamı 4 p · metinle bağ 2 p.</div></div></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 3</span><span class="tur">Söz varlığını geliştir</span></div>
+      <div class="alt-soru"><b class="h">a)</b> "küçük" ve "sabırsız" kelimelerinin zıt anlamlısını yaz.</div>
+      <div class="alt-soru"><b class="h">b)</b> "kuş" kökünden bir yeni sözcük yaz. <b class="h">c)</b> "özen" kelimesini kendi cümlende kullan.</div></div>
+    <div class="cozum"><span class="cevap">a) büyük, sabırlı · b) kuşçu (ya da kuşluk) · c) Ödevimi özenle yazdım.</span>
+      <div class="pl"><b>Puanlama (8 p):</b> her zıt anlam 2 p · yeni sözcük 2 p · anlamlı cümle 2 p.</div></div></div>
+  <div class="kutu hata"><span class="et">Sık yapılan hata</span><p>Deyimi kelime kelime açıklamak ("eteğinde zil var" gibi). Deyimin <b>bütününün</b> anlamını yaz. Anlamı yazıp ipucunu unutmak da puan kaybettirir.</p></div>
+</section>
+
+<section class="konu">
+  <div class="konu-bas"><div class="no">2</div><div class="ad"><h2>Metnin Yüzey Anlamı ve Görselin Anlattığı</h2><div class="kod">T.O.5.6 · T.O.5.7</div></div></div>
+  <h3>Yüzey anlam: metinde açıkça yazan</h3>
+  <p><b>Yüzey anlam</b>, metinde doğrudan söylenen bilgidir. Tahmin ya da yorum yapmana gerek yoktur; cevabı <b>metnin içinde bulursun</b>. 5N1K soruları işini kolaylaştırır: <b>Ne? Nerede? Ne zaman? Nasıl? Neden? Kim?</b></p>
+  <div class="okuma"><span class="ob">Okuma metni · Okul Kütüphanesi</span>
+    <p>Okulumuzun kütüphanesi ikinci kattadır. Hafta içi her gün 09.00 ile 15.30 arasında açıktır. Öğrenciler aynı anda en fazla iki kitap alabilir ve bu kitapları on beş gün içinde geri getirir. Geçen hafta kütüphaneye yeni bir okuma köşesi yapıldı. Köşedeki yumuşak minderleri beşinci sınıflar kendi aralarında para toplayarak aldı.</p></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 4</span><span class="tur">Metinde açıkça yazan</span></div>
+      <div class="alt-soru"><b class="h">a)</b> Kütüphane hangi saatlerde açıktır? <b class="h">b)</b> Bir öğrenci en fazla kaç kitap, kaç gün alabilir? <b class="h">c)</b> Minderleri kim aldı?</div></div>
+    <div class="cozum"><span class="cevap">a) Hafta içi 09.00–15.30 · b) En fazla 2 kitap, 15 gün · c) Beşinci sınıflar</span>
+      <div class="pl"><b>Puanlama (12 p):</b> a 4 p · b 4 p (sayı ve süre 2'şer) · c 4 p.</div></div></div>
+  <div class="kutu dikkat"><span class="et">Dikkat</span><p>Yüzey anlam sorusunda metinde olmayan bilgi ekleme. "Kütüphane güzel" demek doğru olsa bile sorunun cevabı değildir.</p></div>
+
+  <h3>Görsel okuma: resim, afiş, grafik ne anlatıyor?</h3>
+  <p>Görselde şunlara bak: <b>başlık ve yazılar</b>, <b>nesneler</b> ve büyüklükleri, <b>renkler</b>, <b>yüz ifadeleri</b>. Sonra "Bu görsel bana ne söylemek istiyor?" diye sor.</p>
+  <div class="sekil"><svg viewBox="0 0 360 150" width="360" font-family="Inter" font-size="11">
+    <rect x="1" y="1" width="358" height="148" rx="8" fill="#fff" stroke="#1d2a24"/>
+    <text x="180" y="20" text-anchor="middle" font-weight="800" font-size="13">SUYUNU BOŞA AKITMA!</text>
+    <path d="M40 50 h50 v12 h-12 v8 h-10 v-8 h-28 z" fill="#2563a8"/>
+    <path d="M73 76 q-6 10 0 14 q6 -4 0 -14z M73 96 q-6 10 0 14 q6 -4 0 -14z" fill="#2563a8"/>
+    <circle cx="270" cy="85" r="34" fill="#f3d9a4" stroke="#1d2a24"/><circle cx="258" cy="76" r="3"/><circle cx="282" cy="76" r="3"/>
+    <path d="M254 104 q16 -14 32 0" fill="none" stroke="#1d2a24" stroke-width="2"/>
+    <text x="270" y="134" text-anchor="middle">üzgün yeryüzü</text>
+    <text x="80" y="134" text-anchor="middle">açık musluk</text></svg></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 5</span><span class="tur">Görselle iletilen anlam</span></div>
+      <p>Yukarıdaki afişin vermek istediği mesajı yaz. Görselden iki kanıt göster.</p></div>
+    <div class="cozum"><span class="cevap">Örnek cevap: Afiş suyu tasarruflu kullanmamızı istiyor. Açık bırakılan musluktan su damlaması israfı, üzgün yeryüzü ise bunun dünyaya zarar verdiğini gösteriyor.</span>
+      <div class="pl"><b>Puanlama (10 p):</b> mesaj 4 p · her görsel kanıtı 3 p. Başlığı tekrar etmek yetmez, kanıtı açıkla.</div></div></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 6</span><span class="tur">Grafik okuma</span></div>
+      <p>Bir sınıf anketinde en sevilen etkinlik sorulmuş: <b>kitap okuma 12, spor 9, resim 6</b> öğrenci. En çok hangisi seçilmiş? Spor, resimden kaç fazla?</p></div>
+    <div class="cozum"><span class="cevap">En çok kitap okuma (12) · 9 − 6 = 3 öğrenci fazla · Toplam 27 öğrenci</span>
+      <div class="pl"><b>Puanlama (8 p):</b> en çok seçilen 4 p · fark 4 p.</div></div></div>
+
+  <div class="okuma"><span class="ob">Tablo · Hafta sonu etkinlik programı</span>
+    <table class="tam sol"><tr><th>Etkinlik</th><th>Gün</th><th>Saat</th><th>Yer</th></tr><tr><td>Satranç</td><td>Cumartesi</td><td>10.00</td><td>Kütüphane</td></tr><tr><td>Resim</td><td>Cumartesi</td><td>13.00</td><td>Sanat odası</td></tr><tr><td>Koşu</td><td>Pazar</td><td>09.00</td><td>Okul bahçesi</td></tr></table></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">KENDİNİ DENE</span><span class="tur">Tablo okuma</span></div>
+      <div class="alt-soru"><b class="h">a)</b> Pazar günü hangi etkinlik, nerede yapılacak? <b class="h">b)</b> Hem satranca hem resme katılmak mümkün mü? Neden?</div></div>
+    <div class="cozum"><span class="cevap">a) Koşu, okul bahçesinde · b) Evet; ikisi de cumartesi ama saatleri farklı (10.00 ve 13.00). Satranç 13.00'ten önce biterse ikisine de katılınabilir.</span>
+      <div class="pl"><b>Puanlama (10 p):</b> a 4 p · b cevap 3 p + gerekçe 3 p.</div></div></div>
+</section>
+
+<section class="konu">
+  <div class="konu-bas"><div class="no">3</div><div class="ad"><h2>Hikâye Unsurları ve Sınıflandırma</h2><div class="kod">T.O.5.13 · T.O.5.11</div></div></div>
+  <p>Bir olay anlatan metinde (hikâye, masal, anı) beş şeye bakarız.</p>
+  <div class="sekil"><svg viewBox="0 0 420 110" width="420" font-family="Inter" font-size="11" text-anchor="middle">
+    <g fill="#eef7f1" stroke="#178a4e"><rect x="165" y="42" width="90" height="28" rx="6"/><rect x="10" y="6" width="112" height="26" rx="6"/><rect x="298" y="6" width="112" height="26" rx="6"/><rect x="10" y="78" width="112" height="26" rx="6"/><rect x="298" y="78" width="112" height="26" rx="6"/></g>
+    <path d="M122 20 L170 45 M298 20 L250 45 M122 90 L170 68 M298 90 L250 68" stroke="#1d2a24" fill="none"/>
+    <text x="210" y="60" font-weight="800">HİKÂYE</text><text x="66" y="23">Olay (ne oldu?)</text><text x="354" y="23">Kişiler (kim?)</text><text x="66" y="95">Yer (nerede?)</text><text x="354" y="95">Zaman (ne zaman?)</text></svg></div>
+  <p><b>Anlatıcı</b> da sorulabilir: Olayı yaşayan "ben" diye anlatıyorsa <b>birinci kişi</b>; dışarıdan "o" diye anlatıyorsa <b>üçüncü kişi</b> anlatıcıdır. Olay genellikle <b>başlangıç → sorun → çözüm</b> sırasıyla ilerler.</p>
+  <div class="okuma"><span class="ob">Okuma metni · Kayıp Anahtar</span>
+    <p>Cumartesi sabahı Elif, anneannesiyle pazara gitti. Dönüşte anneannesi evin anahtarını bulamadı. İkisi de çantaları boşalttı, torbaları karıştırdı ama anahtar yoktu. Anneannesi telaşlandı. Elif ise sakinleşip geçtikleri yolu düşündü: "Peynirciden para verirken anahtarı tezgâha koymuştun!" dedi. Koşarak pazara döndüler. Peynirci amca anahtarı bir kâsenin içinde saklamıştı. Anneannesi torununa sarıldı: "Gözlerin benden keskinmiş!"</p></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 7</span><span class="tur">Hikâye unsurları</span></div>
+      <p>Metnin olayını, kişilerini, yerini, zamanını ve anlatıcısını yaz.</p></div>
+    <div class="cozum"><div class="adim"><span class="n">1</span><div><b>Olay:</b> Anneannenin anahtarını kaybetmesi ve Elif'in sayesinde bulunması.</div></div>
+      <div class="adim"><span class="n">2</span><div><b>Kişiler:</b> Elif, anneannesi, peynirci amca. <b>Yer:</b> pazar ve evin önü. <b>Zaman:</b> cumartesi sabahı. <b>Anlatıcı:</b> üçüncü kişi.</div></div>
+      <div class="pl"><b>Puanlama (15 p):</b> olay 3 p · kişiler 3 p · yer 3 p · zaman 3 p · anlatıcı 3 p.</div></div></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 8</span><span class="tur">Sorun, çözüm, karakter</span></div>
+      <div class="alt-soru"><b class="h">a)</b> Hikâyedeki sorun ve çözüm nedir? <b class="h">b)</b> Elif'in nasıl bir çocuk olduğunu metinden kanıtla yaz.</div></div>
+    <div class="cozum"><span class="cevap">a) Sorun: anahtar kayboldu. Çözüm: Elif yolu düşünüp tezgâhta kaldığını hatırladı. b) Sakin ve dikkatlidir; çünkü telaşlanmayıp geçtikleri yolu düşünmüştür.</span>
+      <div class="pl"><b>Puanlama (10 p):</b> sorun 3 p · çözüm 3 p · özellik 2 p · kanıt 2 p.</div></div></div>
+
+  <h3>Sınıflandırma: ortak özelliğe göre gruplama</h3>
+  <p>Sınıflandırmada önce bir <b>ölçüt</b> seç (canlı/cansız, yer/kişi, duygu), sonra her grubu <b>adlandır</b>. Bir öğe iki gruba birden girmemeli.</p>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 9</span><span class="tur">Metindeki unsurları sınıflandırma</span></div>
+      <p>"Kayıp Anahtar" metnindeki <b>Elif, pazar, anahtar, anneanne, tezgâh, peynirci, kâse</b> sözcüklerini kişi, yer ve eşya olarak sınıflandır.</p></div>
+    <div class="cozum"><table class="tam sol"><tr><th>Kişi</th><th>Yer</th><th>Eşya</th></tr><tr><td>Elif, anneanne, peynirci</td><td>pazar</td><td>anahtar, tezgâh, kâse</td></tr></table>
+      <div class="pl"><b>Puanlama (10 p):</b> üç kişi 3 p · yer 2 p · üç eşya 3 p · grup adları 2 p.</div></div></div>
+  <div class="kutu hata"><span class="et">Sık yapılan hata</span><p>"Olay" yerine tüm metni yazmak. Olayı <b>bir iki cümleyle</b> özetle. Zamanı ararken "sabah, dün, yazın" gibi sözcüklerin altını çiz.</p></div>
+
+  <div class="okuma"><span class="ob">Kısa metin · Yeni Komşu</span><p class="ni">Geçen yaz apartmanımıza yeni bir komşu taşındı. İlk günlerde kimseyi tanımıyordum, ben de utanıyordum. Bir akşam balkondan topum aşağı düştü. Komşumuzun oğlu Mert topu getirdi ve "Birlikte oynayalım mı?" diye sordu. O gün bugündür her akşam bahçede buluşuyoruz.</p></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">KENDİNİ DENE</span><span class="tur">Anlatıcı ve zaman</span></div>
+      <p>Anlatıcı kaçıncı kişidir? Olayın zamanını, sorunu ve çözümü yaz.</p></div>
+    <div class="cozum"><span class="cevap">Birinci kişi ("tanımıyordum, buluşuyoruz") · Zaman: geçen yaz, bir akşam · Sorun: kimseyi tanımaması · Çözüm: Mert'in birlikte oynamayı teklif etmesi</span>
+      <div class="pl"><b>Puanlama (12 p):</b> her öğe 3 p.</div></div></div>
+</section>
+
+<section class="konu">
+  <div class="konu-bas"><div class="no">4</div><div class="ad"><h2>Anahtar Kelimeler ve Düşünceyi Geliştirme Yolları</h2><div class="kod">T.O.5.15 · T.O.5.18 · Bilgilendirici metin</div></div></div>
+  <p><b>Bilgilendirici metin</b> bize bilgi verir; olay anlatmaktan çok bir konuyu açıklar. <b>Anahtar kelime</b> metnin konusunu taşıyan kelimedir. Onu çıkarınca metnin anlamı eksilir. Başlığa, sık tekrar eden sözcüklere, ilk ve son cümleye bak.</p>
+  <div class="okuma"><span class="ob">Okuma metni · Arılar Neden Önemli?</span>
+    <p>Arılar küçük canlılardır ama doğada büyük bir görev yaparlar. Çiçekten çiçeğe uçarken bacaklarına yapışan polenleri taşırlar; bu olaya tozlaşma denir. Tozlaşma sayesinde bitkiler meyve ve tohum verir. Örneğin elma ve kiraz ağaçlarının bol ürün vermesi için arılara ihtiyaç vardır. Arılar olmasaydı birçok bitkinin ürünü azalırdı. Bu yüzden arıları korumalıyız.</p></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 10</span><span class="tur">Anahtar kelime</span></div>
+      <p>Metnin dört anahtar kelimesini yaz; birinin neden anahtar olduğunu açıkla.</p></div>
+    <div class="cozum"><span class="cevap">arı, tozlaşma, polen, bitki (meyve ya da tohum da olur). "Tozlaşma" anahtardır; çünkü arıların neden önemli olduğunu açıklar.</span>
+      <div class="pl"><b>Puanlama (10 p):</b> her kelime 2 p · açıklama 2 p. "Ama, çok, küçük" gibi sözcükler anahtar değildir.</div></div></div>
+
+  <h3>Düşünceyi geliştirme yolları</h3>
+  <p>Yazar düşüncesini daha anlaşılır ve inandırıcı yapmak için bazı yollar kullanır.</p>
+  <table class="tam sol">
+    <tr><th style="width:21%">Yol</th><th style="width:30%">İpucu</th><th>Örnek</th></tr>
+    <tr><td><b>Tanımlama</b></td><td>"… denir, …-dır"</td><td>Polenlerin çiçekten çiçeğe taşınmasına tozlaşma denir.</td></tr>
+    <tr><td><b>Örneklendirme</b></td><td>"örneğin, mesela, gibi"</td><td>Meyveler, örneğin elma ve armut, vitamin verir.</td></tr>
+    <tr><td><b>Karşılaştırma</b></td><td>"daha, en, -e göre, ise"</td><td>Kedi, köpeğe göre daha sessizdir.</td></tr>
+    <tr><td><b>Benzetme</b></td><td>"gibi, sanki, adeta"</td><td>Kalp, bir pompa gibi kanı vücuda yollar.</td></tr>
+    <tr><td><b>Tanık gösterme</b></td><td>Birinin sözünü tırnakla aktarma</td><td>Atatürk "Sporcunun zeki, çevik ve aynı zamanda ahlaklısını severim." demiştir.</td></tr>
+    <tr><td><b>Sayısal veri</b></td><td>Sayı, yüzde, ölçü</td><td>Yetişkin bir insanda 32 diş bulunur.</td></tr>
+  </table>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 11</span><span class="tur">Geliştirme yollarını belirle</span></div>
+      <p>Her cümlede kullanılan yolu yaz. <b>(I)</b> Devenin hörgücünde yağ depolanır; bu, çölde taşıdığı bir azık çantası gibidir. <b>(II)</b> Zürafa, filden daha uzun boyludur. <b>(III)</b> Yetişkin bir insanın vücudunda 206 kemik bulunur.</p></div>
+    <div class="cozum"><span class="cevap">I: benzetme ("azık çantası gibi") · II: karşılaştırma ("filden daha uzun") · III: sayısal veri (206 kemik)</span>
+      <div class="pl"><b>Puanlama (12 p):</b> her cümle için yol 2 p + gerekçe 2 p.</div></div></div>
+  <div class="kutu dikkat"><span class="et">Benzetme mi, örnek mi?</span><p>"Elma, armut <b>gibi</b> meyveler" örneklendirmedir (meyvenin örnekleri). "Bulut pamuk <b>gibi</b>" benzetmedir (iki farklı şey benzetiliyor).</p></div>
+
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">KENDİNİ DENE</span><span class="tur">Tanık gösterme ve tanımlama</span></div>
+      <p><b>(I)</b> Dürbün, uzaktaki cisimleri yakın gösteren araca denir. <b>(II)</b> Kütüphanecimiz, "Her gün on sayfa okuyan, bir yılda pek çok kitap bitirir." diyor. <b>(III)</b> On sayfadan bir yılda 3650 sayfa eder.</p></div>
+    <div class="cozum"><span class="cevap">I: tanımlama ("…denir") · II: tanık gösterme (sözü tırnakla aktarılıyor) · III: sayısal veri (10 × 365 = 3650)</span>
+      <div class="pl"><b>Puanlama (12 p):</b> her cümle 4 p.</div></div></div>
+  <div class="kutu ipucu"><span class="et">Anahtar kelimeden özet</span><p>Anahtar kelimelerini yan yana koy ve bir cümle kur: "<b>Arılar</b>, <b>polen</b> taşıyarak <b>tozlaşma</b> sağlar ve <b>bitkilerin</b> ürün vermesine yardım eder."</p></div>
+</section>
+
+<section class="konu">
+  <div class="konu-bas"><div class="no">5</div><div class="ad"><h2>Şiirin Biçim Özellikleri ve Söz Sanatları</h2><div class="kod">T.O.5.17 · T.O.5.19</div></div></div>
+  <table class="tam sol">
+    <tr><th style="width:18%">Kavram</th><th>Anlamı</th></tr>
+    <tr><td><b>Dize (mısra)</b></td><td>Şiirin her bir satırı</td></tr>
+    <tr><td><b>Dörtlük</b></td><td>Dört dizeden oluşan bölüm (bölümlere genel olarak <b>kıta / bent</b> de denir)</td></tr>
+    <tr><td><b>Hece ölçüsü</b></td><td>Dizelerde hece sayısının eşit olması. Hece sayısı = dizedeki ünlü harf sayısı</td></tr>
+    <tr><td><b>Uyak (kafiye)</b></td><td>Dize sonlarında, görevce farklı sözcüklerdeki ses benzerliği</td></tr>
+    <tr><td><b>Redif</b></td><td>Dize sonlarında aynı görevdeki ek ya da aynı anlamdaki sözcüğün tekrarı</td></tr>
+  </table>
+  <div class="okuma"><span class="ob">Şiir · Bahçemiz</span><div class="siir">
+    <span>1</span>Bahçemizde güller var,<br><span>2</span>Dallarında diller var,<br><span>3</span>Rüzgâr esse sallanır,<br><span>4</span>Selam veren eller var.</div></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 12</span><span class="tur">Biçim özellikleri</span></div>
+      <p>Şiirin dize sayısını, nazım birimini, hece sayısını, uyak ve redifini yaz.</p></div>
+    <div class="cozum"><div class="adim"><span class="n">1</span><div>4 dize, bir <b>dörtlük</b>. Her dize 7 heceli (Bah-çe-miz-de gül-ler var).</div></div>
+      <div class="adim"><span class="n">2</span><div><b>Redif:</b> "-ler var" (1, 2 ve 4. dizede aynı ek ve sözcük). <b>Uyak:</b> güller, diller, eller sözcüklerindeki "l" sesi (yarım uyak). 3. dize bu uyağa girmez.</div></div>
+      <div class="pl"><b>Puanlama (12 p):</b> dize ve birim 3 p · hece 3 p · redif 3 p · uyak 3 p.</div></div></div>
+
+  <h3>Söz sanatları</h3>
+  <table class="tam sol">
+    <tr><th style="width:18%">Sanat</th><th>Nasıl anlarsın?</th><th style="width:36%">Örnek</th></tr>
+    <tr><td><b>Benzetme</b></td><td>Bir şey, ortak yönü olan başka bir şeye benzetilir: benzeyen, benzetilen, yön, edat (gibi, kadar, sanki)</td><td>Pamuk gibi beyaz bulutlar</td></tr>
+    <tr><td><b>Kişileştirme</b></td><td>İnsan olmayan varlığa insana özgü özellik verilir</td><td>Güneş bize gülümsedi.</td></tr>
+    <tr><td><b>Konuşturma</b></td><td>İnsan olmayan varlık konuşur (içinde kişileştirme de vardır)</td><td>Ağaç: "Beni sulayın!" dedi.</td></tr>
+    <tr><td><b>Abartma</b></td><td>Bir şey olduğundan çok büyük ya da küçük gösterilir</td><td>Sana bin kere söyledim!</td></tr>
+  </table>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 13</span><span class="tur">Söz sanatını belirle</span></div>
+      <p>Cümlelerdeki söz sanatlarını gerekçesiyle yaz. <b>(a)</b> Kedim yumak gibi kıvrılmış. <b>(b)</b> Yağmur camımı tıklatıp içeri girmek istedi. <b>(c)</b> Çantam dünyalar kadar ağırdı.</p></div>
+    <div class="cozum"><span class="cevap">a) Benzetme: kedi yumağa benzetiliyor. b) Kişileştirme: yağmur "içeri girmek istiyor". c) Abartma (benzetme edatı "kadar" ile): çanta gerçekte dünya kadar ağır olamaz.</span>
+      <div class="pl"><b>Puanlama (12 p):</b> her cümle: sanat 2 p + gerekçe 2 p.</div></div></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 14</span><span class="tur">Benzetmenin öğeleri</span></div>
+      <p>"Arkadaşım aslan gibi cesurdur." cümlesinde benzetmenin öğelerini göster.</p></div>
+    <div class="cozum"><span class="cevap">Benzeyen: arkadaşım · benzetilen: aslan · benzetme yönü: cesurluk · edat: gibi</span>
+      <div class="pl"><b>Puanlama (8 p):</b> her öğe 2 p.</div></div></div>
+  <div class="kutu hata"><span class="et">Sık yapılan hata</span><p>Uyak ile redifi karıştırmak: önce aynı olan ek ve sözcükleri (redif) ayır, geriye kalan ses benzerliği uyaktır.</p></div>
+
+  <div class="okuma"><span class="ob">Şiir · Deniz Kıyısı</span><div class="siir"><span>1</span>Martı uçar gökte,<br><span>2</span>Balık yüzer dipte,<br><span>3</span>Çocuk koşar sahilde,<br><span>4</span>Gün batar bak ufukta.</div></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">KENDİNİ DENE</span><span class="tur">Dize ve hece</span></div>
+      <p>Şiirin dize sayısını ve 1. ile 3. dizenin hece sayılarını yaz. Dizeler eşit heceli mi?</p></div>
+    <div class="cozum"><span class="cevap">4 dize · 1. dize: Mar-tı u-çar gök-te (6) · 3. dize: Ço-cuk ko-şar sa-hil-de (7) · Eşit değil.</span>
+      <div class="pl"><b>Puanlama (10 p):</b> dize sayısı 2 p · hece sayıları 3+3 p · karar 2 p.</div></div></div>
+</section>
+
+<section class="konu">
+  <div class="konu-bas"><div class="no">6</div><div class="ad"><h2>Yazma Becerileri, Bağlantı İfadeleri, Yazım ve Noktalama</h2><div class="kod">T.Y.5.5 · T.Y.5.8 · T.Y.5.13 · T.Y.5.15 · T.Y.5.16</div></div></div>
+  <h3>Yaratıcı yazı: hayal gücünü düzenle</h3>
+  <p>Yaratıcı yazıda özgün bir fikir bul, <b>başlık</b> koy, <b>giriş</b> (kim, nerede, ne zaman), <b>gelişme</b> (ne oldu, nasıl), <b>sonuç</b> (nasıl bitti) yaz. Duyularını kullan: ne gördün, ne duydun, ne hissettin?</p>
+  <div class="kutu formul"><span class="et">4 dakikalık plan</span><p><b>Konu</b> → <b>Kahraman</b> → <b>Sorun</b> → <b>Çözüm</b> → <b>Son cümle</b>. Planı kâğıdın kenarına kısaca yaz.</p></div>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 15</span><span class="tur">Yaratıcı yazı</span></div>
+      <p>"Bir sabah okula giden yol konuşmaya başladı." cümlesiyle başlayan, başlıklı, 80–100 kelimelik bir hikâye yaz.</p></div>
+    <div class="cozum"><div class="okuma"><p class="ni"><b>Konuşan Kaldırım</b></p><p>Bir sabah okula giden yol konuşmaya başladı. "Günaydın Ege, bugün acele etme!" dedi. Ege şaşırıp kaldı. Kaldırım, "Üç adım ötede su birikintisi var." diye uyardı. Ege dikkatli yürüdü ve ayakkabıları kuru kaldı. Biraz ileride yol yine seslendi: "Şu köşedeki yaşlı teyzenin torbaları çok ağır." Ege hemen koşup torbaları taşımasına yardım etti. Yolda bir kâğıt gördü, eğilip çöpe attı. Yol sevinçle "Teşekkür ederim!" dedi. O günden sonra Ege, yürürken hep yere baktı ve çöp görünce topladı. Çünkü artık yolun da bir arkadaşı olduğunu biliyordu.</p></div>
+      <div class="pl"><b>Puanlama (25 p):</b> başlık 3 · giriş-gelişme-sonuç 9 · özgünlük ve hayal gücü 5 · anlatım 4 · yazım-noktalama 4.</div></div></div>
+
+  <h3>Yazıda sınıflandırma ve söz varlığını kullanma</h3>
+  <p>Sınıflandırmalı yazıda konuyu gruplara ayır: "Sporlar iki gruba ayrılır: <b>takım sporları</b> ve <b>bireysel sporlar</b>. Takım sporlarına futbol ve voleybol; bireysel sporlara yüzme ve tenis (tekler) örnek verilebilir." Yazında deyim, atasözü, eş anlamlı ve ikilemeler kullanmak anlatımını zenginleştirir; ama <b>anlamına uygun</b> kullan.</p>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 16</span><span class="tur">Söz varlığıyla yazı</span></div>
+      <p>"yavaş yavaş, etekleri zil çalmak, özen" ifadelerini kullanarak üç cümle yaz.</p></div>
+    <div class="cozum"><span class="cevap">Fidanı özenle diktim. Yaprakları yavaş yavaş büyüdü. İlk çiçeği açınca eteklerim zil çaldı.</span>
+      <div class="pl"><b>Puanlama (9 p):</b> her ifade anlamına uygunsa 3 p.</div></div></div>
+
+  <h3>Bağlantı ifadeleri</h3>
+  <table class="tam sol">
+    <tr><th style="width:24%">Ne için?</th><th>İfadeler</th><th style="width:44%">Örnek</th></tr>
+    <tr><td><b>Neden-sonuç</b></td><td>çünkü, bu yüzden, bu nedenle</td><td>Yağmur yağdı, bu yüzden maç ertelendi.</td></tr>
+    <tr><td><b>Zıtlık</b></td><td>ama, fakat, oysa, ne var ki</td><td>Yorgundum ama ödevimi bitirdim.</td></tr>
+    <tr><td><b>Ekleme</b></td><td>ayrıca, hem … hem de, üstelik</td><td>Kitap eğlenceli, üstelik öğreticiydi.</td></tr>
+    <tr><td><b>Sıralama</b></td><td>önce, sonra, ardından, en sonunda</td><td>Önce yıkadı, ardından doğradı.</td></tr>
+    <tr><td><b>Sonuç, özet</b></td><td>sonuç olarak, kısacası</td><td>Kısacası su hayattır.</td></tr>
+  </table>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 17</span><span class="tur">Boşluk doldur</span></div>
+      <p>Uygun ifadeleri yerleştir (<i>çünkü, ama, ayrıca, sonuç olarak</i>): "Spor yapmak faydalıdır ___ vücudumuzu güçlendirir. ___ moralimizi yükseltir. Zaman bulmak zor olabilir ___ kısa yürüyüşler bile işe yarar. ___ hareketi hayatımızdan eksik etmemeliyiz."</p></div>
+    <div class="cozum"><span class="cevap">çünkü · Ayrıca · ama · Sonuç olarak</span><div class="pl"><b>Puanlama (12 p):</b> her boşluk 3 p.</div></div></div>
+
+  <h3>Yazım ve noktalama</h3>
+  <table class="tam sol">
+    <tr><th style="width:26%">Kural</th><th>Açıklama ve örnek</th></tr>
+    <tr><td><b>Büyük harf</b></td><td>Cümle başı ve özel adlar büyük: Ayşe, Ankara, Kızılırmak</td></tr>
+    <tr><td><b>Kesme işareti</b></td><td>Özel ada gelen çekim ekleri ayrılır: Ankara'ya, Elif'in</td></tr>
+    <tr><td><b>de / da (bağlaç)</b></td><td>"dahi, bile" anlamındaysa ayrı: Ben de geleceğim. (Ek ise bitişik: evde)</td></tr>
+    <tr><td><b>ki (bağlaç)</b></td><td>Ayrı yazılır: Baktım ki herkes gitmiş. (Ek olan "-ki" bitişik: evdeki)</td></tr>
+    <tr><td><b>mi soru eki</b></td><td>Her zaman ayrı yazılır: Geldin mi? Hazır mısın?</td></tr>
+    <tr><td><b>Nokta · virgül</b></td><td>Cümle sonuna nokta; sıralı sözcükler arasına virgül: Elma, armut ve muz aldım.</td></tr>
+    <tr><td><b>Soru · ünlem</b></td><td>Soru cümlesine "?", sevinç, korku, seslenme cümlesine "!"</td></tr>
+    <tr><td><b>İki nokta · tırnak</b></td><td>Açıklama ve örnekten önce ":" · başkasının sözü tırnak içinde</td></tr>
+  </table>
+  <div class="ornek"><div class="soru"><div class="bas"><span class="rozet">ÖRNEK 18</span><span class="tur">Yanlışları düzelt</span></div>
+      <p>"ali bugün okulada gitti mi sordum ayşeye de dedimki ben de gelicem"</p></div>
+    <div class="cozum"><span class="cevap">"Ali bugün okula da gitti mi?" diye sordum. Ayşe'ye de dedim ki: "Ben de geleceğim."</span>
+      <div class="pl"><b>Puanlama (12 p):</b> büyük harf 2 · kesme 2 · de/ki ayrı yazımı 3 · soru eki ve "?" 3 · "geleceğim" 2.</div></div></div>
+</section>
+
+<section class="ozet">
+  <div class="konu-bas"><div class="no">★</div><div class="ad"><h2>Yazılı Öncesi Hızlı Tekrar</h2><div class="kod">5. sınıf Türkçe 2. yazılı: tüm çıktılar</div></div></div>
+  <div class="ozet-grid">
+    <div class="kutu formul"><span class="et">Söz varlığı</span><ul><li>İpuçları: açıklama, zıtlık, örnek, olayın gidişi.</li><li>Anlamı yaz + ipucunu göster.</li><li>Eş/zıt anlam, deyim, atasözü, ikileme, sözcük ailesi.</li></ul></div>
+    <div class="kutu formul"><span class="et">Yüzey anlam ve görsel</span><ul><li>5N1K; cevabı metinde bul.</li><li>Görselde başlık, nesne, renk, ifade: mesaj + kanıt.</li></ul></div>
+    <div class="kutu formul"><span class="et">Hikâye ve sınıflandırma</span><ul><li>Olay, kişi, yer, zaman, anlatıcı (1. / 3. kişi).</li><li>Sorun ve çözüm.</li><li>Ölçüt seç, gruba ad ver.</li></ul></div>
+    <div class="kutu formul"><span class="et">Bilgilendirici metin</span><ul><li>Anahtar kelime: konuyu taşır.</li><li>Tanımlama, örnek, karşılaştırma, benzetme, tanık, sayısal veri.</li></ul></div>
+    <div class="kutu formul"><span class="et">Şiir</span><ul><li>Dize, dörtlük, hece = ünlü sayısı.</li><li>Redif: aynı ek/sözcük; uyak: kalan ses benzerliği.</li></ul></div>
+    <div class="kutu formul"><span class="et">Söz sanatları</span><ul><li>Benzetme, kişileştirme, konuşturma, abartma.</li><li>Sanat adı + gerekçe yaz.</li></ul></div>
+    <div class="kutu formul"><span class="et">Yazma</span><ul><li>Başlık, giriş, gelişme, sonuç.</li><li>Sınıflandır; deyim ve ikilemeyi yerinde kullan.</li></ul></div>
+    <div class="kutu formul"><span class="et">Bağlantı ve yazım</span><ul><li>çünkü (neden), ama (zıtlık), ayrıca (ekleme), sonra (sıra).</li><li>de/da, ki, mi ayrı; özel ada kesme.</li></ul></div>
+    <div class="kutu ipucu"><span class="et">Süre planı (40 dk)</span><ul><li>Okuma soruları ≈ 22 dk · yazma ≈ 15 dk · kontrol 3 dk.</li></ul></div>
+  </div>
+  <div class="kutu hata"><span class="et">En sık yapılan hatalar</span><ul><li>Kanıtsız cevap yazmak.</li><li>Alt maddelerden birini atlamak.</li><li>Deyimi kelime kelime açıklamak.</li><li>Yazıda başlık ve paragraf unutmak.</li><li>Kişileştirme ile benzetmeyi karıştırmak.</li></ul></div>
+</section>
+
+<section class="deneme">
+  <div class="deneme-ust"><div><h2>Deneme Yazılısı</h2><div class="bilgi">5. Sınıf Türkçe · 1. Dönem 2. Ortak Yazılı · Süre: 40 dk · 100 puan</div></div><div class="bilgi">Resmî dağılımdaki Senaryo 3 yapısı: 7 soru</div>
+    <div class="kim"><span>Adı Soyadı:</span><span>Sınıfı / No:</span><span>Puan:</span></div></div>
+
+  <div class="okuma"><span class="ob">1, 2 ve 3. soruların metni · Fidanın Sahibi</span>
+    <p>Kasım ayında bir pazar sabahı Deniz, babasıyla mahalle parkına gitti. Belediye, o gün herkesin bir fidan dikebileceğini duyurmuştu. Deniz küçük bir çınar fidanı seçti. Babası çukuru kazdı, Deniz de kökleri toprağa <b>özenle</b> yerleştirdi. Fidanın adını "Umut" koydu. Kışın fırtınalı bir gecede Deniz uyuyamadı; çünkü fidanı devrilmiş olabilirdi. Sabah erkenden parka koştu. Umut eğilmişti ama kırılmamıştı. Deniz, fidanın yanına düz bir sopa çaktı; bu <b>destek</b> sayesinde gövde yeniden dikleşti. İlkbaharda fidan yeşil yapraklar açtı. Deniz'in yüzü güldü; o gün kendini fidanın gerçek sahibi gibi değil, onun arkadaşı gibi hissetti.</p></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">1.</span>
+    <div class="alt-soru"><b class="h">a)</b> "destek" kelimesinin metindeki anlamını tahmin ediniz. <span class="puan">6 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Tahmininize yardım eden ipucunu yazınız. <span class="puan">6 p</span></div><div class="bosluk k"></div></div>
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">2.</span>
+    <div class="alt-soru"><b class="h">a)</b> Belediye o gün ne duyurmuştu? <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> Deniz hangi fidanı seçti ve adını ne koydu? <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Fırtınadan sonra fidan ne durumdaydı? <span class="puan">4 p</span></div><div class="bosluk k"></div></div>
+  <div class="dsoru"><span class="puan">16 puan</span><span class="no">3.</span> "Fidanın Sahibi" metninde;
+    <div class="alt-soru"><b class="h">a)</b> olayı bir iki cümleyle yazınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> kişileri, yeri ve zamanı yazınız. <span class="puan">6 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> anlatıcı kaçıncı kişidir? Nasıl anladınız? <span class="puan">3 p</span></div>
+    <div class="alt-soru"><b class="h">d)</b> sorunu ve çözümünü yazınız. <span class="puan">3 p</span></div><div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">4.</span> Şiiri okuyunuz.
+    <div class="okuma"><div class="siir"><span>1</span>Yağmur indi dallara,<br><span>2</span>Şarkı söyler yollara,<br><span>3</span>Toprak açmış ağzını,<br><span>4</span>Neşe dolar kollara.</div></div>
+    <div class="alt-soru"><b class="h">a)</b> Şiir kaç dizeden oluşur, nazım birimi nedir? <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">b)</b> 1. dizenin hece sayısını yazınız. <span class="puan">4 p</span></div>
+    <div class="alt-soru"><b class="h">c)</b> Redif ve uyağı gösteriniz. <span class="puan">4 p</span></div><div class="bosluk k"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">5.</span> Metni okuyunuz.
+    <div class="okuma"><p class="ni"><b>(I)</b> Yarasalar, uçabilen memeli hayvanlardır. <b>(II)</b> Bir yarasa gece avlanırken çıkardığı seslerin yankısından yolunu bulur; bu, karanlıkta çalışan bir radar gibidir. <b>(III)</b> Örneğin bazı yarasalar böcek, bazıları ise meyve yer. <b>(IV)</b> Kuşların çoğu gündüz uçarken yarasalar genellikle gece uçar.</p></div>
+    <p>I–IV numaralı cümlelerde kullanılan düşünceyi geliştirme yollarını yazınız. <span class="puan">12 p</span></p><div class="bosluk"></div></div>
+
+  <div class="dsoru"><span class="puan">12 puan</span><span class="no">6.</span> Aşağıdaki cümlelerdeki söz sanatlarını gerekçesiyle yazınız. Her biri 4 puandır.
+    <div class="alt-soru"><b class="h">a)</b> Rüzgâr kulağıma bir şeyler fısıldadı.</div>
+    <div class="alt-soru"><b class="h">b)</b> Deniz çarşaf gibi dümdüzdü.</div>
+    <div class="alt-soru"><b class="h">c)</b> Sandalye, "Üstüme o kadar ağır oturma!" diye söylendi.</div><div class="bosluk k"></div></div>
+
+  <div class="dsoru" style="break-before:page"><span class="puan">24 puan</span><span class="no">7.</span> <b>"Kaybolan bir kalemin bir günü"</b> konulu, başlıklı, en az üç paragraflı, 80–120 kelimelik yaratıcı bir yazı yazınız. Kalemi konuşturabilirsiniz.
+    <p class="mini" style="margin:1mm 0">Değerlendirme: başlık 3 · giriş 4 · gelişme 5 · sonuç 3 · özgünlük ve hayal gücü 4 · anlatım 2 · yazım-noktalama 3 = 24 p</p>
+    <div class="cizgi u"></div><div class="cizgi k"></div></div>
+</section>
+
+<section class="anahtar">
+  <div class="konu-bas"><div class="no">✓</div><div class="ad"><h2>Cevap Anahtarı ve Puanlama</h2><div class="kod">Örnek cevaplar ve puanlama ölçütleri</div></div></div>
+  <div class="dsoru"><span class="no">1.</span> <b>(12 p · T.O.5.5)</b>
+    <div class="adim"><span class="n">a</span><div>Destek = bir şeyin devrilmesini önlemek için yaslanan, bağlanan <b>dayanak</b> (6 p; "yardımcı parça" kabul).</div></div>
+    <div class="adim"><span class="n">b</span><div>İpucu: Fidan eğilmişti; Deniz yanına sopa çakınca gövde yeniden dikleşti (6 p; yalnız cümleyi kopyalarsa 4 p).</div></div></div>
+  <div class="dsoru"><span class="no">2.</span> <b>(12 p · T.O.5.6)</b>
+    <div class="adim"><span class="n">1</span><div>a) Herkesin bir fidan dikebileceğini. b) Küçük bir çınar fidanı; adı "Umut". c) Eğilmişti ama kırılmamıştı. Her madde 4 p.</div></div></div>
+  <div class="dsoru"><span class="no">3.</span> <b>(16 p · T.O.5.13)</b>
+    <div class="adim"><span class="n">a</span><div>Deniz'in parka bir fidan dikmesi ve fırtınadan sonra onu koruyup büyütmesi (4 p).</div></div>
+    <div class="adim"><span class="n">b</span><div>Kişiler: Deniz ve babası. Yer: mahalle parkı. Zaman: kasım ayında bir pazar sabahı; sonra kış ve ilkbahar (her biri 2 p).</div></div>
+    <div class="adim"><span class="n">c</span><div>Üçüncü kişi (2 p); çünkü olay "Deniz gitti, seçti" diye dışarıdan anlatılıyor (1 p).</div></div>
+    <div class="adim"><span class="n">d</span><div>Sorun: fırtınada fidan eğildi (1,5 p). Çözüm: Deniz sopayla destek yaptı (1,5 p).</div></div></div>
+  <div class="dsoru"><span class="no">4.</span> <b>(12 p · T.O.5.17)</b>
+    <div class="adim"><span class="n">a</span><div>4 dize, dörtlük (2 + 2 p).</div></div>
+    <div class="adim"><span class="n">b</span><div>Yağ-mur in-di dal-la-ra: <b>7 hece</b> (4 p).</div></div>
+    <div class="adim"><span class="n">c</span><div>Redif: <b>"-lara"</b> (dal-lara, yol-lara, kol-lara; 2 p). Uyak: dal, yol, kol sözcüklerindeki <b>"l"</b> sesi (2 p). 3. dize uyağa girmez.</div></div></div>
+  <div class="dsoru"><span class="no">5.</span> <b>(12 p · T.O.5.18)</b>
+    <div class="adim"><span class="n">1</span><div><b>I tanımlama</b> ("memeli hayvanlardır") · <b>II benzetme</b> ("radar gibi") · <b>III örneklendirme</b> ("Örneğin") · <b>IV karşılaştırma</b> (kuşlar ile yarasalar). Her biri 3 p.</div></div></div>
+  <div class="dsoru"><span class="no">6.</span> <b>(12 p · T.O.5.19)</b>
+    <div class="adim"><span class="n">a</span><div><b>Kişileştirme:</b> rüzgâra "fısıldamak" gibi insana özgü bir davranış verilmiş (sanat 2 + gerekçe 2).</div></div>
+    <div class="adim"><span class="n">b</span><div><b>Benzetme:</b> deniz, düzlük yönünden çarşafa benzetilmiş (2 + 2).</div></div>
+    <div class="adim"><span class="n">c</span><div><b>Konuşturma</b> (ve kişileştirme): sandalye konuşuyor (2 + 2).</div></div></div>
+  <div class="dsoru"><span class="no">7.</span> <b>(24 p · T.Y.5.5)</b>
+    <p>Örnek yazı:</p>
+    <div class="okuma"><p class="ni"><b>Kayıp Kalemin Günlüğü</b></p><p>Bu sabah Ece'nin çantasından yuvarlanıp sıranın altına düştüm. "Beni unutma!" diye bağırdım ama kimse duymadı.</p><p>Öğle vakti hademe teyzenin süpürgesi bana yaklaştı. Korkudan ucum titredi. Neyse ki bir silgi arkadaşım beni kenara itti. Birlikte tozların arasında beklerken eski günleri, yan yana çizdiğimiz resimleri konuştuk. Silgi, "Merak etme, Ece bizi unutmaz." dedi. Yine de içimde küçük bir korku vardı.</p><p>Akşama doğru Ece sıraların altına bakarak geri geldi. Beni görünce yüzü hemen sevinçle aydınlandı. O günden beri kalem kutumun en güzel köşesinde uyuyorum.</p></div>
+    <p class="mini">Başlık 3 · giriş (kahraman, yer, zaman) 4 · gelişme (olay, duygu) 5 · sonuç 3 · özgünlük 4 · anlatım 2 · yazım-noktalama 3 (her iki yanlışta 1 p eksiltilir).</p></div>
+</section>

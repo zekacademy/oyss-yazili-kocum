@@ -100,10 +100,19 @@ TURUNCU = {
 }
 
 
+# Sözel dersler (Türkçe, Edebiyat, Sosyal, Tarih, İnkılap, Coğrafya, Felsefe, Din, İngilizce) mavi temayla basılır.
+MAVI = {
+    "#178a4e": "#2457c5", "#0f6638": "#173c8c", "#e8f6ee": "#e8effc", "#f4fbf7": "#f5f8fe",
+    "#bfe3cd": "#c3d4f3", "#a9d6bb": "#a7c0ee", "#cdeedb": "#d3e0f8", "#d5e2da": "#d6deec",
+    "#e3ebe6": "#e4e9f2", "#e1e8e4": "#e2e7f0", "#cfd9d3": "#cfd8e7", "rgba(15,102,56": "rgba(23,60,140",
+}
+FEN = {"FEN BİLİMLERİ", "FİZİK", "KİMYA", "BİYOLOJİ"}
+
+
 def tema(doc, ders):
     if ders == "MATEMATİK":
         return doc
-    for a, b in TURUNCU.items():
+    for a, b in (TURUNCU if ders in FEN else MAVI).items():
         doc = doc.replace(a, b)
     return doc
 

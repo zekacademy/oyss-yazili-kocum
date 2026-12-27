@@ -5,6 +5,14 @@
   {
    "ad": "9. Sınıf Din Kültürü Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
    "url": "https://www.bilimsenligi.com/9-sinif-din-kulturu-ortak-yazili-konu-soru-dagilimi.html/"
+  },
+  {
+   "ad": "9. Sınıf Din Kültürü 1. Dönem 2. Yazılı (ykskocum.com) ve basarisiralamalari.com tablosu — ikisi de S3'te DKAB.9.1.3: 1 soru veriyor",
+   "url": "https://ykskocum.com/oyss/9-sinif-din-kulturu-1-donem-2-yazili/"
+  },
+  {
+   "ad": "TYMM öğretim programı, 9. sınıf DKAB 2. ve 3. ünite (öğrenme çıktısı metinleri)",
+   "url": "https://tymm.meb.gov.tr/din-kulturu-ve-ahlak-bilgisi-dersi-2/unite/140"
   }
  ],
  "senaryolar": [
@@ -38,7 +46,7 @@
     },
     {
      "kod": "DKAB.9.3.1",
-     "ad": "İslam'da ibadetin kapsamı",
+     "ad": "İslam'da ibadet ve temel ilkeleri",
      "soru": 1
     }
    ]
@@ -73,7 +81,7 @@
     },
     {
      "kod": "DKAB.9.3.1",
-     "ad": "İslam'da ibadetin kapsamı",
+     "ad": "İslam'da ibadet ve temel ilkeleri",
      "soru": 1
     }
    ]
@@ -81,6 +89,11 @@
   {
    "ad": "Senaryo 3",
    "dagilim": [
+    {
+     "kod": "DKAB.9.1.3",
+     "ad": "Allah ile iletişim: ibadet ve dua",
+     "soru": 1
+    },
     {
      "kod": "DKAB.9.1.4",
      "ad": "Rum suresi 17-27. ayetler",
@@ -138,7 +151,7 @@
     },
     {
      "kod": "DKAB.9.3.1",
-     "ad": "İslam'da ibadetin kapsamı",
+     "ad": "İslam'da ibadet ve temel ilkeleri",
      "soru": 1
     }
    ]
@@ -200,5 +213,5 @@
   "DKAB.9.2.4",
   "DKAB.9.3.1"
  ],
- "kapsamNotu": "2. yazılı 1. ünite sonu (bilgi, ibadet, Rum suresi) ile 2. ünite İman ve 3. ünite İbadet girişini kapsar; toplamlar 6,8,7,9,6,7. DKAB.9.2.1 1. yazılıda da kısmen vardı. bilimsenligi.com'dan, ODSGM'den doğrulanamadı."
+ "kapsamNotu": "2. yazılı 1. ünite sonu (bilgi yolları, ibadet-dua, Rum suresi) ile 2. ünite İslam'da İnanç Esasları ve 3. ünite İbadetler girişini (9.3.1) kapsar; toplamlar 6,8,8,9,6,7. Senaryo 3'e DKAB.9.1.3 (1 soru) iki ayrı kaynağa göre eklendi (önceki json'da eksikti). DKAB.9.2.1 1. yazılıda da kısmen vardı. ODSGM'nin kendi dosyasından doğrulanamadı (üç ikincil site birbiriyle tutarlı)."
 }

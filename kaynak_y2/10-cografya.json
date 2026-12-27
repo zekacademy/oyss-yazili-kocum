@@ -5,6 +5,10 @@
   {
    "ad": "10. Sınıf Coğrafya Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
    "url": "https://www.bilimsenligi.com/10-sinif-cografya-ortak-yazili-konu-soru-dagilimi.html/"
+  },
+  {
+   "ad": "10. Sınıf Coğrafya MEB Ortak Sınav Konu Soru Dağılım Tablosu 2026-2027 (basarisiralamalari.com)",
+   "url": "https://www.basarisiralamalari.com/10-sinif-cografya-ortak-sinav-konulari-ve-soru-dagilimi/"
   }
  ],
  "senaryolar": [
@@ -13,27 +17,27 @@
    "dagilim": [
     {
      "kod": "COĞ.10.3.3",
-     "ad": "Yeryüzü şekillerini aşınım-birikim açısından çözümleme",
+     "ad": "Aşınım ve birikim süreçleri açısından yeryüzü şekillerinin oluşumunu çözümleyebilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.3.4",
-     "ad": "Doğal süreçlerin etkisini saha/sanal saha çalışmasıyla araştırma",
+     "ad": "Yeryüzü şekillerinin oluşumunda doğal süreçlerin etkilerini saha veya sanal saha çalışmasıyla araştırabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.3.5",
-     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler etkileşimini sorgulama",
+     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler arasındaki etkileşimi sorgulayabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.4.1",
-     "ad": "Yerleşme yeri seçimi ve gelişimindeki coğrafi faktörleri sorgulama",
+     "ad": "Yerleşme yeri seçimi ve yerleşmelerin gelişiminde etkili coğrafi faktörleri sorgulayabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.4.2",
-     "ad": "Yerleşmeleri fonksiyonlarına göre sınıflandırma",
+     "ad": "Türkiye ve dünyadaki yerleşmeleri fonksiyonlarına göre sınıflandırabilme",
      "soru": 1
     }
    ]
@@ -43,27 +47,27 @@
    "dagilim": [
     {
      "kod": "COĞ.10.3.2",
-     "ad": "Aşınma-çözünme süreçleri ile iklim-kayaç ilişkisini kurma",
+     "ad": "Aşınma ve çözünme süreçleri ile iklim ve kayaç özellikleri arasındaki ilişkileri kurabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.3.3",
-     "ad": "Yeryüzü şekillerini aşınım-birikim açısından çözümleme",
+     "ad": "Aşınım ve birikim süreçleri açısından yeryüzü şekillerinin oluşumunu çözümleyebilme",
      "soru": 2
     },
     {
      "kod": "COĞ.10.3.4",
-     "ad": "Doğal süreçlerin etkisini saha/sanal saha çalışmasıyla araştırma",
+     "ad": "Yeryüzü şekillerinin oluşumunda doğal süreçlerin etkilerini saha veya sanal saha çalışmasıyla araştırabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.3.5",
-     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler etkileşimini sorgulama",
+     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler arasındaki etkileşimi sorgulayabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.4.1",
-     "ad": "Yerleşme yeri seçimi ve gelişimindeki coğrafi faktörleri sorgulama",
+     "ad": "Yerleşme yeri seçimi ve yerleşmelerin gelişiminde etkili coğrafi faktörleri sorgulayabilme",
      "soru": 1
     }
    ]
@@ -73,27 +77,27 @@
    "dagilim": [
     {
      "kod": "COĞ.10.3.2",
-     "ad": "Aşınma-çözünme süreçleri ile iklim-kayaç ilişkisini kurma",
+     "ad": "Aşınma ve çözünme süreçleri ile iklim ve kayaç özellikleri arasındaki ilişkileri kurabilme",
      "soru": 2
     },
     {
      "kod": "COĞ.10.3.3",
-     "ad": "Yeryüzü şekillerini aşınım-birikim açısından çözümleme",
+     "ad": "Aşınım ve birikim süreçleri açısından yeryüzü şekillerinin oluşumunu çözümleyebilme",
      "soru": 2
     },
     {
      "kod": "COĞ.10.3.4",
-     "ad": "Doğal süreçlerin etkisini saha/sanal saha çalışmasıyla araştırma",
+     "ad": "Yeryüzü şekillerinin oluşumunda doğal süreçlerin etkilerini saha veya sanal saha çalışmasıyla araştırabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.3.5",
-     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler etkileşimini sorgulama",
+     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler arasındaki etkileşimi sorgulayabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.4.1",
-     "ad": "Yerleşme yeri seçimi ve gelişimindeki coğrafi faktörleri sorgulama",
+     "ad": "Yerleşme yeri seçimi ve yerleşmelerin gelişiminde etkili coğrafi faktörleri sorgulayabilme",
      "soru": 1
     }
    ]
@@ -103,22 +107,22 @@
    "dagilim": [
     {
      "kod": "COĞ.10.3.2",
-     "ad": "Aşınma-çözünme süreçleri ile iklim-kayaç ilişkisini kurma",
+     "ad": "Aşınma ve çözünme süreçleri ile iklim ve kayaç özellikleri arasındaki ilişkileri kurabilme",
      "soru": 2
     },
     {
      "kod": "COĞ.10.3.3",
-     "ad": "Yeryüzü şekillerini aşınım-birikim açısından çözümleme",
+     "ad": "Aşınım ve birikim süreçleri açısından yeryüzü şekillerinin oluşumunu çözümleyebilme",
      "soru": 2
     },
     {
      "kod": "COĞ.10.3.4",
-     "ad": "Doğal süreçlerin etkisini saha/sanal saha çalışmasıyla araştırma",
+     "ad": "Yeryüzü şekillerinin oluşumunda doğal süreçlerin etkilerini saha veya sanal saha çalışmasıyla araştırabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.3.5",
-     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler etkileşimini sorgulama",
+     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler arasındaki etkileşimi sorgulayabilme",
      "soru": 1
     }
    ]
@@ -128,27 +132,27 @@
    "dagilim": [
     {
      "kod": "COĞ.10.3.3",
-     "ad": "Yeryüzü şekillerini aşınım-birikim açısından çözümleme",
+     "ad": "Aşınım ve birikim süreçleri açısından yeryüzü şekillerinin oluşumunu çözümleyebilme",
      "soru": 2
     },
     {
      "kod": "COĞ.10.3.4",
-     "ad": "Doğal süreçlerin etkisini saha/sanal saha çalışmasıyla araştırma",
+     "ad": "Yeryüzü şekillerinin oluşumunda doğal süreçlerin etkilerini saha veya sanal saha çalışmasıyla araştırabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.3.5",
-     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler etkileşimini sorgulama",
+     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler arasındaki etkileşimi sorgulayabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.4.1",
-     "ad": "Yerleşme yeri seçimi ve gelişimindeki coğrafi faktörleri sorgulama",
+     "ad": "Yerleşme yeri seçimi ve yerleşmelerin gelişiminde etkili coğrafi faktörleri sorgulayabilme",
      "soru": 2
     },
     {
      "kod": "COĞ.10.4.2",
-     "ad": "Yerleşmeleri fonksiyonlarına göre sınıflandırma",
+     "ad": "Türkiye ve dünyadaki yerleşmeleri fonksiyonlarına göre sınıflandırabilme",
      "soru": 1
     }
    ]
@@ -158,32 +162,32 @@
    "dagilim": [
     {
      "kod": "COĞ.10.3.2",
-     "ad": "Aşınma-çözünme süreçleri ile iklim-kayaç ilişkisini kurma",
+     "ad": "Aşınma ve çözünme süreçleri ile iklim ve kayaç özellikleri arasındaki ilişkileri kurabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.3.3",
-     "ad": "Yeryüzü şekillerini aşınım-birikim açısından çözümleme",
+     "ad": "Aşınım ve birikim süreçleri açısından yeryüzü şekillerinin oluşumunu çözümleyebilme",
      "soru": 2
     },
     {
      "kod": "COĞ.10.3.4",
-     "ad": "Doğal süreçlerin etkisini saha/sanal saha çalışmasıyla araştırma",
+     "ad": "Yeryüzü şekillerinin oluşumunda doğal süreçlerin etkilerini saha veya sanal saha çalışmasıyla araştırabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.3.5",
-     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler etkileşimini sorgulama",
+     "ad": "Yakın çevredeki yeryüzü şekilleri ile beşerî faaliyetler arasındaki etkileşimi sorgulayabilme",
      "soru": 1
     },
     {
      "kod": "COĞ.10.4.1",
-     "ad": "Yerleşme yeri seçimi ve gelişimindeki coğrafi faktörleri sorgulama",
+     "ad": "Yerleşme yeri seçimi ve yerleşmelerin gelişiminde etkili coğrafi faktörleri sorgulayabilme",
      "soru": 2
     },
     {
      "kod": "COĞ.10.4.2",
-     "ad": "Yerleşmeleri fonksiyonlarına göre sınıflandırma",
+     "ad": "Türkiye ve dünyadaki yerleşmeleri fonksiyonlarına göre sınıflandırabilme",
      "soru": 1
     }
    ]
@@ -195,5 +199,5 @@
   "COĞ.10.4.1",
   "COĞ.10.4.2"
  ],
- "kapsamNotu": "2. yazılı 3. ünite (Yer şekilleri: 10.3.2-10.3.5, 1. yazılıdaki 10.3.2-10.3.3 devam) ve 4. ünite Yerleşmeler girişini kapsar; toplamlar 5,6,7,6,7,8. Tablo yalnızca bilimsenligi.com'dan alındı, ODSGM'den doğrulanamadı; sayfadaki '–' hücreler soru verilmeyen senaryodur."
+ "kapsamNotu": "2. yazılı 3. ünite (Yer şekilleri: 10.3.2-10.3.5, 1. yazılıdaki 10.3.2-10.3.3 devam) ve 4. ünite Yerleşmeler girişini kapsar; toplamlar 5,6,7,6,7,8. Tablo bilimsenligi.com ve basarisiralamalari.com'da (26.12.2026) birebir aynı; ODSGM'den doğrulanamadı; '–' hücreler soru verilmeyen senaryodur."
 }

@@ -5,6 +5,10 @@
   {
    "ad": "9. Sınıf Coğrafya Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
    "url": "https://www.bilimsenligi.com/9-sinif-cografya-ortak-yazili-konu-soru-dagilimi.html/"
+  },
+  {
+   "ad": "9. Sınıf Coğrafya MEB Ortak Sınav Konu Soru Dağılım Tablosu 2026-2027 (basarisiralamalari.com)",
+   "url": "https://www.basarisiralamalari.com/9-sinif-cografya-ortak-sinav-konulari-ve-soru-dagilimi/"
   }
  ],
  "senaryolar": [
@@ -182,6 +186,31 @@
      "soru": 1
     }
    ]
+  },
+  {
+   "ad": "Senaryo 7",
+   "dagilim": [
+    {
+     "kod": "COĞ.9.2.2",
+     "ad": "Türkiye'nin konum özellikleri",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.2.3",
+     "ad": "Mekânsal bilgi teknolojilerinin bileşenleri",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.1",
+     "ad": "Hava olaylarının günlük hayata etkisi",
+     "soru": 1
+    },
+    {
+     "kod": "COĞ.9.3.2",
+     "ad": "İklim sisteminin bileşen ve değişkenleri",
+     "soru": 2
+    }
+   ]
   }
  ],
  "yeniKodlar": [
@@ -189,5 +218,5 @@
   "COĞ.9.3.3",
   "COĞ.9.3.4"
  ],
- "kapsamNotu": "2. yazılı Türkiye'nin konumu/mekânsal bilgi teknolojileri (1. yazılıyla ortak) ve Hava ve İklim (3. tema) kazanımlarını kapsar; senaryo toplamları 5-7 soru. Tablo bilimsenligi.com'dan, ODSGM'den doğrulanamadı; sayfada bazı senaryolarda soru sayısı verilmeyen hücreler vardı."
+ "kapsamNotu": "2. yazılı Türkiye'nin konumu/mekânsal bilgi teknolojileri/hava olayları (1. yazılıyla ortak) ve iklim sistemi (COĞ.9.3.2-9.3.4) kazanımlarını kapsar; 7 senaryo, toplamlar 5-7 soru. S1-S6 iki bağımsız sitede (bilimsenligi.com, basarisiralamalari.com) aynı; S7 yalnız basarisiralamalari.com'da (26.12.2026 kontrol). ODSGM'den doğrudan doğrulanamadı."
 }

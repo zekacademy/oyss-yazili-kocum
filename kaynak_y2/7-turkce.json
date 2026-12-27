@@ -3,11 +3,56 @@
  "durum": "ulke",
  "kaynak": [
   {
-   "ad": "7. Sınıf Türkçe Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
-   "url": "https://www.bilimsenligi.com/7-sinif-turkce-ortak-yazili-konu-soru-dagilimi.html/"
+   "ad": "MEB – 2026-2027 Ülke Geneli 1. Dönem 2. Ortak Yazılı Sınavlar Kılavuzu (25.12.2026), Ek-1/Ek-2",
+   "url": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/6b2e60c1f2d45933139839_2026-2027_Egitim_Ogretim_Y%C4%B1l%C4%B1_Ulke_Geneli_1_Donem_2_Ortak_Yaz%C4%B1l%C4%B1_S%C4%B1navlar_K%C4%B1lavuzu.pdf"
+  },
+  {
+   "ad": "ODSGM duyurusu (25.12.2026)",
+   "url": "https://odsgm.meb.gov.tr/www/ulke-geneli-1-donem-2-ortak-yazili-sinavlar-kilavuzu-yayimlandi/icerik/1806/tr"
   }
  ],
- "senaryolar": [],
+ "senaryolar": [
+  {
+   "ad": "MEB Kılavuzu",
+   "dagilim": [
+    {
+     "kod": "T.O.7.4",
+     "ad": "Bilinmeyen söz varlığı unsurlarının anlamını tahmin etme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.7.8",
+     "ad": "Metnin derin anlamına yönelik üst düzey çıkarım",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.7.15",
+     "ad": "Bilgilendirici metinde anahtar kelimeleri belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.7.18",
+     "ad": "Bilgilendirici metinde düşünceyi geliştirme yolları",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.7.19",
+     "ad": "Metindeki söz sanatlarını belirleme",
+     "soru": 1
+    },
+    {
+     "kod": "T.O.7.20",
+     "ad": "Metinde kullanılan ikna etme teknikleri",
+     "soru": 1
+    },
+    {
+     "kod": "T.Y.7.1",
+     "ad": "Yazma sürecini yönetme",
+     "soru": 1
+    }
+   ]
+  }
+ ],
  "yeniKodlar": [],
- "kapsamNotu": "7. sınıf Türkçe 2. yazılı 5 Ocak 2027'de ülke geneli yapılacak; bilimsenligi.com ve basarisiralamalari.com sayfalarına göre MEB konu-soru dağılım tablosu sınav öncesinde kılavuzla birlikte yayımlanacak ve 14 Aralık 2026 itibarıyla yayımlanmış tablo bulunamadı. Senaryo/soru sayısı uydurulmadı. (Tahmini: 2. yazılı, 1. dönem temalarından 1. yazılıda işlenmeyenleri kapsar; kesin ünite/tema MEB kılavuzu çıkınca netleşir.)"
+ "kapsamNotu": "Resmî tablo: MEB 1. dönem 2. ortak yazılı kılavuzu (25 Aralık 2026). 5 Ocak 2027 Salı, ülke geneli; tam gün/sabahçı 10.30–11.10, öğlenci 14.30–15.10; 40 dakika, 7 açık uçlu soru (1 soru 10, 2 soru 12, 3 soru 14, 1 soru 24 puan; 24 puanlık soru büyük olasılıkla yazma). Cevaplar soru kâğıdına siyah kurşun kalemle yazılır. Dinleme-konuşma uygulaması ders öğretmenince ayrıca yapılır. Mazeret sınavı 15 Ocak 2027."
 }

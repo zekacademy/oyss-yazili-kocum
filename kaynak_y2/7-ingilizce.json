@@ -5,6 +5,14 @@
   {
    "ad": "7. Sınıf İngilizce Ortak Yazılı Konu-Soru Dağılımı 2026-2027 (bilimsenligi.com)",
    "url": "https://www.bilimsenligi.com/7-sinif-ingilizce-ortak-yazili-konu-soru-dagilimi.html/"
+  },
+  {
+   "ad": "7. Sınıf İngilizce MEB Ortak Sınav Konu Soru Dağılım Tablosu 2026-2027 (basarisiralamalari.com)",
+   "url": "https://www.basarisiralamalari.com/7-sinif-ingilizce-ortak-sinav-konulari-ve-soru-dagilimi/"
+  },
+  {
+   "ad": "Rize MEB 7. sınıf İngilizce 1. dönem ortak yazılı KSDT (kodlar)",
+   "url": "https://rize.meb.gov.tr/ksdt/temel-egitim/ing7.pdf"
   }
  ],
  "senaryolar": [
@@ -194,6 +202,20 @@
    "toplam": 8
   }
  ],
- "yeniKodlar": [],
- "kapsamNotu": "7. sınıf İngilizce 2. yazılı: 5 senaryo (5-8 soru); Biographies ve Wild Animals her senaryoda, ayrıca Appearance and Personality, Sports, Television. Sayfada 1. yazılı sütunu bulunmadığından yeniKodlar karşılaştırılamadı (boş bırakıldı). Tablo bilimsenligi.com'da MEB tablosundan aktarılmış; resmî ODSGM PDF'i ile doğrulanmadı. 2026-2027. E7.2.W1 ve E7.1.W1'in tema etiketleri sayfadan çıkarım olup kesin değildir."
+ "yeniKodlar": [
+  "E7.3.R1",
+  "E7.3.W1",
+  "E7.4.R1",
+  "E7.4.R2",
+  "E7.4.W1",
+  "E7.5.R1",
+  "E7.5.R2"
+ ],
+ "kapsamNotu": "7. sınıf İngilizce 2. yazılı: 5 senaryo (5, 5, 6, 7, 8 soru). basarisiralamalari.com'daki 2026-2027 tablosu (1. ve 2. yazılı sütunlarıyla) bilimsenligi tablosuyla birebir aynı; 1. yazılı yalnız E7.1 ve E7.2'yi (R1, W1) kapsıyor, bu yüzden E7.3-E7.5 kodları yeni. Rize MEB KSDT PDF'i aynı kod listesini doğruluyor (sütunlar okunamadı). Resmî ODSGM PDF'i doğrudan açılamadı. E7.5.W1 iki yazılıda da soru almıyor.",
+ "devamKodlar": [
+  "E7.1.R1",
+  "E7.1.W1",
+  "E7.2.R1",
+  "E7.2.W1"
+ ]
 }
